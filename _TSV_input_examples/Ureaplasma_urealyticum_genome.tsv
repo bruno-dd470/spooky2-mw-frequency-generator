@@ -1,0 +1,54 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000169535.1	ASM16953v1	Ureaplasma urealyticum serovar 8 str. ATCC 27618		ATCC 27618					Annotation submitted by TIGR	Contig	2009-03-19	AAYN02	2
+GCF_000169535.1	ASM16953v1	Ureaplasma urealyticum serovar 8 str. ATCC 27618		ATCC 27618					GCF_000169535.1-RS_2024_12_13	Contig	2009-03-19	AAYN02	2
+GCA_006777105.1	ASM677710v1	Ureaplasma urealyticum		315					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-07-09		1
+GCF_006777105.1	ASM677710v1	Ureaplasma urealyticum		315					GCF_006777105.1-RS_2025_02_27	Complete Genome	2019-07-09		1
+GCA_022700735.1	ASM2270073v1	Ureaplasma urealyticum		UU_WJSL					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-28		1
+GCF_022700735.1	ASM2270073v1	Ureaplasma urealyticum		UU_WJSL					GCF_022700735.1-RS_2025_02_27	Complete Genome	2022-03-28		1
+GCA_006716625.1	ASM671662v1	Ureaplasma urealyticum		132					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-07-08		1
+GCF_006716625.1	ASM671662v1	Ureaplasma urealyticum		132					GCF_006716625.1-RS_2025_02_27	Complete Genome	2019-07-08		1
+GCA_021460055.1	ASM2146005v1	Ureaplasma urealyticum		MIN-201					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-13		1
+GCF_021460055.1	ASM2146005v1	Ureaplasma urealyticum		MIN-201					GCF_021460055.1-RS_2025_02_25	Complete Genome	2022-01-13		1
+GCA_000021265.1	ASM2126v1	Ureaplasma urealyticum serovar 10 str. ATCC 33699		ATCC 33699					Annotation submitted by J. Craig Venter Institute	Complete Genome	2008-10-16		1
+GCF_000021265.1	ASM2126v1	Ureaplasma urealyticum serovar 10 str. ATCC 33699		ATCC 33699					GCF_000021265.1-RS_2025_02_27	Complete Genome	2008-10-16		1
+GCA_021461245.1	ASM2146124v1	Ureaplasma urealyticum		MIN-202					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-13	JAJBIS01	2
+GCF_021461245.1	ASM2146124v1	Ureaplasma urealyticum		MIN-202					GCF_021461245.1-RS_2025_01_19	Contig	2022-01-13	JAJBIS01	2
+GCA_037405175.1	ASM3740517v1	Ureaplasma urealyticum		UUR620					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-03-19	JBBEVA01	9
+GCF_037405175.1	ASM3740517v1	Ureaplasma urealyticum		UUR620					GCF_037405175.1-RS_2025_03_21	Contig	2024-03-19	JBBEVA01	9
+GCA_037406215.1	ASM3740621v1	Ureaplasma urealyticum		UUR555					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-03-19	JBBEVC01	11
+GCF_037406215.1	ASM3740621v1	Ureaplasma urealyticum		UUR555					GCF_037406215.1-RS_2025_03_21	Contig	2024-03-19	JBBEVC01	11
+GCA_037405895.1	ASM3740589v1	Ureaplasma urealyticum		UUR208					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-03-19	JBBEVB01	14
+GCF_037405895.1	ASM3740589v1	Ureaplasma urealyticum		UUR208					GCF_037405895.1-RS_2024_12_02	Contig	2024-03-19	JBBEVB01	14
+GCA_003326135.1	ASM332613v1	Ureaplasma urealyticum		1000					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-07-18	QOKT01	27
+GCF_003326135.1	ASM332613v1	Ureaplasma urealyticum		1000					GCF_003326135.1-RS_2025_02_25	Scaffold	2018-07-18	QOKT01	27
+GCA_000171555.1	ASM17155v1	Ureaplasma urealyticum serovar 2 str. ATCC 27814		ATCC 27814					Annotation submitted by J. Craig Venter Institute	Contig	2009-03-19	ABFL02	9
+GCF_000171555.1	ASM17155v1	Ureaplasma urealyticum serovar 2 str. ATCC 27814		ATCC 27814					GCF_000171555.1-RS_2025_02_25	Contig	2009-03-19	ABFL02	9
+GCA_000169955.1	ASM16995v1	Ureaplasma urealyticum serovar 12 str. ATCC 33696		ATCC 33696					Annotation submitted by TIGR	Contig	2007-04-24	AAZT01	5
+GCF_000169955.1	ASM16995v1	Ureaplasma urealyticum serovar 12 str. ATCC 33696		ATCC 33696					GCF_000169955.1-RS_2025_02_27	Contig	2007-04-24	AAZT01	5
+GCA_000171395.1	ASM17139v1	Ureaplasma urealyticum serovar 13 str. ATCC 33698		ATCC 33698					Annotation submitted by J. Craig Venter Institute	Contig	2007-08-15	ABEV01	5
+GCF_000171395.1	ASM17139v1	Ureaplasma urealyticum serovar 13 str. ATCC 33698		ATCC 33698					GCF_000171395.1-RS_2025_02_27	Contig	2007-08-15	ABEV01	5
+GCA_000169555.1	ASM16955v1	Ureaplasma urealyticum serovar 4 str. ATCC 27816		ATCC 27816					Annotation submitted by TIGR	Contig	2008-09-05	AAYO02	4
+GCF_000169555.1	ASM16955v1	Ureaplasma urealyticum serovar 4 str. ATCC 27816		ATCC 27816					GCF_000169555.1-RS_2025_02_27	Contig	2008-09-05	AAYO02	4
+GCA_000169935.1	ASM16993v1	Ureaplasma urealyticum serovar 11 str. ATCC 33695		ATCC 33695					Annotation submitted by TIGR	Contig	2007-04-24	AAZS01	9
+GCF_000169935.1	ASM16993v1	Ureaplasma urealyticum serovar 11 str. ATCC 33695		ATCC 33695					GCF_000169935.1-RS_2025_02_27	Contig	2007-04-24	AAZS01	9
+GCA_000169575.2	ASM16957v2	Ureaplasma urealyticum serovar 7 str. ATCC 27819		ATCC 27819					Annotation submitted by TIGR	Contig	2007-03-21	AAYP01	12
+GCF_000169575.2	ASM16957v2	Ureaplasma urealyticum serovar 7 str. ATCC 27819		ATCC 27819					GCF_000169575.2-RS_2025_02_25	Contig	2007-03-21	AAYP01	12
+GCA_000255435.2	Uurealyticum4318v1.0	Ureaplasma urealyticum 4318		4318						Contig	2012-03-20	AJGA01	15
+GCF_000255435.1	Uurealyticum4318v1.0	Ureaplasma urealyticum 4318		4318					GCF_000255435.1-RS_2025_02_25	Contig	2012-03-20	AJGA01	15
+GCA_000255415.2	Uurealyticum4155v1.0	Ureaplasma urealyticum 4155		4155						Contig	2012-03-20	AJFZ01	17
+GCF_000255415.1	Uurealyticum4155v1.0	Ureaplasma urealyticum 4155		4155					GCF_000255415.1-RS_2025_02_25	Contig	2012-03-20	AJFZ01	17
+GCA_000169915.1	ASM16991v1	Ureaplasma urealyticum serovar 5 str. ATCC 27817		ATCC 27817					Annotation submitted by TIGR	Contig	2007-04-24	AAZR01	18
+GCF_000169915.1	ASM16991v1	Ureaplasma urealyticum serovar 5 str. ATCC 27817		ATCC 27817					GCF_000169915.1-RS_2025_02_25	Contig	2007-04-24	AAZR01	18
+GCA_000255375.2	Uurealyticum2033v1.0	Ureaplasma urealyticum 2033		2033						Contig	2012-03-20	AJFX01	13
+GCF_000255375.1	Uurealyticum2033v1.0	Ureaplasma urealyticum 2033		2033					GCF_000255375.1-RS_2025_02_25	Contig	2012-03-20	AJFX01	13
+GCA_000255395.2	Uurealyticum2608v1.0	Ureaplasma urealyticum 2608		2608						Contig	2012-03-20	AJFY01	13
+GCF_000255395.1	Uurealyticum2608v1.0	Ureaplasma urealyticum 2608		2608					GCF_000255395.1-RS_2025_02_25	Contig	2012-03-20	AJFY01	13
+GCA_032509145.1	ASM3250914v1	Ureaplasma urealyticum					N5_264_000G1_dasN5_264_000G1_concoct_21		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-10-11	JAWFGR01	14
+GCF_032509145.1	ASM3250914v1	Ureaplasma urealyticum					N5_264_000G1_dasN5_264_000G1_concoct_21		GCF_032509145.1-RS_2025_03_08	Contig	2023-10-11	JAWFGR01	14
+GCA_947253335.1	SRR17635742_bin.1_metaWRAP_v1.3_MAG	Ureaplasma urealyticum					SRR17635742_bin.1_metaWRAP_v1.3_MAG			Contig	2022-11-04	CAMXZD01	27
+GCF_947253335.1	SRR17635742_bin.1_metaWRAP_v1.3_MAG	Ureaplasma urealyticum					SRR17635742_bin.1_metaWRAP_v1.3_MAG		GCF_947253335.1-RS_2024_08_28	Contig	2022-11-04	CAMXZD01	27
+GCA_003335665.1	ASM333566v1	Ureaplasma urealyticum		1000a					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-07-23	QPHJ01	119
+GCA_003326115.1	ASM332611v1	Ureaplasma urealyticum		1051					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-07-18	QOKU01	140
+GCA_003601895.1	ASM360189v1	Ureaplasma urealyticum		445					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-10-01	QZWO01	374
+GCA_000169595.1	ASM16959v1	Ureaplasma urealyticum serovar 9 str. ATCC 33175		ATCC 33175					Annotation submitted by TIGR	Contig	2008-08-05	AAYQ02	10
+GCF_000169595.1	ASM16959v1	Ureaplasma urealyticum serovar 9 str. ATCC 33175		ATCC 33175					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2008-08-05	AAYQ02	10

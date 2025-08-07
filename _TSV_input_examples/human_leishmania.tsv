@@ -1,0 +1,60 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000227135.2	ASM22713v2	Leishmania donovani		BPK282A1					Annotation submitted by Wellcome Trust Sanger Institute	Chromosome	2011-12-13		36
+GCF_000227135.1	ASM22713v2	Leishmania donovani		BPK282A1					Annotation submitted by Wellcome Trust Sanger Institute	Chromosome	2011-12-13		36
+GCA_014466975.1	ASM1446697v1	Leishmania chagasi		MCER/BR/1981/M6445/Salvaterra			M6445			Chromosome	2020-09-03		36
+GCA_000002875.2	ASM287v2	Leishmania infantum JPCM5		JPCM5					Annotation submitted by The Sanger Institute	Chromosome	2011-11-08	CACT01	76
+GCF_000002875.2	ASM287v2	Leishmania infantum JPCM5		JPCM5					Annotation submitted by NCBI RefSeq	Chromosome	2011-11-08	CACT01	76
+GCA_003719575.1	ASM371957v1	Leishmania donovani		LdCL					Annotation submitted by McGill University	Complete Genome	2018-11-09		36
+GCA_900635355.2	LDHU3_new	Leishmania donovani							Annotation submitted by Centro Biologia Molecular Severo Ochoa (CBMSO)	Complete Genome	2020-06-28		36
+GCA_900500625.2	LINF	Leishmania infantum							Annotation submitted by Centro Biologia Molecular Severo Ochoa (CBMSO)	Complete Genome	2020-06-28		36
+GCA_003020905.1	ASM302090v1	Leishmania infantum		TR01			Lin_TR01			Complete Genome	2018-03-27		36
+GCA_002243465.1	ASM224346v1	Leishmania donovani		pasteur						Chromosome	2017-08-08		36
+GCA_001989975.1	ASM198997v1	Leishmania donovani		MHOM/IN/1983/AG83			early passage			Chromosome	2017-02-07		36
+GCA_001989955.1	ASM198995v1	Leishmania donovani		MHOM/IN/1983/AG83			late passage			Chromosome	2017-02-07		36
+GCA_014466935.1	ASM1446693v1	Leishmania chagasi		MHOM/HD/2017/M32502/Amapala			M32502			Chromosome	2020-09-03		36
+GCA_000470725.1	BHU1220	Leishmania donovani		BHU 1220						Chromosome	2013-09-30	AVPQ01	36
+GCA_003730215.1	ASM373021v1	Leishmania donovani		FDAARGOS_361					Annotation submitted by US Food and Drug Administration	Contig	2018-11-15	RHLC01	
+GCA_003730175.1	ASM373017v1	Leishmania donovani		FDAARGOS_360					Annotation submitted by US Food and Drug Administration	Contig	2018-11-15	RHLD01	
+GCA_963920605.1	Parent1	Leishmania donovani								Scaffold	2023-12-23	CAWUCI01	36
+GCA_000283395.1	ASM28339v1	Leishmania donovani Ld 2001		Ld 2001						Contig	2012-08-06	ALJU01	
+GCA_000316305.1	ld39_assembly	Leishmania donovani Ld 39		Ld 39						Contig	2012-12-03	ANFN01	
+GCA_037178565.1	ASM3717856v1	Leishmania infantum		MCRI/ES/2006/CATB033						Contig	2024-03-15	JAZFPB01	
+GCA_037178145.1	ASM3717814v1	Leishmania infantum		MHOM/TN/80/IPT-1 (ATCC 50134D)						Contig	2024-03-15	JAZFOH01	
+GCA_037178065.1	ASM3717806v1	Leishmania infantum		MCAN/IT/2018/1380						Contig	2024-03-15	JAZFOD01	
+GCA_037178095.1	ASM3717809v1	Leishmania infantum		MHOM/IT/2017/1533U						Contig	2024-03-15	JAZFOF01	
+GCA_037178075.1	ASM3717807v1	Leishmania infantum		MCAN/IT/2018/4586						Contig	2024-03-15	JAZFOE01	
+GCA_037178525.1	ASM3717852v1	Leishmania infantum		MHOM/IT/2008/31U						Contig	2024-03-15	JAZFOZ01	
+GCA_037178165.1	ASM3717816v1	Leishmania infantum		MCAN/IL/2011/NT2						Contig	2024-03-15	JAZFOJ01	
+GCA_037177885.1	ASM3717788v1	Leishmania infantum		LCAN/ES/2023/CATB108						Contig	2024-03-15	JAZFNU01	
+GCA_037178315.1	ASM3717831v1	Leishmania infantum		MCAN/IT/2021/18017						Contig	2024-03-15	JAZFOP01	
+GCA_037178515.1	ASM3717851v1	Leishmania infantum		LCAN/ES/2020/CATB102						Contig	2024-03-15	JAZFPA01	
+GCA_037177905.1	ASM3717790v1	Leishmania infantum		LCAN/ES/2023/CATB105						Contig	2024-03-15	JAZFNW01	
+GCA_037178505.1	ASM3717850v1	Leishmania infantum		MCAN/IT/2020/1265						Contig	2024-03-15	JAZFOY01	
+GCA_037178395.1	ASM3717839v1	Leishmania infantum		MHOM/ES/2022/LLM-2503						Contig	2024-03-15	JAZFOT01	
+GCA_037178485.1	ASM3717848v1	Leishmania infantum		MCAN/IT/2021/59383						Contig	2024-03-15	JAZFOX01	
+GCA_037178365.1	ASM3717836v1	Leishmania infantum		MHOM/ES/2022/LLM-2505						Contig	2024-03-15	JAZFOS01	
+GCA_037177915.1	ASM3717791v1	Leishmania infantum		LCAN/ES/2023/CATB107						Contig	2024-03-15	JAZFNV01	
+GCA_037177945.1	ASM3717794v1	Leishmania infantum		LCAN/ES/2020/CATB103						Contig	2024-03-15	JAZFNX01	
+GCA_020705095.1	ASM2070509v1	Leishmania infantum					CRENAL1265			Scaffold	2021-11-01	JAICBF01	83
+GCA_037178125.1	ASM3717812v1	Leishmania infantum		MCAN/IT/2022/21SCIACCA						Contig	2024-03-15	JAZFOG01	
+GCA_037178305.1	ASM3717830v1	Leishmania infantum		MCAN/IT/2020/4299						Contig	2024-03-15	JAZFOQ01	
+GCA_037178265.1	ASM3717826v1	Leishmania infantum		MCAN/IT/2019/3299						Contig	2024-03-15	JAZFOO01	
+GCA_037178585.1	ASM3717858v1	Leishmania infantum		MHOM/ES/2016/CATB101						Contig	2024-03-15	JAZFPC01	
+GCA_037178385.1	ASM3717838v1	Leishmania infantum		MHOM/ES/2021/LLL-2500						Contig	2024-03-15	JAZFOU01	
+GCA_037178275.1	ASM3717827v1	Leishmania infantum		MCAN/IT/2019/4549						Contig	2024-03-15	JAZFON01	
+GCA_037178175.1	ASM3717817v1	Leishmania infantum		MCAN/IL/2011/NT6						Contig	2024-03-15	JAZFOK01	
+GCA_037178235.1	ASM3717823v1	Leishmania infantum		LCAN/ES/2022/CATB104						Contig	2024-03-15	JAZFOL01	
+GCA_037178465.1	ASM3717846v1	Leishmania infantum		MCAN/IT/2022/2885						Contig	2024-03-15	JAZFOW01	
+GCA_037178225.1	ASM3717822v1	Leishmania infantum		MCAN/IT/2011/8283						Contig	2024-03-15	JAZFOM01	
+GCA_037178345.1	ASM3717834v1	Leishmania infantum		LCAN/ES/1992/CATB011						Contig	2024-03-15	JAZFOR01	
+GCA_037178015.1	ASM3717801v1	Leishmania infantum		N1HROMA3						Contig	2024-03-15	JAZFOA01	
+GCA_037178195.1	ASM3717819v1	Leishmania infantum		MCAN/IL/2009/TR2						Contig	2024-03-15	JAZFOI01	
+GCA_037178405.1	ASM3717840v1	Leishmania infantum		MCAN/PT/2012/IMT397						Contig	2024-03-15	JAZFOV01	
+GCA_037178005.1	ASM3717800v1	Leishmania infantum		N1HROMA2						Contig	2024-03-15	JAZFOB01	
+GCA_037177985.1	ASM3717798v1	Leishmania infantum		N1HROMA4						Contig	2024-03-15	JAZFNZ01	
+GCA_037178045.1	ASM3717804v1	Leishmania infantum		N1HROMA1						Contig	2024-03-15	JAZFOC01	
+GCA_003671315.1	HUUFS14	Leishmania infantum		HUUFS14						Scaffold	2018-10-22	NSCO01	2507
+GCA_037177955.1	ASM3717795v1	Leishmania infantum		N1HROMA6						Contig	2024-03-15	JAZFNY01	
+GCA_018290745.1	IEC_LinfHon_2	Leishmania chagasi		MHOM/HD/2017/M32502/Amapala						Contig	2021-05-06	JAGRQD01	
+GCA_018291365.1	IEC_LinfBR_2	Leishmania chagasi		MCER/BR/1981/M6445/Salvaterra						Contig	2021-05-06	JAGRQE01	
+GCA_902369335.1	Linf	Leishmania infantum								Chromosome	2019-10-04		1

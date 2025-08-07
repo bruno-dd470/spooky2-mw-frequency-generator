@@ -1,0 +1,485 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_002402265.1	ASM240226v1	human gammaherpesvirus 4		B95-8					Annotation submitted by Farrell P., Ludwig Institute for Cancer Research, Imperial College School of Medicine, St. Mary's Campus, Norfolk Place London W2 1PG	Complete Genome	2006-01-31		1
+GCF_002402265.1	ASM240226v1	human gammaherpesvirus 4		B95-8					Annotation submitted by NCBI RefSeq	Complete Genome	2005-11-17		1
+GCA_000838265.1	ViralProj14158	Human gammaherpesvirus 8		GK18					Annotation submitted by MRC Virology Unit	Complete Genome	2006-02-13		1
+GCF_000838265.1	ViralProj14158	Human gammaherpesvirus 8		GK18					Annotation submitted by NCBI RefSeq	Complete Genome	2007-04-03		1
+GCA_000866865.1	ViralProj16234	Ovine gammaherpesvirus 2		BJ1035					Annotation submitted by Infection and Host Defence, University of Liverpool	Complete Genome	2005-03-29		1
+GCF_000866865.1	ViralProj16234	Ovine gammaherpesvirus 2		BJ1035					Annotation submitted by NCBI RefSeq	Complete Genome	2005-12-15		1
+GCA_000843985.2	ViralProj14457	Equid gammaherpesvirus 2		86/67					Annotation submitted by MRC - University of Glasgow Centre for Virus Research	Complete Genome	2015-01-26		1
+GCF_000843985.2	ViralProj14457	Equid gammaherpesvirus 2		86/67					Annotation submitted by NCBI RefSeq	Complete Genome	2015-02-26		1
+GCA_000929435.1	ViralProj274586	Equid gammaherpesvirus 5		2-141/67					Annotation submitted by MRC-University of Glasgow Centre for Virus Research	Complete Genome	2014-10-23		1
+GCF_000929435.1	ViralProj274586	Equid gammaherpesvirus 5		2-141/67					Annotation submitted by NCBI RefSeq	Complete Genome	2015-02-04		1
+GCA_000846585.1	ViralProj14467	Macacine gammaherpesvirus 4		LCL8664						Complete Genome	2001-12-31		1
+GCF_000846585.1	ViralProj14467	Macacine gammaherpesvirus 4		LCL8664					Annotation submitted by NCBI RefSeq	Complete Genome	2004-08-24		1
+GCA_002210635.1	ViralProj392136	Common bottlenose dolphin gammaherpesvirus 1 strain Sarasota		Sarasota					Annotation submitted by MRC - University of Glasgow Centre for Virus Research	Complete Genome	2017-06-08		1
+GCF_002210635.1	ViralProj392136	Common bottlenose dolphin gammaherpesvirus 1 strain Sarasota		Sarasota					Annotation submitted by NCBI RefSeq	Complete Genome	2017-06-27		1
+GCA_004131205.1	ASM413120v1	vespertilionid gammaherpesvirus 3								Complete Genome	2017-09-13		1
+GCF_004131205.1	ASM413120v1	Eptesicus fuscus gammaherpesvirus							Annotation submitted by NCBI RefSeq	Complete Genome	2019-02-12		1
+GCA_004787395.1	ASM478739v1	macacine gammaherpesvirus 10					pfe-lcl-E3		Annotation submitted by Drug Safety Research and Development, Pfizer Inc.	Complete Genome	2015-09-18		1
+GCF_004787395.1	ASM478739v1	macacine gammaherpesvirus 10					pfe-lcl-E3		Annotation submitted by NCBI RefSeq	Complete Genome	2021-06-01		1
+GCA_000843305.1	ViralProj14324	callitrichine gammaherpesvirus 3		CJ0149					Annotation submitted by Medicine, Brigham & Women's Hospital, Harvard Medical School	Complete Genome	2002-11-07		1
+GCF_000843305.1	ViralProj14324	callitrichine gammaherpesvirus 3		CJ0149					Annotation submitted by NCBI RefSeq	Complete Genome	2002-11-14		1
+GCA_004130735.1	ASM413073v1	Rhinolophus gammaherpesvirus 1		BV1					Annotation submitted by Contact:Ken Maeda National Institute of Infectious Diseases, Department of Veterinary Science; 1-23-1 Toyama, Shinjuku-ku, Tokyo 162-8640, Japan	Complete Genome	2018-05-08		1
+GCF_004130735.1	ASM413073v1	Rhinolophus gammaherpesvirus 1		BV1					Annotation submitted by NCBI RefSeq	Complete Genome	2019-02-12		1
+GCA_000921015.1	ViralProj252717	Bovine gammaherpesvirus 6					Pennsylvania 47		Annotation submitted by Department of Pathobiology, University of Illinois at Urbana-Champaign	Complete Genome	2014-06-03		1
+GCF_000921015.1	ViralProj252717	Bovine gammaherpesvirus 6					Pennsylvania 47		Annotation submitted by NCBI RefSeq	Complete Genome	2014-06-13		1
+GCA_000923715.1	ViralProj253391	Alcelaphine gammaherpesvirus 2					topi-AlHV-2		Annotation submitted by USDA-ARS-ADRU	Complete Genome	2014-05-29		1
+GCF_000923715.1	ViralProj253391	Alcelaphine gammaherpesvirus 2					topi-AlHV-2		Annotation submitted by NCBI RefSeq	Complete Genome	2014-06-24		1
+GCA_027940825.1	ASM2794082v1	Colobine gammaherpesvirus 1		Hannover					Annotation submitted by Institute of Virology, Hannover Medical School	Complete Genome	2019-07-26		1
+GCF_027940825.1	ASM2794082v1	Colobine gammaherpesvirus 1		Hannover					Annotation submitted by NCBI RefSeq	Complete Genome	2023-05-04		1
+GCA_000844645.1	ViralProj14423	Macaca mulatta rhadinovirus 17577								Complete Genome	2000-06-26		1
+GCF_000844645.1	ViralProj14423	Macacine gammaherpesvirus 5		17577					Annotation submitted by NCBI RefSeq	Complete Genome	2002-02-13		1
+GCA_004786595.1	ASM478659v1	macacine gammaherpesvirus 11							Annotation submitted by Vaccine and Gene Therapy Institute, OHSU West Campus	Complete Genome	2004-04-23		1
+GCF_004786595.1	ASM478659v1	Macaca fuscata rhadinovirus							Annotation submitted by NCBI RefSeq	Complete Genome	2005-05-24		1
+GCA_000838825.1	ViralProj14099	Alcelaphine gammaherpesvirus 1		C500						Complete Genome	1997-08-21		1
+GCF_000838825.1	ViralProj14099	Alcelaphine gammaherpesvirus 1		C500					Annotation submitted by NCBI RefSeq	Complete Genome	2000-09-15		1
+GCA_004787355.1	ASM478735v1	macacine gammaherpesvirus 12		J97167					Annotation submitted by Center for Global Infectious Disease Research, Seattle Children's Research Institute	Complete Genome	2018-02-01		1
+GCF_004787355.1	ASM478735v1	Macaca nemestrina rhadinovirus 2		J97167					Annotation submitted by NCBI RefSeq	Complete Genome	2021-06-01		1
+GCA_004787155.1	ASM478715v1	Retroperitoneal fibromatosis-associated herpesvirus					RFHVMnM78114			Complete Genome	2013-10-23		1
+GCF_004787155.1	ASM478715v1	Retroperitoneal fibromatosis-associated herpesvirus					RFHVMnM78114		Annotation submitted by NCBI RefSeq	Complete Genome	2021-06-01		1
+GCA_000892215.1	ViralProj62491	Cricetid gammaherpesvirus 2							Annotation submitted by Department of Pathology and Immunology, Washington University School of Medicine	Complete Genome	2011-01-28		1
+GCF_000892215.1	ViralProj62491	Cricetid gammaherpesvirus 2							Annotation submitted by NCBI RefSeq	Complete Genome	2011-02-04		1
+GCA_001430095.1	ViralProj299515	Felis catus gammaherpesvirus 1					31286			Complete Genome	2015-09-14		1
+GCF_001430095.1	ViralProj299515	Felis catus gammaherpesvirus 1					31286		Annotation submitted by NCBI RefSeq	Complete Genome	2015-10-30		1
+GCA_008793025.1	ASM879302v1	Wood mouse herpesvirus		WM8					Annotation submitted by School of Infection and Host Defence, University of Liverpool	Complete Genome	2009-11-02		1
+GCF_008793025.1	ASM879302v1	Wood mouse herpesvirus		WM8					Annotation submitted by NCBI RefSeq	Complete Genome	2021-06-01		1
+GCA_000845665.1	ViralProj14458	Murid gammaherpesvirus 4		WUMS					Annotation submitted by Washington University	Complete Genome	2006-09-18		1
+GCF_000845665.1	ViralProj14458	Murid gammaherpesvirus 4		WUMS					Annotation submitted by NCBI RefSeq	Complete Genome	2007-05-04		1
+GCA_018583155.1	ASM1858315v1	Phascolarctid gammaherpesvirus 1		36M/11					Annotation submitted by Veterinary Biosciences, University of Melbourne	Complete Genome	2018-11-27		1
+GCF_018583155.1	ASM1858315v1	Phascolarctid gammaherpesvirus 1		36M/11					Annotation submitted by NCBI RefSeq	Complete Genome	2021-06-01		1
+GCA_000845465.1	ViralProj14417	Saimiriine gammaherpesvirus 2							Annotation submitted by J. Albrecht, Inst. fuer Klinische und Molekulare Virologie, Friedrich-Alexander Uni, Loschgestrasse 7, D-8520 Erlangen, FRG	Complete Genome	1993-04-21		1
+GCF_000845465.1	ViralProj14417	Saimiriine gammaherpesvirus 2							Annotation submitted by NCBI RefSeq	Complete Genome	2000-08-01		1
+GCA_018583145.1	ASM1858314v1	Vombatid gammaherpesvirus 1		V3187/11					Annotation submitted by Veterinary Biosciences, University of Melbourne	Complete Genome	2018-11-27		1
+GCF_018583145.1	ASM1858314v1	Vombatid gammaherpesvirus 1		V3187/11					Annotation submitted by NCBI RefSeq	Complete Genome	2021-06-01		1
+GCA_000839745.1	ViralProj14110	Bovine gammaherpesvirus 4							Annotation submitted by Project P24, Robert Koch-Institut	Complete Genome	2001-02-14		1
+GCF_000839745.1	ViralProj14110	Bovine gammaherpesvirus 4							Annotation submitted by NCBI RefSeq	Complete Genome	2001-02-22		1
+GCA_000839425.1	ViralProj14040	Ateline gammaherpesvirus 3		73						Complete Genome	1998-12-16		1
+GCF_000839425.1	ViralProj14040	Ateline gammaherpesvirus 3		73					Annotation submitted by NCBI RefSeq	Complete Genome	2000-08-01		1
+GCA_027943495.1	ASM2794349v1	human gammaherpesvirus 4								Complete Genome	1993-08-02		1
+GCA_027943465.1	ASM2794346v1	human gammaherpesvirus 4		sLCL-T12.18					Annotation submitted by Contact:Teru Kanda Tohoku Medical and Pharmaceutical University, Division of Microbiology; 1-15-1 Fukumuro, Miyagino-ku, Sendai, Miyagi 983-8536, Japan	Complete Genome	2020-08-19		1
+GCA_027943445.1	ASM2794344v1	human gammaherpesvirus 4		YCCEL1					Annotation submitted by Contact:Teru Kanda Division of Microbiology, Faculty of Medicine, Tohoku Medical and Pharmaceutical University; 4-4-1 Komatsushima, Aoba-ku, Sendai, Miyagi 981-8558, Japan	Complete Genome	2016-02-13		1
+GCA_027943475.1	ASM2794347v1	human gammaherpesvirus 4					YCCEL1-GC1		Annotation submitted by Informatics, Ontario Institute for Cancer Research	Complete Genome	2017-10-25		1
+GCA_027943485.1	ASM2794348v1	human gammaherpesvirus 4					YCCEL1-GC2		Annotation submitted by Informatics, Ontario Institute for Cancer Research	Complete Genome	2017-10-25		1
+GCA_027943455.1	ASM2794345v1	human gammaherpesvirus 4		M81					Annotation submitted by ATV F100, Inserm U1074, DKFZ-German Cancer Research Center	Complete Genome	2013-11-07		1
+GCA_027931395.1	ASM2793139v1	human gammaherpesvirus 4		sLCL-T2.27					Annotation submitted by Contact:Teru Kanda Tohoku Medical and Pharmaceutical University, Division of Microbiology; 1-15-1 Fukumuro, Miyagino-ku, Sendai, Miyagi 983-8536, Japan	Complete Genome	2020-08-19		1
+GCA_027931405.1	ASM2793140v1	human gammaherpesvirus 4					AG876-GC1			Complete Genome	2017-10-25		1
+GCA_027933725.1	ASM2793372v1	human gammaherpesvirus 4		HN15					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027933745.1	ASM2793374v1	human gammaherpesvirus 4		Epstein-Barr virus			IMS_Saliva_5_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027933755.1	ASM2793375v1	human gammaherpesvirus 4		HN2					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027933765.1	ASM2793376v1	human gammaherpesvirus 4		Epstein-Barr virus			IMS_Saliva_90_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027933775.1	ASM2793377v1	human gammaherpesvirus 4		HN5					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027933785.1	ASM2793378v1	human gammaherpesvirus 4					Mutu-GC2		Annotation submitted by Informatics, Ontario Institute for Cancer Research	Complete Genome	2017-10-25		1
+GCA_027933795.1	ASM2793379v1	human gammaherpesvirus 4					Mutu-GC1		Annotation submitted by Informatics, Ontario Institute for Cancer Research	Complete Genome	2017-10-25		1
+GCA_027933805.1	ASM2793380v1	human gammaherpesvirus 4		Mutu					Annotation submitted by Pathology, SL-79, Tulane University Health Sciences Center	Complete Genome	2012-12-05		1
+GCA_027933815.1	ASM2793381v1	human gammaherpesvirus 4					Mutu-GC3		Annotation submitted by Informatics, Ontario Institute for Cancer Research	Complete Genome	2017-10-25		1
+GCA_027933825.1	ASM2793382v1	human gammaherpesvirus 4					Mutu-GC4		Annotation submitted by Informatics, Ontario Institute for Cancer Research	Complete Genome	2017-10-25		1
+GCA_027933835.1	ASM2793383v1	human gammaherpesvirus 4		HN12					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027933845.1	ASM2793384v1	human gammaherpesvirus 4		Epstein-Barr virus			IMS_Saliva_155_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027933855.1	ASM2793385v1	human gammaherpesvirus 4		GD1					Annotation submitted by Department of Experiment Research, Cancer Center of Sun Yat-Sen University	Complete Genome	2006-01-06		1
+GCA_027933865.1	ASM2793386v1	human gammaherpesvirus 4		Epstein-Barr virus			IMS_Saliva_216_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027933885.1	ASM2793388v1	human gammaherpesvirus 4		Epstein-Barr virus			JC_VID41_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027933895.1	ASM2793389v1	human gammaherpesvirus 4		HN3					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027933905.1	ASM2793390v1	human gammaherpesvirus 4		HN16					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027933915.1	ASM2793391v1	human gammaherpesvirus 4		Epstein-Barr virus			IMS_Saliva_187_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027933925.1	ASM2793392v1	human gammaherpesvirus 4		HN7					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027933935.1	ASM2793393v1	human gammaherpesvirus 4		HN14					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027933945.1	ASM2793394v1	human gammaherpesvirus 4		HN1					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027933965.1	ASM2793396v1	human gammaherpesvirus 4		Epstein-Barr virus			JC_039_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027933975.1	ASM2793397v1	human gammaherpesvirus 4		HN13					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027933985.1	Hgammaherpesvirus 4 str UPN1110_PBMC_1.0	human gammaherpesvirus 4		UPN1110_PBMC						Complete Genome	2018-11-22		1
+GCA_027933995.1	ASM2793399v1	human gammaherpesvirus 4		Epstein-Barr virus			JC_VID14_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027934015.1	ASM2793401v1	human gammaherpesvirus 4		HN17					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027934025.1	Hgammaherpesvirus 4 str UPN251_PBMC_1.0	human gammaherpesvirus 4		UPN251_PBMC						Complete Genome	2018-11-22		1
+GCA_027934075.1	Hgammaherpesvirus 4 str UPN495_PBMC_1.0	human gammaherpesvirus 4		UPN495_PBMC						Complete Genome	2018-11-22		1
+GCA_027934085.1	Hgammaherpesvirus 4 str UPN267_PBMC_1.0	human gammaherpesvirus 4		UPN267_PBMC						Complete Genome	2018-11-22		1
+GCA_027934105.1	Hgammaherpesvirus 4 str UPN105_tumor_1.0	human gammaherpesvirus 4		UPN105_tumor						Complete Genome	2018-11-22		1
+GCA_027934125.1	Hgammaherpesvirus 4 str UPN584_PBMC_1.0	human gammaherpesvirus 4		UPN584_PBMC						Complete Genome	2018-11-22		1
+GCA_027934135.1	Hgammaherpesvirus 4 str SNK1_cell_1.0	human gammaherpesvirus 4		SNK1_cell						Complete Genome	2018-11-22		1
+GCA_027934145.1	ASM2793414v1	human gammaherpesvirus 4		HN9					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027934155.1	Hgammaherpesvirus 4 str UPN5575_PBMC_1.0	human gammaherpesvirus 4		UPN5575_PBMC						Complete Genome	2018-11-22		1
+GCA_027934165.1	ASM2793416v1	human gammaherpesvirus 4		Akata					Annotation submitted by Pathology, SL-79, Tulane University Health Sciences Center	Complete Genome	2012-12-05		1
+GCA_027934175.1	ASM2793417v1	human gammaherpesvirus 4					Akata-GC1		Annotation submitted by Informatics, Ontario Institute for Cancer Research	Complete Genome	2017-10-25		1
+GCA_027934185.1	Hgammaherpesvirus 4 str UPN1201_PBMC_1.0	human gammaherpesvirus 4		UPN1201_PBMC						Complete Genome	2018-11-22		1
+GCA_027934215.1	Hgammaherpesvirus 4 str UPN1833_tissue_1.0	human gammaherpesvirus 4		UPN1833_tissue						Complete Genome	2018-11-22		1
+GCA_027934265.1	ASM2793426v1	human gammaherpesvirus 4		Epstein-Barr virus			JC_027_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027934275.1	ASM2793427v1	human gammaherpesvirus 4		Epstein-Barr virus			DF_Tonsil_T156_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027934285.1	Hgammaherpesvirus 4 str UPN4137_tissue_1.0	human gammaherpesvirus 4		UPN4137_tissue						Complete Genome	2018-11-22		1
+GCA_027934295.1	Hgammaherpesvirus 4 str UPN874_PBMC_1.0	human gammaherpesvirus 4		UPN874_PBMC						Complete Genome	2018-11-22		1
+GCA_027934325.1	ASM2793432v1	human gammaherpesvirus 4		HN6					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027934335.1	Hgammaherpesvirus 4 str UPN5087_PBMC_1.0	human gammaherpesvirus 4		UPN5087_PBMC						Complete Genome	2018-11-22		1
+GCA_027934405.1	Hgammaherpesvirus 4 str UPN132_tumor_1.0	human gammaherpesvirus 4		UPN132_tumor						Complete Genome	2018-11-22		1
+GCA_027934445.1	ASM2793444v1	human gammaherpesvirus 4		sLCL-T1.12					Annotation submitted by Contact:Teru Kanda Tohoku Medical and Pharmaceutical University, Division of Microbiology; 1-15-1 Fukumuro, Miyagino-ku, Sendai, Miyagi 983-8536, Japan	Complete Genome	2020-08-19		1
+GCA_027934515.1	ASM2793451v1	human gammaherpesvirus 4		sLCL-T12.20					Annotation submitted by Contact:Teru Kanda Tohoku Medical and Pharmaceutical University, Division of Microbiology; 1-15-1 Fukumuro, Miyagino-ku, Sendai, Miyagi 983-8536, Japan	Complete Genome	2020-08-19		1
+GCA_027934575.1	ASM2793457v1	human gammaherpesvirus 4		GC1					Annotation submitted by Biomedical Sciences, Seoul National University College of Medicine	Complete Genome	2015-04-22		1
+GCA_027934795.1	ASM2793479v1	human gammaherpesvirus 4		HN18					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027934815.1	ASM2793481v1	human gammaherpesvirus 4		Epstein-Barr virus			GK_LY91_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027934825.1	ASM2793482v1	human gammaherpesvirus 4		Epstein-Barr virus			IMS_Saliva_81_BWA		Annotation submitted by Section of Virology, Imperial College London	Complete Genome	2018-05-02		1
+GCA_027934865.1	ASM2793486v1	human gammaherpesvirus 4		HN8					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027934885.1	Hgammaherpesvirus 4 str UPN1926_PBMC_1.0	human gammaherpesvirus 4		UPN1926_PBMC						Complete Genome	2018-11-22		1
+GCA_027934895.1	ASM2793489v1	human gammaherpesvirus 4		HN10					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027934995.1	ASM2793499v1	human gammaherpesvirus 4		SNU-719					Annotation submitted by Contact:Teru Kanda Division of Microbiology, Faculty of Medicine, Tohoku Medical and Pharmaceutical University; 4-4-1 Komatsushima, Aoba-ku, Sendai, Miyagi 981-8558, Japan	Complete Genome	2016-02-13		1
+GCA_027935045.1	Hgammaherpesvirus 4 str UPN311_CD56+_1.0	human gammaherpesvirus 4		UPN311_CD56+						Complete Genome	2018-11-22		1
+GCA_027935065.1	ASM2793506v1	human gammaherpesvirus 4		sLCL-T3.27					Annotation submitted by Contact:Teru Kanda Tohoku Medical and Pharmaceutical University, Division of Microbiology; 1-15-1 Fukumuro, Miyagino-ku, Sendai, Miyagi 983-8536, Japan	Complete Genome	2020-08-19		1
+GCA_027935155.1	ASM2793515v1	human gammaherpesvirus 4		sLCL-T12.22					Annotation submitted by Contact:Teru Kanda Tohoku Medical and Pharmaceutical University, Division of Microbiology; 1-15-1 Fukumuro, Miyagino-ku, Sendai, Miyagi 983-8536, Japan	Complete Genome	2020-08-19		1
+GCA_027935245.1	ASM2793524v1	human gammaherpesvirus 4		HN11					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027935275.1	ASM2793527v1	human gammaherpesvirus 4		HN4					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; NO. 110 Xiangya Road, Changsha, Hunan 410008, China	Complete Genome	2015-01-13		1
+GCA_027935345.1	Hgammaherpesvirus 4 str UPN1756_PBMC_1.0	human gammaherpesvirus 4		UPN1756_PBMC						Complete Genome	2018-11-22		1
+GCA_027935355.1	Hgammaherpesvirus 4 str UPN573_PBMC_1.0	human gammaherpesvirus 4		UPN573_PBMC						Complete Genome	2018-11-22		1
+GCA_027935405.1	Hgammaherpesvirus 4 str UPN257_PBMC_1.0	human gammaherpesvirus 4		UPN257_PBMC						Complete Genome	2018-11-22		1
+GCA_027935535.1	ASM2793553v1	human gammaherpesvirus 4		sLCL-T12.11					Annotation submitted by Contact:Teru Kanda Tohoku Medical and Pharmaceutical University, Division of Microbiology; 1-15-1 Fukumuro, Miyagino-ku, Sendai, Miyagi 983-8536, Japan	Complete Genome	2020-08-19		1
+GCA_027935575.1	ASM2793557v1	human gammaherpesvirus 4		Raji					Annotation submitted by Research Unit Gene Vectors, Helmholtz Center Munich, German Research Center for Environmental Health	Complete Genome	2014-09-09		1
+GCA_027935615.1	Hgammaherpesvirus 4 str UPN582_PBMC_1.0	human gammaherpesvirus 4		UPN582_PBMC						Complete Genome	2018-11-22		1
+GCA_027935625.1	Hgammaherpesvirus 4 str UPN3707_PBMC_1.0	human gammaherpesvirus 4		UPN3707_PBMC						Complete Genome	2018-11-22		1
+GCA_027935685.1	rMSHJ assembly	human gammaherpesvirus 4		rMSHJ					Annotation submitted by F100, DKFZ	Complete Genome	2020-01-13		1
+GCA_027935965.1	Hgammaherpesvirus 4 str UPN4314_PBMC_1.0	human gammaherpesvirus 4		UPN4314_PBMC						Complete Genome	2018-11-22		1
+GCA_027935995.1	Hgammaherpesvirus 4 str UPN88_CD56+-3_1.0	human gammaherpesvirus 4		UPN88_CD56+-3						Complete Genome	2018-11-22		1
+GCA_027938635.1	Hgammaherpesvirus 4 str UPN2654_PBMC_1.0	human gammaherpesvirus 4		UPN2654_PBMC						Complete Genome	2018-11-22		1
+GCA_000872045.1	ViralProj20959	human gammaherpesvirus 4		AG876						Complete Genome	2005-11-28		1
+GCF_000872045.1	ViralProj20959	Human herpesvirus 4 type 2		AG876					Annotation submitted by NCBI RefSeq	Complete Genome	2007-04-03		1
+GCA_027936505.1	ASM2793650v1	Human gammaherpesvirus 8								Complete Genome	2019-10-28		1
+GCA_027939365.1	ASM2793936v1	Human gammaherpesvirus 8							Annotation submitted by Institute of Virology, Hannover Medical School	Complete Genome	2015-04-23		1
+GCA_027939375.1	ASM2793937v1	Human gammaherpesvirus 8		JSC-1						Complete Genome	2019-01-31		1
+GCA_027939385.1	ASM2793938v1	Human gammaherpesvirus 8		JSC-1						Complete Genome	2021-12-03		1
+GCA_027939395.1	ASM2793939v1	Human gammaherpesvirus 8		JSC-1						Complete Genome	2009-10-21		1
+GCA_027939415.1	ASM2793941v1	Human gammaherpesvirus 8		SPEL						Complete Genome	2016-06-27		1
+GCA_027939435.1	ASM2793943v1	Human gammaherpesvirus 8		UNC_RM_30039265					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939445.1	ASM2793944v1	Human gammaherpesvirus 8		UNC_RM_30039264					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939455.1	ASM2793945v1	Human gammaherpesvirus 8		UNC_BCBL-1					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939465.1	ASM2793946v1	Human gammaherpesvirus 8		UNC_RM_30035668					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939475.1	ASM2793947v1	Human gammaherpesvirus 8		UNC_RM_30004479					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939485.1	ASM2793948v1	Human gammaherpesvirus 8		UNC_RM_269					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939495.1	ASM2793949v1	Human gammaherpesvirus 8		UNC_RM_161					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939505.1	ASM2793950v1	Human gammaherpesvirus 8		UNC_RM_216					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939515.1	ASM2793951v1	Human gammaherpesvirus 8		UNC_RM_64					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939525.1	ASM2793952v1	Human gammaherpesvirus 8		UNC_RM_52					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939535.1	ASM2793953v1	Human gammaherpesvirus 8		UNC_RM_167					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939545.1	ASM2793954v1	Human gammaherpesvirus 8		UNC_RM_162					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939555.1	ASM2793955v1	Human gammaherpesvirus 8		UNC_RM_23					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939565.1	ASM2793956v1	Human gammaherpesvirus 8		UNC_RM_98					Annotation submitted by Microbiology and Immunology, University of North Carolina	Complete Genome	2022-02-17		1
+GCA_027939575.1	ASM2793957v1	Human gammaherpesvirus 8					U156-B		Annotation submitted by Microbiology, University of Washington	Complete Genome	2022-06-22		1
+GCA_027939585.1	ASM2793958v1	Human gammaherpesvirus 8					U048-E		Annotation submitted by Microbiology, University of Washington	Complete Genome	2022-06-22		1
+GCA_027939605.1	ASM2793960v1	Human gammaherpesvirus 8					U156-C		Annotation submitted by Microbiology, University of Washington	Complete Genome	2022-06-22		1
+GCA_027939645.1	ASM2793964v1	Human gammaherpesvirus 8					U216-D		Annotation submitted by Microbiology, University of Washington	Complete Genome	2022-06-22		1
+GCA_027939655.1	ASM2793965v1	Human gammaherpesvirus 8					U215-D		Annotation submitted by Microbiology, University of Washington	Complete Genome	2022-06-22		1
+GCA_027939665.1	ASM2793966v1	Human gammaherpesvirus 8		BC1_UNC					Annotation submitted by Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill	Complete Genome	2019-10-28		1
+GCA_027939685.1	ASM2793968v1	Human gammaherpesvirus 8					U021-E		Annotation submitted by Microbiology, University of Washington	Complete Genome	2022-06-22		1
+GCA_027939705.1	ASM2793970v1	Human gammaherpesvirus 8					U021-C		Annotation submitted by Microbiology, University of Washington	Complete Genome	2022-06-22		1
+GCA_027939715.1	ASM2793971v1	Human gammaherpesvirus 8		Miyako2						Complete Genome	2017-10-25		1
+GCA_027939725.1	ASM2793972v1	Human gammaherpesvirus 8		Miyako1						Complete Genome	2017-10-25		1
+GCA_027939735.1	ASM2793973v1	Human gammaherpesvirus 8		Japan1						Complete Genome	2017-10-25		1
+GCA_027939745.1	ASM2793974v1	Human gammaherpesvirus 8		UNC_KICS010					Annotation submitted by Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill	Complete Genome	2019-10-28		1
+GCA_027939755.1	ASM2793975v1	Human gammaherpesvirus 8		Miyako3						Complete Genome	2017-10-25		1
+GCA_027939765.1	ASM2793976v1	Human gammaherpesvirus 8		UNC_KICS009					Annotation submitted by Lineberger Comprehensive Cancer Center, University of North Carolina at Chapel Hill	Complete Genome	2019-10-28		1
+GCA_027939775.1	ASM2793977v1	Human gammaherpesvirus 8		DG1						Complete Genome	2012-10-01		1
+GCA_027940935.1	ASM2794093v1	Ovine gammaherpesvirus 2							Annotation submitted by Animal Disease Research Unit, USDA-ARS/Washington State University	Complete Genome	2005-10-26		1
+GCA_027930515.1	ASM2793051v1	Equid gammaherpesvirus 2		G9/92					Annotation submitted by MRC-University of Glasgow Centre for Virus Research	Complete Genome	2014-10-23		1
+GCA_027930525.1	ASM2793052v1	Equid gammaherpesvirus 2		1039/94					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930535.1	ASM2793053v1	Equid gammaherpesvirus 2		H5-91/2018					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930545.1	ASM2793054v1	Equid gammaherpesvirus 2		691/82					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930555.1	ASM2793055v1	Equid gammaherpesvirus 2		9951E/69					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930565.1	ASM2793056v1	Equid gammaherpesvirus 2		H2-25/2018					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930575.1	ASM2793057v1	Equid gammaherpesvirus 2		Fin150/72					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930585.1	ASM2793058v1	Equid gammaherpesvirus 2		H5-57/2018					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930595.1	ASM2793059v1	Equid gammaherpesvirus 2		H4-147/2018					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930605.1	ASM2793060v1	Equid gammaherpesvirus 2		H4-18/2018					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930615.1	ASM2793061v1	Equid gammaherpesvirus 2		2-16/67					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930625.1	ASM2793062v1	Equid gammaherpesvirus 2		Fin60/72					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930635.1	ASM2793063v1	Equid gammaherpesvirus 2		H5-60/2018					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930645.1	ASM2793064v1	Equid gammaherpesvirus 2		Fin180/72					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930655.1	ASM2793065v1	Equid gammaherpesvirus 2		1-141/67					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930665.1	ASM2793066v1	Equid gammaherpesvirus 2		ER34/67					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930675.1	ASM2793067v1	Equid gammaherpesvirus 2		3/2018					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930685.1	ASM2793068v1	Equid gammaherpesvirus 2		H3-80/2018					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027930695.1	ASM2793069v1	Equid gammaherpesvirus 5					EHV5.2-141		Annotation submitted by Veterinary and Agricultural Science, University of Melbourne	Complete Genome	2017-01-06		1
+GCA_027931385.1	ASM2793138v1	Equid gammaherpesvirus 2		157IFEye/69					Annotation submitted by Veterinary and Agricultural Sciences, University of Melbourne	Complete Genome	2022-07-14		1
+GCA_027935985.1	SgGHV-1	Saguinine gammaherpesvirus 1		S338D						Complete Genome	2022-03-24		1
+GCA_027936155.1	ASM2793615v1	Alcelaphine gammaherpesvirus 1		C500					Annotation submitted by Immunology-Vaccinology, Faculty of Veterinary Medicine, University of Liege	Complete Genome	2016-11-07		1
+GCA_027936525.1	MHV-1	Marmot herpesvirus 1		HW99						Complete Genome	2022-03-24		1
+GCA_027939695.1	ASM2793969v1	Alcelaphine gammaherpesvirus 1		C500					Annotation submitted by Immunology-Vaccinology, Faculty of Veterinary Medicine, University of Liege	Complete Genome	2016-11-07		1
+GCA_027940635.1	ASM2794063v1	Alcelaphine gammaherpesvirus 1		WC11					Annotation submitted by Immunology-Vaccinology, Faculty of Veterinary Medicine, University of Liege	Complete Genome	2019-08-06		1
+GCA_027940855.1	ASM2794085v1	Macacine gammaherpesvirus 5					rRRVgag-delta-gL-LDNA			Complete Genome	2019-10-10		1
+GCA_027940945.1	ASM2794094v1	Macacine gammaherpesvirus 5					RRV-YFP-wt			Complete Genome	2019-12-10		1
+GCA_027940955.1	ASM2794095v1	Macacine gammaherpesvirus 5					RRV-YFP-delta-gL			Complete Genome	2019-12-10		1
+GCA_027940965.1	ASM2794096v1	Macacine gammaherpesvirus 5					RRVmmu 209-07			Complete Genome	2019-10-18		1
+GCA_027940985.1	ASM2794098v1	Macaca fuscata rhadinovirus					12E2		Annotation submitted by Vaccine and Gene Therapy Institute, Oregon Health and Science University	Complete Genome	2011-12-23		1
+GCA_027940995.1	ASM2794099v1	Macaca fuscata rhadinovirus					3A1		Annotation submitted by Vaccine and Gene Therapy Institute, Oregon Health and Science University	Complete Genome	2011-12-23		1
+GCA_027941005.1	ASM2794100v1	Alcelaphine gammaherpesvirus 1		WC11						Complete Genome	2017-10-06		1
+GCA_031120835.1	SPAdes	Murine herpesvirus strain 72		72			Vir ustav BMC SAV		Annotation submitted by Molecular Biology, Science Park, Comenius University	Complete Genome	2022-04-01		1
+GCA_031120845.1	SPAdes	Murine herpesvirus strain 4556		4556			Vir ustav BMC SAV		Annotation submitted by Molecular Biology, Science Park, Comenius University	Complete Genome	2022-04-01		1
+GCA_031164645.1	ASM3116464v1	Molossus molossus gammaherpesvirus 1					Momo GHV-1		Annotation submitted by Laboratoire des Interactions Virus-Hotes, Institut Pasteur de la Guyane	Complete Genome	2017-02-17		1
+GCA_027935515.1	ASM2793551v1	macacine gammaherpesvirus 13					HVMA		Annotation submitted by Division of Experimental Virology, Jena University Hospital	Chromosome	2018-09-19		1
+GCF_027935515.1	ASM2793551v1	macacine gammaherpesvirus 13					HVMA		Annotation submitted by NCBI RefSeq	Chromosome	2023-05-04		1
+GCA_027934115.1	Hgammaherpesvirus 4 str UPN484_PBMC_1.0	human gammaherpesvirus 4		UPN484_PBMC						Chromosome	2018-11-22		1
+GCA_027935085.1	ASM2793508v1	human gammaherpesvirus 4					YCCEL1		Annotation submitted by Department of Pathology, The Third Affiliated Hospital, Sun Yat-sen University	Chromosome	2017-08-22		1
+GCA_027934095.1	Hgammaherpesvirus 4 str UPN140_tumor_1.0	human gammaherpesvirus 4		UPN140_tumor						Chromosome	2018-11-22		1
+GCA_027934465.1	Hgammaherpesvirus 4 str UPN301_CD56+_1.0	human gammaherpesvirus 4		UPN301_CD56+						Chromosome	2018-11-22		1
+GCA_027934065.1	Hgammaherpesvirus 4 str UPN107_PBMC_1.0	human gammaherpesvirus 4		UPN107_PBMC						Chromosome	2018-11-22		1
+GCA_027934045.1	Hgammaherpesvirus 4 str SNT13_cell_1.0	human gammaherpesvirus 4		SNT13_cell						Chromosome	2018-11-22		1
+GCA_027934455.1	Hgammaherpesvirus 4 str UPN262_PBMC_1.0	human gammaherpesvirus 4		UPN262_PBMC						Chromosome	2018-11-22		1
+GCA_027934255.1	Hgammaherpesvirus 4 str UPN366_CD56+_1.0	human gammaherpesvirus 4		UPN366_CD56+						Chromosome	2018-11-22		1
+GCA_027934385.1	Hgammaherpesvirus 4 str UPN3198_PBMC_1.0	human gammaherpesvirus 4		UPN3198_PBMC						Chromosome	2018-11-22		1
+GCA_027934505.1	Hgammaherpesvirus 4 str UPN266_PBMC_1.0	human gammaherpesvirus 4		UPN266_PBMC						Chromosome	2018-11-22		1
+GCA_027934665.1	Hgammaherpesvirus 4 str UPN105_PBMC_1.0	human gammaherpesvirus 4		UPN105_PBMC						Chromosome	2018-11-22		1
+GCA_027934605.1	Hgammaherpesvirus 4 str UPN112_PBMC_1.0	human gammaherpesvirus 4		UPN112_PBMC						Chromosome	2018-11-22		1
+GCA_027934715.1	Hgammaherpesvirus 4 str UPN114_tumor_1.0	human gammaherpesvirus 4		UPN114_tumor						Chromosome	2018-11-22		1
+GCA_027934485.1	Hgammaherpesvirus 4 str UPN260_PBMC_1.0	human gammaherpesvirus 4		UPN260_PBMC						Chromosome	2018-11-22		1
+GCA_027934525.1	Hgammaherpesvirus 4 str UPN498_PBMC_1.0	human gammaherpesvirus 4		UPN498_PBMC						Chromosome	2018-11-22		1
+GCA_027934635.1	Hgammaherpesvirus 4 str UPN252_PBMC_1.0	human gammaherpesvirus 4		UPN252_PBMC						Chromosome	2018-11-22		1
+GCA_027934725.1	Hgammaherpesvirus 4 str UPN366_CD3+_1.0	human gammaherpesvirus 4		UPN366_CD3+						Chromosome	2018-11-22		1
+GCA_027934555.1	Hgammaherpesvirus 4 str UPN310_CD56+_1.0	human gammaherpesvirus 4		UPN310_CD56+						Chromosome	2018-11-22		1
+GCA_027935035.1	Hgammaherpesvirus 4 str UPN106_PBMC_1.0	human gammaherpesvirus 4		UPN106_PBMC						Chromosome	2018-11-22		1
+GCA_027934005.1	Hgammaherpesvirus 4 str UPN3300_PBMC_1.0	human gammaherpesvirus 4		UPN3300_PBMC						Chromosome	2018-11-22		1
+GCA_027934205.1	Hgammaherpesvirus 4 str UPN136_tumor_1.0	human gammaherpesvirus 4		UPN136_tumor						Chromosome	2018-11-22		1
+GCA_027934695.1	Hgammaherpesvirus 4 str UPN111_PBMC_1.0	human gammaherpesvirus 4		UPN111_PBMC						Chromosome	2018-11-22		1
+GCA_027934435.1	Hgammaherpesvirus 4 str UPN3448_PBMC_1.0	human gammaherpesvirus 4		UPN3448_PBMC						Chromosome	2018-11-22		1
+GCA_027934755.1	Hgammaherpesvirus 4 str UPN571_CD3+_1.0	human gammaherpesvirus 4		UPN571_CD3+						Chromosome	2018-11-22		1
+GCA_027934785.1	Hgammaherpesvirus 4 str UPN1802_PBMC_1.0	human gammaherpesvirus 4		UPN1802_PBMC						Chromosome	2018-11-22		1
+GCA_027934775.1	Hgammaherpesvirus 4 str UPN259_PBMC_1.0	human gammaherpesvirus 4		UPN259_PBMC						Chromosome	2018-11-22		1
+GCA_027935255.1	Hgammaherpesvirus 4 str UPN123_tumor_1.0	human gammaherpesvirus 4		UPN123_tumor						Chromosome	2018-11-22		1
+GCA_027934935.1	Hgammaherpesvirus 4 str UPN539_PBMC_1.0	human gammaherpesvirus 4		UPN539_PBMC						Chromosome	2018-11-22		1
+GCA_027935425.1	Hgammaherpesvirus 4 str UPN417_PBMC_1.0	human gammaherpesvirus 4		UPN417_PBMC						Chromosome	2018-11-22		1
+GCA_027935295.1	Hgammaherpesvirus 4 str UPN110_PBMC_1.0	human gammaherpesvirus 4		UPN110_PBMC						Chromosome	2018-11-22		1
+GCA_027935205.1	Hgammaherpesvirus 4 str UPN102_PBMC_1.0	human gammaherpesvirus 4		UPN102_PBMC						Chromosome	2018-11-22		1
+GCA_027935225.1	Hgammaherpesvirus 4 str UPN108_tumor_1.0	human gammaherpesvirus 4		UPN108_tumor						Chromosome	2018-11-22		1
+GCA_027935455.1	Hgammaherpesvirus 4 str UPN417_CD56+_1.0	human gammaherpesvirus 4		UPN417_CD56+						Chromosome	2018-11-22		1
+GCA_027935475.1	Hgammaherpesvirus 4 str UPN417_CD3+_1.0	human gammaherpesvirus 4		UPN417_CD3+						Chromosome	2018-11-22		1
+GCA_027935565.1	Hgammaherpesvirus 4 str UPN494_CD56+_1.0	human gammaherpesvirus 4		UPN494_CD56+						Chromosome	2018-11-22		1
+GCA_027935595.1	Hgammaherpesvirus 4 str UPN494_CD3+_1.0	human gammaherpesvirus 4		UPN494_CD3+						Chromosome	2018-11-22		1
+GCA_027935895.1	Hgammaherpesvirus 4 str UPN1789_PBMC_1.0	human gammaherpesvirus 4		UPN1789_PBMC						Chromosome	2018-11-22		1
+GCA_027935725.1	Hgammaherpesvirus 4 str SNT8_cell_1.0	human gammaherpesvirus 4		SNT8_cell						Chromosome	2018-11-22		1
+GCA_027935055.1	Hgammaherpesvirus 4 str UPN1113_PBMC_1.0	human gammaherpesvirus 4		UPN1113_PBMC						Chromosome	2018-11-22		1
+GCA_027936085.1	Hgammaherpesvirus 4 str UPN88_CD56+-1_1.0	human gammaherpesvirus 4		UPN88_CD56+-1						Chromosome	2018-11-22		1
+GCA_027936025.1	Hgammaherpesvirus 4 str UPN1106_PBMC_1.0	human gammaherpesvirus 4		UPN1106_PBMC						Chromosome	2018-11-22		1
+GCA_027935695.1	ASM2793569v1	human gammaherpesvirus 4		GD2					Annotation submitted by Department of Experimental Research, Cancer Center, Sun Yat-sen University	Chromosome	2011-08-09		1
+GCA_027934705.1	rMSHJ assembly	human gammaherpesvirus 4		IM-3					Annotation submitted by F100, DKFZ	Chromosome	2020-01-13		1
+GCA_027934945.1	ASM2793494v1	human gammaherpesvirus 4					GDGC1		Annotation submitted by Department of Pathology, The Third Affiliated Hospital, Sun Yat-sen University	Chromosome	2017-08-22		1
+GCA_027935865.1	Hgammaherpesvirus 4 str UPN326_PBMC_1.0	human gammaherpesvirus 4		UPN326_PBMC						Chromosome	2018-11-22		1
+GCA_027935775.1	Hgammaherpesvirus 4 str UPN486_PBMC_1.0	human gammaherpesvirus 4		UPN486_PBMC						Chromosome	2018-11-22		1
+GCA_027936165.1	Hgammaherpesvirus 4 str UPN412_PBMC_1.0	human gammaherpesvirus 4		UPN412_PBMC						Chromosome	2018-11-22		1
+GCA_027934395.1	Hgammaherpesvirus 4 str UPN3621_PBMC_1.0	human gammaherpesvirus 4		UPN3621_PBMC						Chromosome	2018-11-22		1
+GCA_027934495.1	Hgammaherpesvirus 4 str UPN1758_PBMC_1.0	human gammaherpesvirus 4		UPN1758_PBMC						Chromosome	2018-11-22		1
+GCA_027934225.1	Hgammaherpesvirus 4 str UPN3755_tissue_1.0	human gammaherpesvirus 4		UPN3755_tissue						Chromosome	2018-11-22		1
+GCA_027934375.1	Hgammaherpesvirus 4 str UPN1901_tissue_1.0	human gammaherpesvirus 4		UPN1901_tissue						Chromosome	2018-11-22		1
+GCA_027938565.1	Hgammaherpesvirus 4 str UPN2329_PBMC_1.0	human gammaherpesvirus 4		UPN2329_PBMC						Chromosome	2018-11-22		1
+GCA_027935315.1	Hgammaherpesvirus 4 str UPN404_CD3+_1.0	human gammaherpesvirus 4		UPN404_CD3+						Chromosome	2018-11-22		1
+GCA_027936125.1	Hgammaherpesvirus 4 str UPN412_CD56+_1.0	human gammaherpesvirus 4		UPN412_CD56+						Chromosome	2018-11-22		1
+GCA_027934355.1	Hgammaherpesvirus 4 str UPN93_gdT-2_1.0	human gammaherpesvirus 4		UPN93_gdT-2						Chromosome	2018-11-22		1
+GCA_027935385.1	Hgammaherpesvirus 4 str UPN404_CD56+_1.0	human gammaherpesvirus 4		UPN404_CD56+						Chromosome	2018-11-22		1
+GCA_027935235.1	Hgammaherpesvirus 4 str SNT15_cell_1.0	human gammaherpesvirus 4		SNT15_cell						Chromosome	2018-11-22		1
+GCA_027935185.1	Hgammaherpesvirus 4 str UPN263_PBMC_1.0	human gammaherpesvirus 4		UPN263_PBMC						Chromosome	2018-11-22		1
+GCA_027935845.1	Hgammaherpesvirus 4 str UPN128_tumor_1.0	human gammaherpesvirus 4		UPN128_tumor						Chromosome	2018-11-22		1
+GCA_027935265.1	Hgammaherpesvirus 4 str UPN365_CD56+_1.0	human gammaherpesvirus 4		UPN365_CD56+						Chromosome	2018-11-22		1
+GCA_027934625.1	Hgammaherpesvirus 4 str UPN97_PBMC_1.0	human gammaherpesvirus 4		UPN97_PBMC						Chromosome	2018-11-22		1
+GCA_027935375.1	Hgammaherpesvirus 4 str UPN104_PBMC_1.0	human gammaherpesvirus 4		UPN104_PBMC						Chromosome	2018-11-22		1
+GCA_027935025.1	Hgammaherpesvirus 4 str UPN563_CD3+_1.0	human gammaherpesvirus 4		UPN563_CD3+						Chromosome	2018-11-22		1
+GCA_027935125.1	Hgammaherpesvirus 4 str UPN132_PBMC_1.0	human gammaherpesvirus 4		UPN132_PBMC						Chromosome	2018-11-22		1
+GCA_027936215.1	Hgammaherpesvirus 4 str UPN412_CD3+_1.0	human gammaherpesvirus 4		UPN412_CD3+						Chromosome	2018-11-22		1
+GCA_027935165.1	Hgammaherpesvirus 4 str UPN497_PBMC_1.0	human gammaherpesvirus 4		UPN497_PBMC						Chromosome	2018-11-22		1
+GCA_027934685.1	Hgammaherpesvirus 4 str KAI3_cell_1.0	human gammaherpesvirus 4		KAI3_cell						Chromosome	2018-11-22		1
+GCA_027934235.1	Hgammaherpesvirus 4 str UPN563_CD56+_1.0	human gammaherpesvirus 4		UPN563_CD56+						Chromosome	2018-11-22		1
+GCA_027934615.1	Hgammaherpesvirus 4 str UPN306_CD56+_1.0	human gammaherpesvirus 4		UPN306_CD56+						Chromosome	2018-11-22		1
+GCA_027934535.1	Hgammaherpesvirus 4 str UPN307_CD56+_1.0	human gammaherpesvirus 4		UPN307_CD56+						Chromosome	2018-11-22		1
+GCA_027934765.1	Hgammaherpesvirus 4 str UPN142_gdT-2_1.0	human gammaherpesvirus 4		UPN142_gdT-2						Chromosome	2018-11-22		1
+GCA_027935175.1	Hgammaherpesvirus 4 str UPN142_PBMC_1.0	human gammaherpesvirus 4		UPN142_PBMC						Chromosome	2018-11-22		1
+GCA_027934245.1	Hgammaherpesvirus 4 str UPN3065_PBMC_1.0	human gammaherpesvirus 4		UPN3065_PBMC						Chromosome	2018-11-22		1
+GCA_027934835.1	Hgammaherpesvirus 4 str UPN261_PBMC_1.0	human gammaherpesvirus 4		UPN261_PBMC						Chromosome	2018-11-22		1
+GCA_027934905.1	Hgammaherpesvirus 4 str UPN258_PBMC_1.0	human gammaherpesvirus 4		UPN258_PBMC						Chromosome	2018-11-22		1
+GCA_027935525.1	Hgammaherpesvirus 4 str UPN365_CD3+_1.0	human gammaherpesvirus 4		UPN365_CD3+						Chromosome	2018-11-22		1
+GCA_027935105.1	Hgammaherpesvirus 4 str UPN125_PBMC_1.0	human gammaherpesvirus 4		UPN125_PBMC						Chromosome	2018-11-22		1
+GCA_027935075.1	Hgammaherpesvirus 4 str UPN113_PBMC_1.0	human gammaherpesvirus 4		UPN113_PBMC						Chromosome	2018-11-22		1
+GCA_027935095.1	Hgammaherpesvirus 4 str UPN142_gdT-1_1.0	human gammaherpesvirus 4		UPN142_gdT-1						Chromosome	2018-11-22		1
+GCA_027935365.1	Hgammaherpesvirus 4 str UPN109_PBMC_1.0	human gammaherpesvirus 4		UPN109_PBMC						Chromosome	2018-11-22		1
+GCA_027934415.1	Hgammaherpesvirus 4 str UPN571_CD56+_1.0	human gammaherpesvirus 4		UPN571_CD56+						Chromosome	2018-11-22		1
+GCA_027934915.1	Hgammaherpesvirus 4 str UPN563_CD19+_1.0	human gammaherpesvirus 4		UPN563_CD19+						Chromosome	2018-11-22		1
+GCA_027935885.1	Hgammaherpesvirus 4 str UPN128_PBMC_1.0	human gammaherpesvirus 4		UPN128_PBMC						Chromosome	2018-11-22		1
+GCA_027934875.1	Hgammaherpesvirus 4 str UPN130_tumor_1.0	human gammaherpesvirus 4		UPN130_tumor						Chromosome	2018-11-22		1
+GCA_027934985.1	Hgammaherpesvirus 4 str UPN1101_PBMC_1.0	human gammaherpesvirus 4		UPN1101_PBMC						Chromosome	2018-11-22		1
+GCA_027934675.1	Hgammaherpesvirus 4 str UPN519_PBMC_1.0	human gammaherpesvirus 4		UPN519_PBMC						Chromosome	2018-11-22		1
+GCA_027934655.1	Hgammaherpesvirus 4 str UPN554_PBMC_1.0	human gammaherpesvirus 4		UPN554_PBMC						Chromosome	2018-11-22		1
+GCA_027934745.1	Hgammaherpesvirus 4 str UPN1202_PBMC_1.0	human gammaherpesvirus 4		UPN1202_PBMC						Chromosome	2018-11-22		1
+GCA_027935195.1	Hgammaherpesvirus 4 str UPN1757_PBMC_1.0	human gammaherpesvirus 4		UPN1757_PBMC						Chromosome	2018-11-22		1
+GCA_027934425.1	Hgammaherpesvirus 4 str UPN1813_PBMC_1.0	human gammaherpesvirus 4		UPN1813_PBMC						Chromosome	2018-11-22		1
+GCA_027934855.1	Hgammaherpesvirus 4 str UPN253_PBMC_1.0	human gammaherpesvirus 4		UPN253_PBMC						Chromosome	2018-11-22		1
+GCA_027934645.1	Hgammaherpesvirus 4 str UPN255_PBMC_1.0	human gammaherpesvirus 4		UPN255_PBMC						Chromosome	2018-11-22		1
+GCA_027935115.1	Hgammaherpesvirus 4 str SNT16_cell_1.0	human gammaherpesvirus 4		SNT16_cell						Chromosome	2018-11-22		1
+GCA_027934565.1	Hgammaherpesvirus 4 str UPN99_PBMC_1.0	human gammaherpesvirus 4		UPN99_PBMC						Chromosome	2018-11-22		1
+GCA_027934965.1	Hgammaherpesvirus 4 str UPN265_PBMC_1.0	human gammaherpesvirus 4		UPN265_PBMC						Chromosome	2018-11-22		1
+GCA_027935305.1	Hgammaherpesvirus 4 str UPN404_PBMC_1.0	human gammaherpesvirus 4		UPN404_PBMC						Chromosome	2018-11-22		1
+GCA_027935555.1	Hgammaherpesvirus 4 str UPN1002_PBMC_1.0	human gammaherpesvirus 4		UPN1002_PBMC						Chromosome	2018-11-22		1
+GCA_027935005.1	Hgammaherpesvirus 4 str UPN1104_PBMC_1.0	human gammaherpesvirus 4		UPN1104_PBMC						Chromosome	2018-11-22		1
+GCA_027934475.1	Hgammaherpesvirus 4 str SNK10_cell_1.0	human gammaherpesvirus 4		SNK10_cell						Chromosome	2018-11-22		1
+GCA_027935325.1	Hgammaherpesvirus 4 str UPN1003_PBMC_1.0	human gammaherpesvirus 4		UPN1003_PBMC						Chromosome	2018-11-22		1
+GCA_027934735.1	Hgammaherpesvirus 4 str UPN138_tumor_1.0	human gammaherpesvirus 4		UPN138_tumor						Chromosome	2018-11-22		1
+GCA_027934805.1	Hgammaherpesvirus 4 str UPN136_PBMC_1.0	human gammaherpesvirus 4		UPN136_PBMC						Chromosome	2018-11-22		1
+GCA_027938425.1	Hgammaherpesvirus 4 str UPN1120_PBMC_1.0	human gammaherpesvirus 4		UPN1120_PBMC						Chromosome	2018-11-22		1
+GCA_027935675.1	Hgammaherpesvirus 4 str UPN431_CD19+_1.0	human gammaherpesvirus 4		UPN431_CD19+						Chromosome	2018-11-22		1
+GCA_027938575.1	Hgammaherpesvirus 4 str UPN405_CD3+_1.0	human gammaherpesvirus 4		UPN405_CD3+						Chromosome	2018-11-22		1
+GCA_027934545.1	Hgammaherpesvirus 4 str UPN375_CD3+_1.0	human gammaherpesvirus 4		UPN375_CD3+						Chromosome	2018-11-22		1
+GCA_027938905.1	Hgammaherpesvirus 4 str UPN5173_PBMC_1.0	human gammaherpesvirus 4		UPN5173_PBMC						Chromosome	2018-11-22		1
+GCA_027935655.1	Hgammaherpesvirus 4 str UPN303_CD56+_1.0	human gammaherpesvirus 4		UPN303_CD56+						Chromosome	2018-11-22		1
+GCA_027935415.1	Hgammaherpesvirus 4 str UPN264_PBMC_1.0	human gammaherpesvirus 4		UPN264_PBMC						Chromosome	2018-11-22		1
+GCA_027935495.1	Hgammaherpesvirus 4 str UPN322_CD3+_1.0	human gammaherpesvirus 4		UPN322_CD3+						Chromosome	2018-11-22		1
+GCA_027934845.1	Hgammaherpesvirus 4 str UPN1102_PBMC_1.0	human gammaherpesvirus 4		UPN1102_PBMC						Chromosome	2018-11-22		1
+GCA_027935135.1	Hgammaherpesvirus 4 str UPN18_PBMC_1.0	human gammaherpesvirus 4		UPN18_PBMC						Chromosome	2018-11-22		1
+GCA_027934595.1	Hgammaherpesvirus 4 str UPN185_PBMC_1.0	human gammaherpesvirus 4		UPN185_PBMC						Chromosome	2018-11-22		1
+GCA_027935395.1	Hgammaherpesvirus 4 str UPN12_PBMC_1.0	human gammaherpesvirus 4		UPN12_PBMC						Chromosome	2018-11-22		1
+GCA_027934585.1	ASM2793458v1	human gammaherpesvirus 4					SNU-719		Annotation submitted by Department of Pathology, The Third Affiliated Hospital, Sun Yat-sen University	Chromosome	2017-08-22		1
+GCA_027935145.1	Hgammaherpesvirus 4 str UPN22_PBMC_1.0	human gammaherpesvirus 4		UPN22_PBMC						Chromosome	2018-11-22		1
+GCA_027935015.1	Hgammaherpesvirus 4 str UPN114_PBMC_1.0	human gammaherpesvirus 4		UPN114_PBMC						Chromosome	2018-11-22		1
+GCA_027935485.1	Hgammaherpesvirus 4 str UPN463_PBMC_1.0	human gammaherpesvirus 4		UPN463_PBMC						Chromosome	2018-11-22		1
+GCA_027934955.1	Hgammaherpesvirus 4 str UPN98_PBMC_1.0	human gammaherpesvirus 4		UPN98_PBMC						Chromosome	2018-11-22		1
+GCA_027935215.1	Hgammaherpesvirus 4 str UPN15_PBMC_1.0	human gammaherpesvirus 4		UPN15_PBMC						Chromosome	2018-11-22		1
+GCA_027935745.1	Hgammaherpesvirus 4 str UPN431_CD56+_1.0	human gammaherpesvirus 4		UPN431_CD56+						Chromosome	2018-11-22		1
+GCA_027935755.1	Hgammaherpesvirus 4 str UPN431_CD3+_1.0	human gammaherpesvirus 4		UPN431_CD3+						Chromosome	2018-11-22		1
+GCA_027934315.1	ASM2793431v1	human gammaherpesvirus 4		HNNPC3						Chromosome	2017-05-02		1
+GCA_027934035.1	ASM2793403v1	human gammaherpesvirus 4		HNNPC4						Chromosome	2017-05-02		1
+GCA_027934305.1	ASM2793430v1	human gammaherpesvirus 4		HNNPC7						Chromosome	2017-05-02		1
+GCA_027934195.1	ASM2793419v1	human gammaherpesvirus 4					GDGC2		Annotation submitted by Department of Pathology, The Third Affiliated Hospital, Sun Yat-sen University	Chromosome	2017-08-22		1
+GCA_027933955.1	ASM2793395v1	human gammaherpesvirus 4		HNNPC6						Chromosome	2017-05-02		1
+GCA_027935435.1	Hgammaherpesvirus 4 str UPN97_tumor_1.0	human gammaherpesvirus 4		UPN97_tumor						Chromosome	2018-11-22		1
+GCA_027934055.1	ASM2793405v1	human gammaherpesvirus 4		HNNPC1						Chromosome	2016-09-26		1
+GCA_027934925.1	ASM2793492v1	human gammaherpesvirus 4		HNNPC8						Chromosome	2017-05-02		1
+GCA_027935545.1	Hgammaherpesvirus 4 str UPN405_CD56+_1.0	human gammaherpesvirus 4		UPN405_CD56+						Chromosome	2018-11-22		1
+GCA_900411575.1	P1-T1	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411595.1	P2-T1	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411615.1	P4-T1	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411475.1	ebv14	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027935635.1	Hgammaherpesvirus 4 str UPN254_PBMC_1.0	human gammaherpesvirus 4		UPN254_PBMC						Chromosome	2018-11-22		1
+GCA_027934975.1	Hgammaherpesvirus 4 str UPN375_CD56+_1.0	human gammaherpesvirus 4		UPN375_CD56+						Chromosome	2018-11-22		1
+GCA_027933735.1	ASM2793373v1	human gammaherpesvirus 4		HNNPC5						Chromosome	2017-05-02		1
+GCA_027935585.1	ASM2793558v1	human gammaherpesvirus 4		1 LGY-Raji					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; No. 110, Xiangya Road, Kaifu District, Changsha, Hunan 410008, China	Chromosome	2014-12-09		1
+GCA_027935505.1	Hgammaherpesvirus 4 str UPN1004_PBMC_1.0	human gammaherpesvirus 4		UPN1004_PBMC						Chromosome	2018-11-22		1
+GCA_027935765.1	Hgammaherpesvirus 4 str UPN19_PBMC_1.0	human gammaherpesvirus 4		UPN19_PBMC						Chromosome	2018-11-22		1
+GCA_027935605.1	Hgammaherpesvirus 4 str UPN17_PBMC_1.0	human gammaherpesvirus 4		UPN17_PBMC						Chromosome	2018-11-22		1
+GCA_027935715.1	Hgammaherpesvirus 4 str UPN14_PBMC_1.0	human gammaherpesvirus 4		UPN14_PBMC						Chromosome	2018-11-22		1
+GCA_027933875.1	ASM2793387v1	human gammaherpesvirus 4		HNNPC2						Chromosome	2017-05-02		1
+GCA_027940925.1	Hgammaherpesvirus 4 str UPN1005_PBMC_1.0	human gammaherpesvirus 4		UPN1005_PBMC						Chromosome	2018-11-22		1
+GCA_900411425.1	ebv9	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027935335.1	Hgammaherpesvirus 4 str UPN21_PBMC_1.0	human gammaherpesvirus 4		UPN21_PBMC						Chromosome	2018-11-22		1
+GCA_900411585.1	P3-T1	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900003885.1	Saliva1_assembly	human gammaherpesvirus 4							Annotation submitted by Edwin, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_027935465.1	Hgammaherpesvirus 4 str UPN520_PBMC_1.0	human gammaherpesvirus 4		UPN520_PBMC						Chromosome	2018-11-22		1
+GCA_900474115.1	P9-2631	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027939255.1	Hgammaherpesvirus 4 str UPN134_PBMC_1.0	human gammaherpesvirus 4		UPN134_PBMC						Chromosome	2018-11-22		1
+GCA_900411455.1	ebv15	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411435.1	ebv13	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411445.1	ebv8	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027935925.1	Hgammaherpesvirus 4 str UPN28_PBMC_1.0	human gammaherpesvirus 4		UPN28_PBMC						Chromosome	2018-11-22		1
+GCA_900411525.1	ebv25	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027935705.1	Hgammaherpesvirus 4 str UPN1119_PBMC_1.0	human gammaherpesvirus 4		UPN1119_PBMC						Chromosome	2018-11-22		1
+GCA_027934345.1	ASM2793434v1	human gammaherpesvirus 4		1 LGY-C666-1					Annotation submitted by Contact:Kai Xiao Central South University Cancer Research Institute, Cancer Genome Department; No. 110, Xiangya Road, Kaifu District, Changsha, Hunan 410008, China	Chromosome	2014-12-09		1
+GCA_027935735.1	Hgammaherpesvirus 4 str UPN470_PBMC_1.0	human gammaherpesvirus 4		UPN470_PBMC						Chromosome	2018-11-22		1
+GCA_027935645.1	Hgammaherpesvirus 4 str UPN26_PBMC_1.0	human gammaherpesvirus 4		UPN26_PBMC						Chromosome	2018-11-22		1
+GCA_900003815.1	sLCL-IS1.20	human gammaherpesvirus 4		sLCL-IS1.20					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003645.1	Wewak_1	human gammaherpesvirus 4		Wewak_2					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004285.1	HKN14	human gammaherpesvirus 4		HKN14					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900474035.1	P3-2670	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900005075.1	sLCL-IS1.13	human gammaherpesvirus 4		sLCL-IS1.13					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003415.1	sLCL-2.14	human gammaherpesvirus 4		sLCL-2.14					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003425.1	sLCL-2.21	human gammaherpesvirus 4		sLCL-2.21					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003955.1	sLCL-2.22	human gammaherpesvirus 4		sLCL-2.22					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-04-21		1
+GCA_900006275.1	sLCL-2.16	human gammaherpesvirus 4		sLCL-2.16					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003585.1	YCCEL1	human gammaherpesvirus 4		YCCEL1					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003445.1	sLCL-IM1.05	human gammaherpesvirus 4		sLCL-IM1.05					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003615.1	HL09	human gammaherpesvirus 4		HL09					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003625.1	BL37	human gammaherpesvirus 4		BL37					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004255.1	sLCL-IM1.02	human gammaherpesvirus 4		sLCL-IM1.02					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003895.1	sLCL-IS1.19	human gammaherpesvirus 4		sLCL-IS1.19					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003695.1	HL11	human gammaherpesvirus 4		HL11					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003655.1	sLCL-1.12	human gammaherpesvirus 4		sLCL-1.12					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003785.1	sLCL-IS1.11	human gammaherpesvirus 4		sLCL-IS1.11					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003825.1	D3201.2	human gammaherpesvirus 4		D3201.2					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004305.1	sLCL-IS1.08	human gammaherpesvirus 4		sLCL-IS1.08					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003475.1	sLCL-IS1.10	human gammaherpesvirus 4		sLCL-IS1.10					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003465.1	pLCL-TRL1-post	human gammaherpesvirus 4		pLCL-TRL1-post					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004095.1	pLCL-TRL1-pre	human gammaherpesvirus 4		pLCL-TRL1-pre					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003405.1	sLCL-IS1.04	human gammaherpesvirus 4		sLCL-IS1.04					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003795.1	pLCL-TRL595	human gammaherpesvirus 4		pLCL-TRL595					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004625.1	sLCL-BL1.03	human gammaherpesvirus 4		sLCL-BL1.03					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003915.1	sLCL-IS1.18	human gammaherpesvirus 4		sLCL-IS1.18					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004115.1	Cheptages	human gammaherpesvirus 4		Cheptages					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004245.1	X50-7	human gammaherpesvirus 4		X50-7					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004215.1	sLCL-IS1.07	human gammaherpesvirus 4		sLCL-IS1.07					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900019245.1	sLCL-2.15	human gammaherpesvirus 4		sLCL-2.15					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003685.1	M-ABA	human gammaherpesvirus 4		M-ABA					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003935.1	sLCL-IS1.12	human gammaherpesvirus 4		sLCL-IS1.12					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004235.1	Jijoye	human gammaherpesvirus 4		Jijoye					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-07		1
+GCA_900004105.1	sLCL-1.18	human gammaherpesvirus 4		sLCL-1.18					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-04-03		1
+GCA_900006265.1	C666-1	human gammaherpesvirus 4		C666-1					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900007265.1	HL08	human gammaherpesvirus 4		HL08					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003805.1	sLCL-IS1.14	human gammaherpesvirus 4		sLCL-IS1.14					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003905.1	Daudi	human gammaherpesvirus 4		Daudi					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900013555.1	sLCL-1.17	human gammaherpesvirus 4		sLCL-1.17					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003545.1	P3HR1_c16 Assembly	human gammaherpesvirus 4		P3HR1_c16					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-04-03		1
+GCA_900003735.1	sLCL-1.11	human gammaherpesvirus 4		sLCL-1.11					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003995.1	sLCL-1.06	human gammaherpesvirus 4		sLCL-1.06					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900007025.1	sLCL-1.04	human gammaherpesvirus 4		sLCL-1.04					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003605.1	sLCL-1.19	human gammaherpesvirus 4		sLCL-1.19					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003665.1	sLCL-1.08	human gammaherpesvirus 4		sLCL-1.08					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003775.1	sLCL-IS1.06	human gammaherpesvirus 4		sLCL-IS1.06					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004295.1	sLCL-BL1.20	human gammaherpesvirus 4		sLCL-BL1.20					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004005.1	sLCL-1.05	human gammaherpesvirus 4		sLCL-1.05					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004075.1	sLCL-IM1.17	human gammaherpesvirus 4		sLCL-IM1.17					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004125.1	sLCL-1.13	human gammaherpesvirus 4		sLCL-1.13					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900012645.1	sLCL-1.09	human gammaherpesvirus 4		sLCL-1.09					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900013545.1	sLCL-1.24	human gammaherpesvirus 4		sLCL-1.24					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900474145.1	P6-1751	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900003845.1	L591	human gammaherpesvirus 4		L591					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003865.1	sLCL-IS1.15	human gammaherpesvirus 4		sLCL-IS1.15					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900006305.1	HL05	human gammaherpesvirus 4		HL05					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004145.1	sLCL-IM1.16	human gammaherpesvirus 4		sLCL-IM1.16					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-07		1
+GCA_900003595.1	HKN19	human gammaherpesvirus 4		HKN19					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900067285.1	HKN15	human gammaherpesvirus 4		HKN15					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003435.1	sLCL-1.07	human gammaherpesvirus 4		sLCL-1.07					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004315.1	Akata	human gammaherpesvirus 4		Akata					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900006575.1	sLCL-1.10	human gammaherpesvirus 4		sLCL-1.10					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003855.1	sLCL-IS2.01	human gammaherpesvirus 4		sLCL-IS2.01					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003745.1	sLCL-1.02	human gammaherpesvirus 4		sLCL-1.02					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004135.1	sLCL-IS1.01	human gammaherpesvirus 4		sLCL-IS1.01					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003675.1	HL02	human gammaherpesvirus 4		HL02					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004665.1	HL01	human gammaherpesvirus 4		HL01					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003635.1	Makau	human gammaherpesvirus 4		Makau					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900005835.1	Mak_1	human gammaherpesvirus 4		EBV Mak_1					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900004635.1	sLCL-IM1.09	human gammaherpesvirus 4		sLCL-IM1.09					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003925.1	sLCL-IS1.03	human gammaherpesvirus 4		sLCL-IS1.03					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900003835.1	BL36	human gammaherpesvirus 4		BL36					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-04-03		1
+GCA_027937675.1	Hgammaherpesvirus 4 str UPN256_PBMC_1.0	human gammaherpesvirus 4		UPN256_PBMC						Chromosome	2018-11-22		1
+GCA_027935445.1	Hgammaherpesvirus 4 str UPN1111_PBMC_1.0	human gammaherpesvirus 4		UPN1111_PBMC						Chromosome	2018-11-22		1
+GCA_900474155.1	P8-414	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027938095.1	Hgammaherpesvirus 4 str UPN24_PBMC_1.0	human gammaherpesvirus 4		UPN24_PBMC						Chromosome	2018-11-22		1
+GCA_900003555.1	AFB1b	human gammaherpesvirus 4		AFB1					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_900006285.1	HL04	human gammaherpesvirus 4		HL04					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-03		1
+GCA_027936135.1	Hgammaherpesvirus 4 str UPN23_PBMC_1.0	human gammaherpesvirus 4		UPN23_PBMC						Chromosome	2018-11-22		1
+GCA_900003495.1	LCL_B958_delEber2	human gammaherpesvirus 4		LCL_B958_delEber2					Annotation submitted by SC, Virus genomics, Wellcome Trust Sanger Institute, Wellcome Trust Genome Campus, Hinxton, Cambridge., CB10 1SA, UK, United Kingdom	Chromosome	2015-03-05		1
+GCA_900474255.1	P11-871	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027939155.1	Hgammaherpesvirus 4 str UPN322_CD56+_1.0	human gammaherpesvirus 4		UPN322_CD56+						Chromosome	2018-11-22		1
+GCA_027936015.1	Hgammaherpesvirus 4 str UPN13_PBMC_1.0	human gammaherpesvirus 4		UPN13_PBMC						Chromosome	2018-11-22		1
+GCA_027936075.1	Hgammaherpesvirus 4 str UPN27_PBMC_1.0	human gammaherpesvirus 4		UPN27_PBMC						Chromosome	2018-11-22		1
+GCA_027936615.1	Hgammaherpesvirus 4 str UPN2_PBMC_1.0	human gammaherpesvirus 4		UPN2_PBMC						Chromosome	2018-11-22		1
+GCA_900474125.1	P5-1294	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027935955.1	Hgammaherpesvirus 4 str UPN130_PBMC_1.0	human gammaherpesvirus 4		UPN130_PBMC						Chromosome	2018-11-22		1
+GCA_027936575.1	Hgammaherpesvirus 4 str UPN5_PBMC_1.0	human gammaherpesvirus 4		UPN5_PBMC						Chromosome	2018-11-22		1
+GCA_027935915.1	Hgammaherpesvirus 4 str UPN20_PBMC_1.0	human gammaherpesvirus 4		UPN20_PBMC						Chromosome	2018-11-22		1
+GCA_900411415.1	ebv7	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900474055.1	P2-1213	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027938505.1	Hgammaherpesvirus 4 str UPN1124_PBMC_1.0	human gammaherpesvirus 4		UPN1124_PBMC						Chromosome	2018-11-22		1
+GCA_900411535.1	ebv22	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411495.1	ebv21	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027936585.1	Hgammaherpesvirus 4 str UPN134_tumor_1.0	human gammaherpesvirus 4		UPN134_tumor						Chromosome	2018-11-22		1
+GCA_027936095.1	Hgammaherpesvirus 4 str UPN1008_PBMC_1.0	human gammaherpesvirus 4		UPN1008_PBMC						Chromosome	2018-11-22		1
+GCA_900474065.1	P1-812	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411545.1	ebv27	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411485.1	ebv17	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411405.1	ebv6	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027936535.1	Hgammaherpesvirus 4 str UPN138_PBMC_1.0	human gammaherpesvirus 4		UPN138_PBMC						Chromosome	2018-11-22		1
+GCA_027941025.1	Hgammaherpesvirus 4 str UPN108_PBMC_1.0	human gammaherpesvirus 4		UPN108_PBMC						Chromosome	2018-11-22		1
+GCA_900411505.1	ebv19	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900473995.1	P4-2274	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027938245.1	Hgammaherpesvirus 4 str UPN1006_PBMC_1.0	human gammaherpesvirus 4		UPN1006_PBMC						Chromosome	2018-11-22		1
+GCA_027940475.1	Hgammaherpesvirus 4 str UPN140_PBMC_1.0	human gammaherpesvirus 4		UPN140_PBMC						Chromosome	2018-11-22		1
+GCA_027936115.1	Hgammaherpesvirus 4 str UPN25_PBMC_1.0	human gammaherpesvirus 4		UPN25_PBMC						Chromosome	2018-11-22		1
+GCA_900474595.1	P12-1026	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411565.1	ebv30	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411555.1	ebv31	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_900411515.1	ebv23	human gammaherpesvirus 4					Human herpesvirus 4			Chromosome	2018-08-29		1
+GCA_027939675.1	ASM2793967v1	Human gammaherpesvirus 8		BCBL-1						Complete Genome	2019-08-06		1

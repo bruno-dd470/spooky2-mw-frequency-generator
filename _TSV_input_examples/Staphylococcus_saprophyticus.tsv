@@ -1,0 +1,46 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000010125.1	ASM1012v1	Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292		ATCC 15305					Annotation submitted by Kitasato Institute for Life Sciences, Japan	Complete Genome	2005-08-12		3
+GCF_000010125.1	ASM1012v1	Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292		ATCC 15305					GCF_000010125.1-RS_2024_12_11	Complete Genome	2005-08-12		3
+GCA_006094355.1	ASM609435v1	Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292		ATCC 15305					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-06-06		4
+GCF_006094355.1	ASM609435v1	Staphylococcus saprophyticus subsp. saprophyticus ATCC 15305 = NCTC 7292		ATCC 15305					GCF_006094355.1-RS_2024_05_17	Complete Genome	2019-06-06		4
+GCA_016067635.1	ASM1606763v1	Staphylococcus saprophyticus		GDY8P168P					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-15		3
+GCF_016067635.1	ASM1606763v1	Staphylococcus saprophyticus		GDY8P168P					GCF_016067635.1-RS_2025_02_15	Complete Genome	2020-12-15		3
+GCA_013341415.1	ASM1334141v1	Staphylococcus saprophyticus		UTI-042y					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-14		2
+GCF_013341415.1	ASM1334141v1	Staphylococcus saprophyticus		UTI-042y					GCF_013341415.1-RS_2024_09_11	Complete Genome	2020-06-14		2
+GCA_013358365.1	ASM1335836v1	Staphylococcus saprophyticus		UTI-045					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-18		5
+GCF_013358365.1	ASM1335836v1	Staphylococcus saprophyticus		UTI-045					GCF_013358365.1-RS_2024_09_11	Complete Genome	2020-06-18		5
+GCA_900635295.1	40853_E01	Staphylococcus saprophyticus		NCTC7666					Annotation submitted by SC	Complete Genome	2018-12-19		1
+GCF_900635295.1	40853_E01	Staphylococcus saprophyticus		NCTC7666					GCF_900635295.1-RS_2025_02_12	Complete Genome	2018-12-19		1
+GCA_030845315.1	ASM3084531v1	Staphylococcus saprophyticus		SZ.PL35w					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-08-20		2
+GCF_030845315.1	ASM3084531v1	Staphylococcus saprophyticus		SZ.PL35w					GCF_030845315.1-RS_2024_08_20	Complete Genome	2023-08-20		2
+GCA_030845335.1	ASM3084533v1	Staphylococcus saprophyticus		SZ.YL11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-08-20		2
+GCF_030845335.1	ASM3084533v1	Staphylococcus saprophyticus		SZ.YL11					GCF_030845335.1-RS_2024_08_20	Complete Genome	2023-08-20		2
+GCA_007814115.1	ASM781411v1	Staphylococcus saprophyticus		1A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-08-01		2
+GCF_007814115.1	ASM781411v1	Staphylococcus saprophyticus		1A					GCF_007814115.1-RS_2024_04_27	Complete Genome	2019-08-01		2
+GCA_034043435.1	ASM3404343v1	Staphylococcus saprophyticus		Dog122					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-12-01		4
+GCF_034043435.1	ASM3404343v1	Staphylococcus saprophyticus		Dog122					GCF_034043435.1-RS_2025_01_05	Complete Genome	2023-12-01		4
+GCA_013343055.1	ASM1334305v1	Staphylococcus saprophyticus		UTI-050					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-15		5
+GCF_013343055.1	ASM1334305v1	Staphylococcus saprophyticus		UTI-050					GCF_013343055.1-RS_2024_09_11	Complete Genome	2020-06-15		5
+GCA_001558275.2	ASM155827v2	Staphylococcus saprophyticus		FDAARGOS_168					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-02-12		3
+GCF_001558275.2	ASM155827v2	Staphylococcus saprophyticus		FDAARGOS_168					GCF_001558275.2-RS_2025_03_05	Complete Genome	2018-02-12		3
+GCA_002208905.2	ASM220890v2	Staphylococcus saprophyticus		FDAARGOS_336					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-03-06		3
+GCF_002208905.1	ASM220890v2	Staphylococcus saprophyticus		FDAARGOS_336					GCF_002208905.1-RS_2024_11_18	Complete Genome	2018-03-06		3
+GCA_013341395.1	ASM1334139v1	Staphylococcus saprophyticus		UTI-035					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-14		4
+GCF_013341395.1	ASM1334139v1	Staphylococcus saprophyticus		UTI-035					GCF_013341395.1-RS_2024_09_11	Complete Genome	2020-06-14		4
+GCA_013341435.1	ASM1334143v1	Staphylococcus saprophyticus		UTI-056					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-14		5
+GCF_013341435.1	ASM1334143v1	Staphylococcus saprophyticus		UTI-056					GCF_013341435.1-RS_2024_09_11	Complete Genome	2020-06-14		5
+GCA_001558375.2	ASM155837v2	Staphylococcus saprophyticus		FDAARGOS_137					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-02-05		2
+GCF_001558375.2	ASM155837v2	Staphylococcus saprophyticus		FDAARGOS_137					GCF_001558375.2-RS_2025_03_05	Complete Genome	2018-02-05		2
+GCA_013341455.1	ASM1334145v1	Staphylococcus saprophyticus		UTI-058y					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-14		4
+GCF_013341455.1	ASM1334145v1	Staphylococcus saprophyticus		UTI-058y					GCF_013341455.1-RS_2024_09_11	Complete Genome	2020-06-14		4
+GCA_002209265.2	ASM220926v2	Staphylococcus saprophyticus		FDAARGOS_355					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-03-12		4
+GCF_002209265.1	ASM220926v2	Staphylococcus saprophyticus		FDAARGOS_355					GCF_002209265.1-RS_2024_11_18	Complete Genome	2018-03-12		4
+GCA_900240075.1	883	Staphylococcus saprophyticus					Staphylococcus saprophyticus 883			Complete Genome	2018-04-04		1
+GCF_900240075.1	883	Staphylococcus saprophyticus					Staphylococcus saprophyticus 883		GCF_900240075.1-RS_2025_02_12	Complete Genome	2018-04-04		1
+GCA_030931395.1	ASM3093139v1	Staphylococcus saprophyticus		DRD-71					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-08-29		1
+GCF_030931395.1	ASM3093139v1	Staphylococcus saprophyticus		DRD-71					GCF_030931395.1-RS_2024_08_29	Chromosome	2023-08-29		1
+GCA_018591655.1	ASM1859165v1	Staphylococcus saprophyticus		Colony294						Chromosome	2021-05-26		1
+GCF_018591655.1	ASM1859165v1	Staphylococcus saprophyticus		Colony294					GCF_018591655.1-RS_2024_06_12	Chromosome	2021-05-26		1
+GCA_029689985.1	ASM2968998v1	Staphylococcus saprophyticus		Sample9_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-04-12		1
+GCA_045278705.1	S_saprophyticus_F5_7S_P13_MinION	Staphylococcus saprophyticus		F5_7S_P13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-25		4
+GCA_024668765.2	ASM2466876v2	Staphylococcus saprophyticus		10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-04-03		1

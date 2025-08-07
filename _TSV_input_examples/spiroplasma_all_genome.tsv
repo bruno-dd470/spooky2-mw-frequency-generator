@@ -1,0 +1,286 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_001886855.1	ASM188685v1	Spiroplasma citri		R8-A2					Annotation submitted by Beltsville Agricultural Research Center	Complete Genome	2016-11-28		3
+GCF_001886855.1	ASM188685v1	Spiroplasma citri		R8-A2					GCF_001886855.1-RS_2024_12_22	Complete Genome	2016-11-28		3
+GCA_001029265.1	ASM102926v1	Spiroplasma eriocheiris		DSM 21848					Annotation submitted by Academia Sinica	Complete Genome	2015-06-17		1
+GCF_001029265.1	ASM102926v1	Spiroplasma eriocheiris		DSM 21848					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-06-17		1
+GCA_030316605.1	ASM3031660v1	Spiroplasma ixodetis Y32		Y32					Annotation submitted by Academia Sinica	Complete Genome	2023-06-21		6
+GCF_030316605.1	ASM3031660v1	Spiroplasma ixodetis Y32		Y32					GCF_030316605.1-RS_2024_06_22	Complete Genome	2023-06-21		6
+GCA_003339775.1	ASM333977v1	Spiroplasma phoeniceum P40		P40					Annotation submitted by Beltsville Agricultural Research Center	Complete Genome	2018-07-25		4
+GCF_003339775.1	ASM333977v1	Spiroplasma phoeniceum P40		P40					GCF_003339775.1-RS_2024_12_13	Complete Genome	2018-07-25		4
+GCA_001029245.1	ASM102924v1	Spiroplasma mirum		GNAT3597					Annotation submitted by Academia Sinica	Complete Genome	2015-06-17		1
+GCF_001029245.1	ASM102924v1	Spiroplasma mirum		GNAT3597					GCF_001029245.1-RS_2024_12_12	Complete Genome	2015-06-17		1
+GCA_002795265.1	ASM279526v1	Spiroplasma clarkii		CN-5					Annotation submitted by Academia Sinica	Complete Genome	2017-11-23		1
+GCF_002795265.1	ASM279526v1	Spiroplasma clarkii		CN-5					GCF_002795265.1-RS_2024_04_27	Complete Genome	2017-11-23		1
+GCA_001262715.1	ASM126271v1	Spiroplasma turonicum		Tab4c					Annotation submitted by Beltsville Agricultural Research Center	Complete Genome	2015-08-07		1
+GCF_001262715.1	ASM126271v1	Spiroplasma turonicum		Tab4c					GCF_001262715.1-RS_2025_03_28	Complete Genome	2015-08-07		1
+GCA_021496725.1	ASM2149672v1	Spiroplasma platyhelix PALS-1		PALS-1					Annotation submitted by Academia Sinica	Complete Genome	2022-01-18		1
+GCF_021496725.1	ASM2149672v1	Spiroplasma platyhelix PALS-1		PALS-1					GCF_021496725.1-RS_2024_12_11	Complete Genome	2022-01-18		1
+GCA_000400935.1	ASM40093v1	Spiroplasma chrysopicola DF-1		DF-1					Annotation submitted by Academia Sinica	Complete Genome	2013-05-22		1
+GCF_000400935.1	ASM40093v1	Spiroplasma chrysopicola DF-1		DF-1					GCF_000400935.1-RS_2024_12_11	Complete Genome	2013-05-22		1
+GCA_002813555.1	ASM281355v1	Spiroplasma floricola 23-6		23-6					Annotation submitted by Academia Sinica	Complete Genome	2017-12-07		1
+GCF_002813555.1	ASM281355v1	Spiroplasma floricola 23-6		23-6					GCF_002813555.1-RS_2024_05_03	Complete Genome	2017-12-07		1
+GCA_000565175.1	ASM56517v1	Spiroplasma culicicola AES-1		AES-1					Annotation submitted by Academia Sinica	Complete Genome	2014-02-07		1
+GCF_000565175.1	ASM56517v1	Spiroplasma culicicola AES-1		AES-1					GCF_000565175.1-RS_2024_12_09	Complete Genome	2014-02-07		1
+GCA_000500935.1	ASM50093v1	Spiroplasma apis B31		B31					Annotation submitted by Academia Sinica	Complete Genome	2013-12-03		1
+GCF_000500935.1	ASM50093v1	Spiroplasma apis B31		B31					GCF_000500935.1-RS_2024_12_09	Complete Genome	2013-12-03		1
+GCA_000400955.1	ASM40095v1	Spiroplasma syrphidicola EA-1		EA-1					Annotation submitted by Academia Sinica	Complete Genome	2013-05-22		1
+GCF_000400955.1	ASM40095v1	Spiroplasma syrphidicola EA-1		EA-1					GCF_000400955.1-RS_2024_12_11	Complete Genome	2013-05-22		1
+GCA_000565215.1	ASM56521v1	Spiroplasma sabaudiense Ar-1343		Ar-1343					Annotation submitted by Academia Sinica	Complete Genome	2014-02-07		1
+GCF_000565215.1	ASM56521v1	Spiroplasma sabaudiense Ar-1343		Ar-1343					GCF_000565215.1-RS_2024_10_22	Complete Genome	2014-02-07		1
+GCA_000439435.1	ASM43943v1	Spiroplasma taiwanense CT-1		CT-1					Annotation submitted by Academia Sinica	Complete Genome	2013-07-17		2
+GCF_000439435.1	ASM43943v1	Spiroplasma taiwanense CT-1		CT-1					GCF_000439435.1-RS_2024_12_13	Complete Genome	2013-07-17		2
+GCA_000439455.1	ASM43945v1	Spiroplasma diminutum CUAS-1		CUAS-1					Annotation submitted by Academia Sinica	Complete Genome	2013-07-17		1
+GCF_000439455.1	ASM43945v1	Spiroplasma diminutum CUAS-1		CUAS-1					GCF_000439455.1-RS_2025_03_03	Complete Genome	2013-07-17		1
+GCA_002865545.1	ASM286554v1	Spiroplasma monobiae MQ-1		MQ-1					Annotation submitted by Academia Sinica	Complete Genome	2018-01-07		1
+GCF_002865545.1	ASM286554v1	Spiroplasma monobiae MQ-1		MQ-1					GCF_002865545.1-RS_2024_05_03	Complete Genome	2018-01-07		1
+GCA_008086545.1	ASM808654v1	Spiroplasma chinense		CCH					Annotation submitted by Academia Sinica	Complete Genome	2019-08-26		1
+GCF_008086545.1	ASM808654v1	Spiroplasma chinense		CCH					GCF_008086545.1-RS_2025_04_19	Complete Genome	2019-08-26		1
+GCA_003363775.1	ASM336377v1	Spiroplasma alleghenense		PLHS-1					Annotation submitted by Academia Sinica	Complete Genome	2018-08-07		1
+GCF_003363775.1	ASM336377v1	Spiroplasma alleghenense		PLHS-1					GCF_003363775.1-RS_2024_05_04	Complete Genome	2018-08-07		1
+GCA_001715535.1	ASM171553v1	Spiroplasma helicoides		TABS-2					Annotation submitted by Academia Sinica	Complete Genome	2016-08-29		1
+GCF_001715535.1	ASM171553v1	Spiroplasma helicoides		TABS-2					GCF_001715535.1-RS_2024_12_13	Complete Genome	2016-08-29		1
+GCA_009730595.1	ASM973059v1	Spiroplasma tabanidicola		TAUS-1					Annotation submitted by Academia Sinica	Complete Genome	2019-12-05		1
+GCF_009730595.1	ASM973059v1	Spiroplasma tabanidicola		TAUS-1					GCF_009730595.1-RS_2024_05_05	Complete Genome	2019-12-05		1
+GCA_001267155.1	ASM126715v1	Spiroplasma litorale		TN-1					Annotation submitted by Academia Sinica	Complete Genome	2015-08-13		1
+GCF_001267155.1	ASM126715v1	Spiroplasma litorale		TN-1					GCF_001267155.1-RS_2024_12_09	Complete Genome	2015-08-13		1
+GCA_001281045.1	ASM128104v1	Spiroplasma cantharicola		CC-1					Annotation submitted by Academia Sinica	Complete Genome	2015-09-11		1
+GCF_001281045.1	ASM128104v1	Spiroplasma cantharicola		CC-1					GCF_001281045.1-RS_2024_12_09	Complete Genome	2015-09-11		1
+GCA_002237575.1	ASM223757v1	Spiroplasma corruscae		EC-1					Annotation submitted by Academia Sinica	Complete Genome	2017-07-31		2
+GCF_002237575.1	ASM223757v1	Spiroplasma corruscae		EC-1					GCF_002237575.1-RS_2024_05_03	Complete Genome	2017-07-31		2
+GCA_004379335.1	ASM437933v1	Spiroplasma gladiatoris		TG-1					Annotation submitted by Academia Sinica	Complete Genome	2019-03-26		1
+GCF_004379335.1	ASM437933v1	Spiroplasma gladiatoris		TG-1					GCF_004379335.1-RS_2025_04_19	Complete Genome	2019-03-26		1
+GCA_001274875.1	ASM127487v1	Spiroplasma kunkelii CR2-3x		CR2-3x					Annotation submitted by Beltsville Agricultural Research Center	Complete Genome	2015-08-26		4
+GCF_001274875.1	ASM127487v1	Spiroplasma kunkelii CR2-3x		CR2-3x					GCF_001274875.1-RS_2024_12_13	Complete Genome	2015-08-26		4
+GCA_964020095.1	ilColCroc2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Colias croceus					54816			Complete Genome	2024-03-30		1
+GCF_964020095.1	ilColCroc2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Colias croceus					54816		GCF_964020095.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964030805.1	ilZeiIser1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Zeiraphera isertana					54782			Complete Genome	2024-04-20		1
+GCF_964030805.1	ilZeiIser1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Zeiraphera isertana					54782		GCF_964030805.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964020235.1	iySelTumu1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Seladonia tumulorum					54790			Complete Genome	2024-03-30		1
+GCF_964020235.1	iySelTumu1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Seladonia tumulorum					54790		GCF_964020235.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964030965.1	icAmpSols1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Amphimallon solstitiale					54757			Complete Genome	2024-04-22		1
+GCF_964030965.1	icAmpSols1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Amphimallon solstitiale					54757		GCF_964030965.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964031115.1	icCliFoss2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Clivina fossor					54752			Complete Genome	2024-04-22		1
+GCF_964031115.1	icCliFoss2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Clivina fossor					54752		GCF_964031115.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964020205.1	ilApeSyri1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Apeira syringaria					54778			Complete Genome	2024-03-30		1
+GCF_964020205.1	ilApeSyri1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Apeira syringaria					54778		GCF_964020205.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964019595.1	idSarCarn1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Sarcophaga carnaria					54774			Complete Genome	2024-03-30		1
+GCF_964019595.1	idSarCarn1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Sarcophaga carnaria					54774		GCF_964019595.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964030925.1	idVilMode1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Villa modesta					54763			Complete Genome	2024-04-22		1
+GCF_964030925.1	idVilMode1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Villa modesta					54763		GCF_964030925.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964019495.1	idDasAlbo1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Dasysyrphus albostriatus					54770			Complete Genome	2024-03-30		1
+GCF_964019495.1	idDasAlbo1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Dasysyrphus albostriatus					54770		GCF_964019495.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964020965.1	iyAmmPube2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Ammophila pubescens					44ac9d07-3631-46cf-88bf-43fa15184a3b			Complete Genome	2024-03-31		1
+GCF_964020965.1	iyAmmPube2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Ammophila pubescens					44ac9d07-3631-46cf-88bf-43fa15184a3b		GCF_964020965.1-RS_2024_06_05	Complete Genome	2024-06-05		1
+GCA_964020225.1	iyTipFemo1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Tiphia femorata					54795			Complete Genome	2024-03-30		1
+GCF_964020225.1	iyTipFemo1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Tiphia femorata					54795		GCF_964020225.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964019575.1	iyAndTrim1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Andrena trimmerana					54785			Complete Genome	2024-03-30		1
+GCF_964019575.1	iyAndTrim1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Andrena trimmerana					54785		GCF_964019575.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964030795.1	iyNomRufi2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Nomada ruficornis					54794			Complete Genome	2024-04-20		1
+GCF_964030795.1	iyNomRufi2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Nomada ruficornis					54794		GCF_964030795.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964019735.1	idTheAtra2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Thecophora atra					54806			Complete Genome	2024-03-30		1
+GCF_964019735.1	idTheAtra2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Thecophora atra					54806		GCF_964019735.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964020195.1	iyLasVill1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Lasioglossum villosulum					54789			Complete Genome	2024-03-30		1
+GCF_964020195.1	iyLasVill1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Lasioglossum villosulum					54789		GCF_964020195.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964264745.1	iyVirDume1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Virgichneumon dumeticola					1d0b8646-e6ec-424d-883d-cc2662152a42			Complete Genome	2024-09-20		1
+GCF_964264745.1	iyVirDume1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Virgichneumon dumeticola					1d0b8646-e6ec-424d-883d-cc2662152a42		GCF_964264745.1-RS_2024_09_21	Complete Genome	2024-09-22		1
+GCA_964019535.1	idTriPrae1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Tricholauxania praeusta					54767			Complete Genome	2024-03-30		1
+GCF_964019535.1	idTriPrae1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Tricholauxania praeusta					54767		GCF_964019535.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964030895.1	icNebBrev1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Nebria brevicollis					54754			Complete Genome	2024-04-22		1
+GCF_964030895.1	icNebBrev1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Nebria brevicollis					54754		GCF_964030895.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_049669535.1	sGff_cult_auto_v1	Spiroplasma endosymbiont of Glossina fuscipes fuscipes		sGff					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-04-16		5
+GCF_049669535.1	sGff_cult_auto_v1	Spiroplasma endosymbiont of Glossina fuscipes fuscipes		sGff					GCF_049669535.1-RS_2025_04_17	Complete Genome	2025-04-20		5
+GCA_964031275.1	ilAcaVire1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Acasis viretata					54777			Complete Genome	2024-04-22		1
+GCF_964031275.1	ilAcaVire1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Acasis viretata					54777		GCF_964031275.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964030655.1	idPoeNobi2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Poecilobothrus nobilitatus					54766			Complete Genome	2024-04-20		1
+GCF_964030655.1	idPoeNobi2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Poecilobothrus nobilitatus					54766		GCF_964030655.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964263245.1	icPolForm1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Polydrusus formosus					995c39d1-0117-465c-80e3-e7618475d57f			Complete Genome	2024-09-13		1
+GCF_964263245.1	icPolForm1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Polydrusus formosus					995c39d1-0117-465c-80e3-e7618475d57f		GCF_964263245.1-RS_2024_09_14	Complete Genome	2024-09-15		1
+GCA_018831625.1	ASM1883162v1	Spiroplasma endosymbiont of 'Nebria riversi'					Nriv7			Complete Genome	2021-06-10		2
+GCF_018831625.1	ASM1883162v1	Spiroplasma endosymbiont of 'Nebria riversi'					Nriv7		GCF_018831625.1-RS_2024_08_13	Complete Genome	2021-06-10		2
+GCA_964030985.1	icNotBigu1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Notiophilus biguttatus					54805			Complete Genome	2024-04-22		1
+GCF_964030985.1	icNotBigu1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Notiophilus biguttatus					54805		GCF_964030985.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964019975.1	ilMonLaev2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Monopis laevigella					54807			Complete Genome	2024-03-30		1
+GCF_964019975.1	ilMonLaev2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Monopis laevigella					54807		GCF_964019975.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964019705.1	idPanRudi1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Panzeria rudis					54772			Complete Genome	2024-03-30		1
+GCF_964019705.1	idPanRudi1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Panzeria rudis					54772		GCF_964019705.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964031155.1	icDroQuad1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Dromius quadrimaculatus					54753			Complete Genome	2024-04-22		1
+GCF_964031155.1	icDroQuad1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Dromius quadrimaculatus					54753		GCF_964031155.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964019715.1	idLonLute3.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Lonchoptera lutea					54768			Complete Genome	2024-03-30		1
+GCF_964019715.1	idLonLute3.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Lonchoptera lutea					54768		GCF_964019715.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964264785.1	idTipPalu1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Tipula paludosa					54765			Complete Genome	2024-09-20		1
+GCF_964264785.1	idTipPalu1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Tipula paludosa					54765		GCF_964264785.1-RS_2024_09_21	Complete Genome	2024-09-22		1
+GCA_964031085.1	icAsaCurt1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Asaphidion curtum					54750			Complete Genome	2024-04-22		1
+GCF_964031085.1	icAsaCurt1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Asaphidion curtum					54750		GCF_964031085.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964020065.1	iyLasMala1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Lasioglossum malachurum					54788			Complete Genome	2024-03-30		1
+GCF_964020065.1	iyLasMala1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Lasioglossum malachurum					54788		GCF_964020065.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964019485.1	icAgrLine1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Agriotes lineatus					c80ccc06-2dea-4acd-bd14-5b1b8c50ad68			Complete Genome	2024-03-30		1
+GCF_964019485.1	icAgrLine1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Agriotes lineatus					c80ccc06-2dea-4acd-bd14-5b1b8c50ad68		GCF_964019485.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964019665.1	icCanRufa1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Cantharis rufa					54748			Complete Genome	2024-03-30		1
+GCF_964019665.1	icCanRufa1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Cantharis rufa					54748		GCF_964019665.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964019925.1	icCanNigr2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Cantharis nigra					54809			Complete Genome	2024-03-30		1
+GCF_964019925.1	icCanNigr2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Cantharis nigra					54809		GCF_964019925.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964030865.1	idDioLine1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Dioctria linearis					54760			Complete Genome	2024-04-22		1
+GCF_964030865.1	idDioLine1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Dioctria linearis					54760		GCF_964030865.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964031045.1	icAspAene1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Aspidapion aeneum					54746			Complete Genome	2024-04-22		1
+GCF_964031045.1	icAspAene1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Aspidapion aeneum					54746		GCF_964031045.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964277355.1	iyNomRufp1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Nomada rufipes					96966ad8-a23b-4aab-bed6-13aa38558226			Complete Genome	2024-10-28		1
+GCF_964277355.1	iyNomRufp1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Nomada rufipes					96966ad8-a23b-4aab-bed6-13aa38558226		GCF_964277355.1-RS_2024_10_30	Complete Genome	2024-10-31		1
+GCA_964019755.1	icPolCerv1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Polydrusus cervinus					54744			Complete Genome	2024-03-30		1
+GCF_964019755.1	icPolCerv1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Polydrusus cervinus					54744		GCF_964019755.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964030835.1	idNepFlae1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Nephrotoma flavescens					54773			Complete Genome	2024-04-22		1
+GCF_964030835.1	idNepFlae1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Nephrotoma flavescens					54773		GCF_964030835.1-RS_2024_04_25	Complete Genome	2024-04-25		1
+GCA_964019525.1	idEupLuni2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Eupeodes luniger					54771			Complete Genome	2024-03-30		1
+GCF_964019525.1	idEupLuni2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Eupeodes luniger					54771		GCF_964019525.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964020005.1	idAthIbis2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Atherix ibis					54761			Complete Genome	2024-03-30		1
+GCF_964020005.1	idAthIbis2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Atherix ibis					54761		GCF_964020005.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964019765.1	ijPanGerm4.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Panorpa germanica					54783			Complete Genome	2024-03-30		1
+GCF_964019765.1	ijPanGerm4.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Panorpa germanica					54783		GCF_964019765.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964030685.1	idDilFebr1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Dilophus febrilis					54762			Complete Genome	2024-04-20		1
+GCF_964030685.1	idDilFebr1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Dilophus febrilis					54762		GCF_964030685.1-RS_2024_04_24	Complete Genome	2024-04-25		1
+GCA_964019845.1	igLabMino1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Labia minor					54776			Complete Genome	2024-03-30		1
+GCF_964019845.1	igLabMino1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Labia minor					54776		GCF_964019845.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964019625.1	iyDipLaet1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Diplazon laetatorius					54808			Complete Genome	2024-03-30		1
+GCF_964019625.1	iyDipLaet1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Diplazon laetatorius					54808		GCF_964019625.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_964019505.1	icOthPunc1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Othius punctulatus					54758			Complete Genome	2024-03-30		1
+GCF_964019505.1	icOthPunc1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Othius punctulatus					54758		GCF_964019505.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_042465095.1	MDX_Spiroplasma_sAnu_v1	Spiroplasma endosymbiont of Anurida maritima					Wells-next-the-Sea		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-01		1
+GCF_042465095.1	MDX_Spiroplasma_sAnu_v1	Spiroplasma endosymbiont of Anurida maritima					Wells-next-the-Sea		GCF_042465095.1-RS_2024_10_01	Complete Genome	2024-10-11		1
+GCA_964020035.1	icCriAspa1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Crioceris asparagi					54756			Complete Genome	2024-03-30		1
+GCF_964020035.1	icCriAspa1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Crioceris asparagi					54756		GCF_964020035.1-RS_2025_04_05	Complete Genome	2024-04-05		1
+GCA_918697755.1	Spiroplasma_endosymbiont_Phyllotreta_cruciferae	Spiroplasma endosymbiont of Phyllotreta cruciferae					Spiroplasma_endosymbiont_of_Phyllotreta_cruciferae			Chromosome	2022-06-24		1
+GCF_918697755.1	Spiroplasma_endosymbiont_Phyllotreta_cruciferae	Spiroplasma endosymbiont of Phyllotreta cruciferae					Spiroplasma_endosymbiont_of_Phyllotreta_cruciferae		GCF_918697755.1-RS_2024_08_14	Chromosome	2022-06-24		1
+GCA_009866525.1	ASM986652v1	Spiroplasma poulsonii		MSRO_BK					Bruno Lemaitre Lab 1.2	Chromosome	2020-01-14	SSBE01	2
+GCF_009866525.1	ASM986652v1	Spiroplasma poulsonii		MSRO_BK					GCF_009866525.1-RS_2024_08_05	Chromosome	2020-01-14	SSBE01	2
+GCA_000236085.3	SpiMel2.0	Spiroplasma melliferum KC3		KC3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2014-04-22	AGBZ02	6
+GCF_000236085.2	SpiMel2.0	Spiroplasma melliferum KC3		KC3					GCF_000236085.2-RS_2024_12_13	Contig	2014-04-22	AGBZ02	6
+GCA_965178695.1	idSarVari1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Sarcophaga variegata					54775			Contig	2025-03-04	CBCXVU01	2
+GCF_965178695.1	idSarVari1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Sarcophaga variegata					54775		GCF_965178695.1-RS_2025_03_12	Contig	2025-03-04	CBCXVU01	2
+GCA_964035735.1	icCalSpil2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Calodromius spilotus					69dc0b8f-12f5-47d4-a93b-c9a78d59ccc1			Contig	2024-05-03	CAXIVO01	2
+GCF_964035735.1	icCalSpil2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Calodromius spilotus					69dc0b8f-12f5-47d4-a93b-c9a78d59ccc1		GCF_964035735.1-RS_2024_05_18	Contig	2024-05-03	CAXIVO01	2
+GCA_964273375.1	iyCleObsc1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Cleonymus obscurus					54793			Contig	2024-11-07	CAXWWA01	3
+GCF_964273375.1	iyCleObsc1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Cleonymus obscurus					54793		GCF_964273375.1-RS_2024_11_09	Contig	2024-11-07	CAXWWA01	3
+GCA_964030855.1	icCanLate1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Cantharis lateralis					54747			Contig	2024-04-21	CAXIQF01	8
+GCF_964030855.1	icCanLate1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Cantharis lateralis					54747		GCF_964030855.1-RS_2025_04_24	Contig	2024-04-21	CAXIQF01	8
+GCA_964030645.1	qhAmpImpr1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Amphibalanus improvisus					54796			Contig	2024-04-20	CAXIPX01	4
+GCF_964030645.1	qhAmpImpr1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Amphibalanus improvisus					54796		GCF_964030645.1-RS_2025_04_24	Contig	2024-04-20	CAXIPX01	4
+GCA_964031195.1	ilPhyRobo2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Phycita roborella					54780			Contig	2024-04-21	CAXIQJ01	7
+GCF_964031195.1	ilPhyRobo2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Phycita roborella					54780		GCF_964031195.1-RS_2025_04_24	Contig	2024-04-21	CAXIQJ01	7
+GCA_902809815.1	SPIRDC1	Spiroplasma endosymbiont of Danaus chrysippus					RF.K001.SPIR		Annotation submitted by UNIVERSITY OF EDINBURGH	Scaffold	2020-02-28	CADDIL01	12
+GCF_902809815.1	SPIRDC1	Spiroplasma endosymbiont of Danaus chrysippus					RF.K001.SPIR		GCF_902809815.1-RS_2024_07_31	Scaffold	2020-02-28	CADDIL01	12
+GCA_023846195.1	ASM2384619v1	Spiroplasma endosymbiont of Lariophagus distinguendus					STU			Contig	2022-06-22	JALMUW01	198
+GCF_023846195.1	ASM2384619v1	Spiroplasma endosymbiont of Lariophagus distinguendus					STU		GCF_023846195.1-RS_2024_08_02	Contig	2022-06-22	JALMUW01	198
+GCA_003987485.1	ASM398748v1	Spiroplasma endosymbiont of Megaselia nigra					sNigra		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-12-31	RCOO01	329
+GCF_003987485.1	ASM398748v1	Spiroplasma endosymbiont of Megaselia nigra					sNigra		GCF_003987485.1-RS_2024_12_13	Contig	2018-12-31	RCOO01	329
+GCA_000565195.1	ASM56519v1	Spiroplasma mirum ATCC 29335		SMCA					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2014-02-07		1
+GCF_000565195.1	ASM56519v1	Spiroplasma mirum ATCC 29335		SMCA					GCF_000565195.1-RS_2025_02_25	Complete Genome	2014-02-07		1
+GCA_000517365.1	ASM51736v1	Spiroplasma mirum ATCC 29335		ATCC 29335					Annotation submitted by Nanjing Normal University	Complete Genome	2014-01-09		1
+GCF_000517365.1	ASM51736v1	Spiroplasma mirum ATCC 29335		ATCC 29335					GCF_000517365.1-RS_2024_12_13	Complete Genome	2014-01-09		1
+GCA_002028345.1	ASM202834v1	Spiroplasma eriocheiris CCTCC M 207170		CCTCC M 207170					Annotation submitted by Chinese National Human Genome Center at Shanghai	Complete Genome	2017-03-15		1
+GCF_002028345.1	ASM202834v1	Spiroplasma eriocheiris CCTCC M 207170		CCTCC M 207170					GCF_002028345.1-RS_2025_02_25	Complete Genome	2017-03-15		1
+GCA_002163565.1	ASM216356v1	Spiroplasma clarkii		CN-5					Annotation submitted by Beltsville Agricultural Research Center	Complete Genome	2017-06-02		1
+GCF_002163565.1	ASM216356v1	Spiroplasma clarkii		CN-5					GCF_002163565.1-RS_2025_02_25	Complete Genome	2017-06-02		1
+GCA_001513715.1	ASM151371v1	Spiroplasma turonicum		Tab4c					Annotation submitted by Academia Sinica	Complete Genome	2016-01-12		1
+GCF_001513715.1	ASM151371v1	Spiroplasma turonicum		TAB4c					GCF_001513715.1-RS_2025_03_03	Complete Genome	2016-01-12		1
+GCA_010587105.1	ASM1058710v1	Spiroplasma citri		LB 319					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-02-14		3
+GCF_010587105.1	ASM1058710v1	Spiroplasma citri		LB 319					GCF_010587105.1-RS_2025_02_25	Complete Genome	2020-02-14		3
+GCA_010587055.1	ASM1058705v1	Spiroplasma citri		BR12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-02-14		3
+GCF_010587055.1	ASM1058705v1	Spiroplasma citri		BR12					GCF_010587055.1-RS_2024_12_13	Complete Genome	2020-02-14		3
+GCA_007993715.1	ASM799371v1	Spiroplasma citri		CC-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-08-13		4
+GCF_007993715.1	ASM799371v1	Spiroplasma citri		CC-2					GCF_007993715.1-RS_2025_02_25	Complete Genome	2019-08-13		4
+GCA_022569815.1	ASM2256981v1	Spiroplasma poulsonii		sHy					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		6
+GCF_022569815.1	ASM2256981v1	Spiroplasma poulsonii		sHy					GCF_022569815.1-RS_2024_12_16	Complete Genome	2022-03-15		6
+GCA_013113755.1	ASM1311375v1	Spiroplasma citri		C5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-05-18		8
+GCF_013113755.1	ASM1311375v1	Spiroplasma citri		C5					GCF_013113755.1-RS_2025_02_25	Complete Genome	2020-05-18		8
+GCA_029607425.2	ASM2960742v2	Spiroplasma citri		D10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-04-07		2
+GCF_029607425.2	ASM2960742v2	Spiroplasma citri		D10					GCF_029607425.2-RS_2024_12_22	Complete Genome	2023-04-07		2
+GCA_029607445.2	ASM2960744v2	Spiroplasma citri		D12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-04-07		2
+GCF_029607445.2	ASM2960744v2	Spiroplasma citri		D12					GCF_029607445.2-RS_2024_09_17	Complete Genome	2023-04-07		2
+GCA_029607405.2	ASM2960740v2	Spiroplasma citri		D4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-04-07		2
+GCF_029607405.2	ASM2960740v2	Spiroplasma citri		D4					GCF_029607405.2-RS_2024_09_17	Complete Genome	2023-04-07		2
+GCA_010587175.1	ASM1058717v1	Spiroplasma citri		C189					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-02-14		2
+GCF_010587175.1	ASM1058717v1	Spiroplasma citri		C189					GCF_010587175.1-RS_2025_02_25	Complete Genome	2020-02-14		2
+GCA_010587255.1	ASM1058725v1	Spiroplasma citri		BLH-13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-02-14		9
+GCF_010587255.1	ASM1058725v1	Spiroplasma citri		BLH-13					GCF_010587255.1-RS_2025_02_25	Complete Genome	2020-02-14		9
+GCA_027923845.1	ASM2792384v1	Spiroplasma ixodetis		sHm					Annotation submitted by Insect control lab, National Agriculture and Food Research Organization	Complete Genome	2022-11-11		3
+GCF_027923845.1	ASM2792384v1	Spiroplasma ixodetis		SHM					GCF_027923845.1-RS_2024_06_06	Complete Genome	2022-11-11		3
+GCA_040369795.1	ASM4036979v1	Spiroplasma ixodetis					sAp269		Annotation submitted by Contact:Hiroshi Arai NARO, Institute of Agrobiological Sciences; 1-2 Owashi, Tsukuba, Ibaraki 305-8645, Japan	Complete Genome	2024-04-24		2
+GCF_040369795.1	ASM4036979v1	Spiroplasma ixodetis					sAp269		GCF_040369795.1-RS_2024_06_28	Complete Genome	2024-06-28		2
+GCA_964030635.1	icPolPter2.Spiroplasma_sp_2.1	Spiroplasma endosymbiont of Polydrusus pterygomalis					3de30a2b-c507-4d1c-999b-652e75e456be			Complete Genome	2024-04-20		1
+GCA_964031175.1	idMelOmis1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Melieria omissa					7b93cfef-5182-4d29-b531-169777273f43			Complete Genome	2024-04-22		1
+GCA_964031205.1	ihSteCalc1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Stenodema calcarata					154982ed-34c9-4c3a-adf6-10ffd53ac8ae			Complete Genome	2024-04-22		1
+GCA_030060925.1	ASM3006092v1	Spiroplasma sp. SV19		SV19					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-05-22		1
+GCF_030060925.1	ASM3006092v1	Spiroplasma sp. SV19		SV19					GCF_030060925.1-RS_2024_06_11	Complete Genome	2023-05-22		1
+GCA_964030825.1	icPolPter2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Polydrusus pterygomalis					f60024fe-efdc-4729-9a9f-f0b2b2b8ca61			Complete Genome	2024-04-20		1
+GCA_964031135.1	iyAleAlte1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Aleiodes alternator					afa3a905-95f8-4136-b115-ae4b326c4656			Complete Genome	2024-04-22		1
+GCA_001792795.1	ASM179279v1	Spiroplasma sp. TU-14		TU-14					Annotation submitted by Academia Sinica	Complete Genome	2016-10-20		1
+GCF_001792795.1	ASM179279v1	Spiroplasma sp. TU-14		TU-14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-10-20		1
+GCA_001886495.1	ASM188649v1	Spiroplasma sp. NBRC 100390		NBRC 100390					Annotation submitted by Academia Sinica	Complete Genome	2016-11-28		1
+GCF_001886495.1	ASM188649v1	Spiroplasma sp. NBRC 100390		NBRC 100390					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-11-28		1
+GCA_010365805.1	ASM1036580v1	Spiroplasma sp. BIUS-1		BIUS-1					Annotation submitted by Academia Sinica	Complete Genome	2020-02-10		1
+GCF_010365805.1	ASM1036580v1	Spiroplasma sp. BIUS-1		BIUS-1					GCF_010365805.1-RS_2024_08_15	Complete Genome	2020-02-10		1
+GCA_010365785.1	ASM1036578v1	Spiroplasma sp. TIUS-1		TIUS-1					Annotation submitted by Academia Sinica	Complete Genome	2020-02-10		1
+GCF_010365785.1	ASM1036578v1	Spiroplasma sp. TIUS-1		TIUS-1					GCF_010365785.1-RS_2024_08_25	Complete Genome	2020-02-10		1
+GCA_012163225.1	Filt_SNM_prokka_annotation	Spiroplasma platyhelix PALS-1		PALS-1					Annotation submitted by University of Connecticut	Contig	2020-04-07	JAAVVK01	3
+GCF_012163225.1	Filt_SNM_prokka_annotation	Spiroplasma platyhelix PALS-1		PALS-1					GCF_012163225.1-RS_2024_09_05	Contig	2020-04-07	JAAVVK01	3
+GCA_003124105.1	ASM312410v1	Spiroplasma poulsonii		MSRO-SE					Annotation submitted by Ecole Polytechnique Federale de Lausanne (EPFL)	Contig	2018-05-15	PETF01	2
+GCF_003124105.1	ASM312410v1	Spiroplasma poulsonii		MSRO-SE					GCF_003124105.1-RS_2025_02_25	Contig	2018-05-15	PETF01	2
+GCA_000820525.2	SMSRO_2016	Spiroplasma poulsonii		MSRO					Bruno Lemaitre Lab 2.0.2f	Scaffold	2018-03-02	JTLV02	8
+GCF_000820525.2	SMSRO_2016	Spiroplasma poulsonii		MSRO					GCF_000820525.2-RS_2025_02_25	Scaffold	2018-03-02	JTLV02	8
+GCA_003124115.1	ASM312411v1	Spiroplasma poulsonii		MSRO-H99					Annotation submitted by Ecole Polytechnique Federale de Lausanne (EPFL)	Contig	2018-05-15	PETG01	5
+GCF_003124115.1	ASM312411v1	Spiroplasma poulsonii		MSRO-H99					GCF_003124115.1-RS_2025_02_25	Contig	2018-05-15	PETG01	5
+GCA_003989055.1	ASM398905v1	Spiroplasma poulsonii		sNeo					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2019-01-04	RAHC01	181
+GCF_003989055.1	ASM398905v1	Spiroplasma poulsonii		sNeo					GCF_003989055.1-RS_2025_02_25	Contig	2019-01-04	RAHC01	181
+GCA_002868295.1	ASM286829v1	Spiroplasma melliferum		CH-1						Contig	2018-01-08	PHSJ01	64
+GCF_002868295.1	ASM286829v1	Spiroplasma melliferum		CH-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-01-08	PHSJ01	64
+GCA_000328865.1	SMIPMB4A_v3	Spiroplasma melliferum IPMB4A		IPMB4A					Annotation submitted by Academia Sinica	Contig	2012-12-31	AMGI01	24
+GCF_000328865.1	SMIPMB4A_v3	Spiroplasma melliferum IPMB4A		IPMB4A					GCF_000328865.1-RS_2025_03_31	Contig	2012-12-31	AMGI01	24
+GCA_023509825.1	ASM2350982v1	Spiroplasma sp. JKS002669		JKS002669					Annotation submitted by University of Connecticut	Contig	2022-05-19	JAKQXY01	4
+GCF_023509825.1	ASM2350982v1	Spiroplasma sp. JKS002669		JKS002669					GCF_023509825.1-RS_2024_09_18	Contig	2022-05-19	JAKQXY01	4
+GCA_023566085.1	ASM2356608v1	Spiroplasma sp. JKS002671		JKS002671					Annotation submitted by University of Connecticut	Contig	2022-05-27	JAKNSO01	5
+GCF_023566085.1	ASM2356608v1	Spiroplasma sp. JKS002671		JKS002671					GCF_023566085.1-RS_2024_06_16	Contig	2022-05-27	JAKNSO01	5
+GCA_023566095.1	ASM2356609v1	Spiroplasma sp. JKS002670		JKS002670					Annotation submitted by University of Connecticut	Contig	2022-05-27	JAKNSP01	7
+GCF_023566095.1	ASM2356609v1	Spiroplasma sp. JKS002670		JKS002670					GCF_023566095.1-RS_2024_09_18	Contig	2022-05-27	JAKNSP01	7
+GCA_040940205.1	ASM4094020v1	Spiroplasma sp. DGKH1		DGKH1						Contig	2024-07-29	JASTWG01	20
+GCF_040940205.1	ASM4094020v1	Spiroplasma sp. DGKH1		DGKH1					GCF_040940205.1-RS_2024_07_30	Contig	2024-07-29	JASTWG01	20
+GCA_030913225.1	ASM3091322v1	Spiroplasma sp. AdecLV25b		AdecLV25b						Contig	2023-08-27	JAQYTS01	55
+GCF_030913225.1	ASM3091322v1	Spiroplasma sp. AdecLV25b		AdecLV25b					GCF_030913225.1-RS_2024_09_11	Contig	2023-08-27	JAQYTS01	55
+GCA_016082235.1	ASM1608223v1	Spiroplasma sp. hyd1		hyd1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2020-12-15	JXYY01	143
+GCF_016082235.1	ASM1608223v1	Spiroplasma sp. hyd1		hyd1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2020-12-15	JXYY01	143
+GCA_002968355.1	ASM296835v1	Spiroplasma sp. ChiS		ChiS					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-03-04	PUUH01	324
+GCF_002968355.1	ASM296835v1	Spiroplasma sp. ChiS		ChiS					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-03-04	PUUH01	324
+GCA_016082285.2	ASM1608228v2	Spiroplasma sp. Moj		Moj					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2025-02-12	MQTY02	174
+GCF_016082285.1	ASM1608228v2	Spiroplasma sp. Moj		Moj					GCF_016082285.1-RS_2025_02_23	Scaffold	2025-02-12	MQTY02	174
+GCA_010587305.1	ASM1058730v1	Spiroplasma citri		BLH-MB					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-02-14		10
+GCF_010587305.1	ASM1058730v1	Spiroplasma citri		BLH-MB					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-02-14		10
+GCA_005222125.1	ASM522212v1	Spiroplasma melliferum		AS576					Annotation submitted by Beltsville Agricultural Research Center	Complete Genome	2019-05-07		3
+GCF_005222125.1	ASM522212v1	Spiroplasma melliferum		microbial					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-07		3
+GCA_026239495.1	ASM2623949v1	Spiroplasma phoeniceum					PmM2021_Spiro		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-19		1
+GCA_026239475.1	ASM2623947v1	Spiroplasma phoeniceum					PmF2021_Spiro		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-19		1
+GCA_964019725.1	ilAntChix2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Antitype chi					54779			Complete Genome	2024-03-30		1
+GCA_964019825.1	iyLasCalc3.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Lasioglossum calceatum					54787			Complete Genome	2024-03-30		1
+GCA_964273555.1	icHarAnxi1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Harpalus anxius					66129c39-b7a8-4b37-864c-2d57ae6f9329			Complete Genome	2024-10-04		1
+GCA_028622045.1	ASM2862204v1	Spiroplasma endosymbiont of Drosophila atripex					sAtri		Annotation submitted by Mississippi State University	Complete Genome	2023-02-14		9
+GCA_964030995.1	iyTenAmoe1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Tenthredo amoena					c410adce-5b1f-4c2d-83cc-8ff0f7a0724c			Complete Genome	2024-04-22		1
+GCA_964031075.1	ilMelGala2.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Melanargia galathea					54815			Complete Genome	2024-04-22		1
+GCA_964273395.1	iyMegWill1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Megachile willughbiella					54792			Complete Genome	2024-11-08		1
+GCA_964263215.1	icRhaFulv1.Spiroplasma_sp_1.1	Spiroplasma endosymbiont of Rhagonycha fulva					54749			Complete Genome	2024-09-13		1
+GCA_965226525.1	jaAntFurc1.Spiroplasma_sp_1.1	Spiroplasma sp.					d8384397-c009-4a8d-998d-8fc2b3580672			Complete Genome	2025-03-27		1
+GCA_002135175.2	ASM213517v2	Candidatus Spiroplasma holothuricola					MT37			Complete Genome	2017-08-24		2
+GCA_019325155.1	ASM1932515v1	Spiroplasma poulsonii					neo		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2021-07-22	PJEQ01	19
+GCA_019295385.1	ASM1929538v1	Spiroplasma poulsonii					Red42 Mateos 2017_18		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-07-20	VIGU01	88
+GCA_040372085.1	ASM4037208v1	Spiroplasma phoeniceum					Lm2022		Annotation submitted by National Institute of Genetics	Scaffold	2024-04-20	BAABXD01	91
+GCF_040372085.1	ASM4037208v1	Spiroplasma phoeniceum					Lm2022		GCF_040372085.1-RS_2024_06_29	Scaffold	2024-04-20	BAABXD01	91
+GCA_017847675.1	ASM1784767v1	Spiroplasma ixodetis					DO		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2021-04-08	JACSES01	258
+GCA_017847635.1	ASM1784763v1	Spiroplasma ixodetis					DCF		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2021-04-08	JACSEQ01	286
+GCA_017847655.1	ASM1784765v1	Spiroplasma ixodetis					DCM		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2021-04-08	JACSER01	353
+GCA_031119525.1	ASM3111952v1	Spiroplasma sp.					A83_bin3_2		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2023-09-04	JAVHXO01	7
+GCA_039206795.1	ASM3920679v1	Spiroplasma sp.					dbin003__SEP_COME_DAS		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2024-05-02	JBCECB01	8
+GCA_022712415.1	ASM2271241v1	Spiroplasma sp.					feces_b_bin.14			Contig	2022-03-28	JALAGN01	81
+GCA_044714355.1	ASM4471435v1	Spiroplasma sp. ald					ald		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-11-08	RXFY01	202
+GCF_044714355.1	ASM4471435v1	Spiroplasma sp. ald					ald		GCF_044714355.1-RS_2024_11_09	Contig	2024-11-08	RXFY01	202
+GCA_044714365.2	ASM4471436v2	Spiroplasma sp. hy2					hy2		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-25	RXFZ02	384
+GCF_044714365.1	ASM4471436v2	Spiroplasma sp. hy2					hy2		GCF_044714365.1-RS_2025_04_14	Contig	2025-03-25	RXFZ02	384
+GCA_005795965.1	ASM579596v1	Spiroplasma sp. WSS					WSS		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2019-05-22	VBWQ01	145
+GCA_022712555.1	ASM2271255v1	Spiroplasma sp.					bran_bin.11			Contig	2022-03-28	JALAGH01	272
+GCA_048590285.1	ASM4859028v1	Spiroplasma sp. K1		K1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-16	JBMBGO01	5142
+GCA_027564955.1	ASM2756495v1	Spiroplasma sp. Tabriz.8					Tabriz.8		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-01-03	JAQAJK01	4958

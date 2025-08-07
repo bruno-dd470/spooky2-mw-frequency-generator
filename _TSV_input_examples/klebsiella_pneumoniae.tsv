@@ -1,0 +1,4 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000240185.2	ASM24018v2	Klebsiella pneumoniae subsp. pneumoniae HS11286		HS11286					Annotation submitted by  Bioinformatics & Microbial Genomics, State Key Laboratory of Microbial Metabolism, Shanghai Jiaotong University	Complete Genome	2011-12-27		7
+GCF_000240185.1	ASM24018v2	Klebsiella pneumoniae subsp. pneumoniae HS11286		HS11286					Annotation submitted by NCBI RefSeq	Complete Genome	2011-12-27		7
+GCA_032235695.1	PDT001908358.1	Klebsiella pneumoniae subsp. pneumoniae HS11286					clinical		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-09-30	ABNDPC01	

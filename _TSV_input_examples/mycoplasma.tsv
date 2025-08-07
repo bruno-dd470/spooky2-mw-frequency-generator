@@ -1,0 +1,735 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_018389705.1	ASM1838970v1	Mycoplasma mycoides subsp. capri		PG3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389705.1	ASM1838970v1	Mycoplasma mycoides subsp. capri		PG3					GCF_018389705.1-RS_2024_12_09	Complete Genome	2021-05-17		1
+GCA_000012765.1	ASM1276v1	Mycoplasma capricolum subsp. capricolum ATCC 27343		ATCC 27343					Annotation submitted by J. Craig Venter Institute	Complete Genome	2005-12-06		1
+GCF_000012765.1	ASM1276v1	Mycoplasma capricolum subsp. capricolum ATCC 27343		ATCC 27343					GCF_000012765.1-RS_2024_12_13	Complete Genome	2005-12-06		1
+GCA_000200735.1	ASM20073v1	Mycoplasma haemofelis str. Langford 1		Langford 1					Annotation submitted by Centre for Genomic Research, Institute of Integrative Biology, University of Liverpool	Complete Genome	2011-01-20		1
+GCF_000200735.1	ASM20073v1	Mycoplasma haemofelis str. Langford 1		Langford 1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2011-01-20		1
+GCA_000183365.1	ASM18336v1	Mycoplasma leachii PG50		PG50					Annotation submitted by JCVI	Complete Genome	2010-11-30		1
+GCF_000183365.1	ASM18336v1	Mycoplasma leachii PG50		PG50					GCF_000183365.1-RS_2024_12_13	Complete Genome	2010-11-30		1
+GCA_024918975.1	ASM2491897v1	Mycoplasma cottewii		VIS					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-09-04		1
+GCF_024918975.1	ASM2491897v1	Mycoplasma cottewii		VIS					GCF_024918975.1-RS_2024_09_20	Complete Genome	2022-09-04		1
+GCA_006228185.1	ASM622818v1	Mycoplasma nasistruthionis		2F1A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-06-11		1
+GCF_006228185.1	ASM622818v1	Mycoplasma nasistruthionis		2F1A					GCF_006228185.1-RS_2024_03_28	Complete Genome	2019-06-11		1
+GCA_900476175.1	50648_D01	Mycoplasma putrefaciens		NCTC10155					Annotation submitted by SC	Complete Genome	2018-08-19		1
+GCF_900476175.1	50648_D01	Mycoplasma putrefaciens		NCTC10155					GCF_900476175.1-RS_2024_12_13	Complete Genome	2018-08-19		1
+GCA_000179035.2	ASM17903v2	Mycoplasma suis str. Illinois		Illinois					Annotation submitted by Purdue University	Complete Genome	2011-02-18		1
+GCF_000179035.2	ASM17903v2	Mycoplasma suis str. Illinois		Illinois					GCF_000179035.2-RS_2024_12_13	Complete Genome	2011-02-18		1
+GCA_000277795.1	ASM27779v1	Mycoplasma wenyonii str. Massachusetts		Massachusetts					Annotation submitted by Purdue University	Complete Genome	2012-07-16		1
+GCF_000277795.1	ASM27779v1	Mycoplasma wenyonii str. Massachusetts		Massachusetts					GCF_000277795.1-RS_2024_03_27	Complete Genome	2012-07-16		1
+GCA_045276875.1	ASM4527687v1	Mycoplasma corogypsi		BV1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-11-25		1
+GCF_045276875.1	ASM4527687v1	Mycoplasma corogypsi		BV1					GCF_045276875.1-RS_2024_11_26	Complete Genome	2024-11-26		1
+GCA_003855455.1	ASM385545v1	Mycoplasma struthionis		237IA					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-02		1
+GCF_003855455.1	ASM385545v1	Mycoplasma struthionis		237IA					GCF_003855455.1-RS_2024_12_13	Complete Genome	2018-12-02		1
+GCA_000025845.1	ASM2584v1	Mycoplasma crocodyli MP145		MP145					Annotation submitted by J. Craig Venter Institute	Complete Genome	2010-03-26		1
+GCF_000025845.1	ASM2584v1	Mycoplasma crocodyli MP145		MP145					GCF_000025845.1-RS_2024_08_06	Complete Genome	2010-03-26		1
+GCA_000508245.1	ASM50824v1	Mycoplasma ovis str. Michigan		Michigan					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-12-16		1
+GCF_000508245.1	ASM50824v1	Mycoplasma ovis str. Michigan		Michigan					GCF_000508245.1-RS_2024_12_09	Complete Genome	2013-12-16		1
+GCA_000723365.1	MAM001	Mycoplasma amphoriforme A39		A39					Annotation submitted by SC	Complete Genome	2014-05-12		1
+GCF_000723365.1	MAM001	Mycoplasma amphoriforme A39		A39					GCF_000723365.1-RS_2024_05_08	Complete Genome	2014-05-12		1
+GCA_024338845.1	ASM2433884v1	Mycoplasma bradburyae		T158					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-07-20		1
+GCF_024338845.1	ASM2433884v1	Mycoplasma bradburyae		T158					GCF_024338845.1-RS_2024_12_09	Complete Genome	2022-07-20		1
+GCA_007859615.1	ASM785961v1	Mycoplasma anserisalpingitidis		ATCC:BAA-2147					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-08-07		1
+GCF_007859615.1	ASM785961v1	Mycoplasma anserisalpingitidis		ATCC BAA-2147					GCF_007859615.1-RS_2025_03_14	Complete Genome	2019-08-07		1
+GCA_014068355.1	ASM1406835v1	Mycoplasma tullyi		56A97T					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-05		1
+GCF_014068355.1	ASM1406835v1	Mycoplasma tullyi		56A97T					GCF_014068355.1-RS_2024_12_09	Complete Genome	2020-08-05		1
+GCA_013008635.1	ASM1300863v1	Mycoplasma miroungigenitalium		ES2806-GEN					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-05-11		1
+GCF_013008635.1	ASM1300863v1	Mycoplasma miroungigenitalium		ES2806-GEN					GCF_013008635.1-RS_2025_03_13	Complete Genome	2020-05-11		1
+GCA_030550815.1	ASM3055081v1	Candidatus Mycoplasma mahonii					OP267		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-28		1
+GCF_030550815.1	ASM3055081v1	Candidatus Mycoplasma mahonii					OP267		GCF_030550815.1-RS_2024_09_02	Complete Genome	2023-07-28		1
+GCA_013008815.1	ASM1300881v1	Mycoplasma miroungirhinis		ES2806-NAS					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-05-11		1
+GCF_013008815.1	ASM1300881v1	Mycoplasma miroungirhinis		ES2806-NAS					GCF_013008815.1-RS_2025_03_13	Complete Genome	2020-05-11		1
+GCA_012934885.1	ASM1293488v1	Mycoplasma phocoeninasale		C264-NAS					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-04-30		1
+GCF_012934885.1	ASM1293488v1	Mycoplasma phocoeninasale		C264-NAS					GCF_012934885.1-RS_2024_03_29	Complete Genome	2020-04-30		1
+GCA_016925555.1	ASM1692555v1	Mycoplasma tauri		Zaradi2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-02-24		1
+GCF_016925555.1	ASM1692555v1	Mycoplasma tauri		Zaradi2					GCF_016925555.1-RS_2024_12_13	Complete Genome	2021-02-24		1
+GCA_012934855.1	ASM1293485v1	Mycoplasma phocoenae		C264-GEN					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-04-30		1
+GCF_012934855.1	ASM1293485v1	Mycoplasma phocoenae		C264-GEN					GCF_012934855.1-RS_2025_03_13	Complete Genome	2020-04-30		1
+GCA_024722375.1	ASM2472237v1	Mycoplasma iguanae		2327					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-21		1
+GCF_024722375.1	ASM2472237v1	Mycoplasma iguanae		2327					GCF_024722375.1-RS_2024_09_05	Complete Genome	2022-08-21		1
+GCA_029677705.1	ASM2967770v1	Mycoplasma feriruminatoris		L15220					Annotation submitted by INRAE Univ Bordeaux	Complete Genome	2023-04-11		2
+GCF_029677705.1	ASM2967770v1	Mycoplasma feriruminatoris		L15220					GCF_029677705.1-RS_2024_04_11	Complete Genome	2023-04-11		2
+GCA_000875755.1	ASM87575v1	Mycoplasma yeatsii GM274B		GM274B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-02-13		1
+GCF_000875755.1	ASM87575v1	Mycoplasma yeatsii GM274B		GM274B					GCF_000875755.1-RS_2024_12_11	Complete Genome	2015-02-13		1
+GCA_000238995.1	ASM23899v1	Mycoplasma haemocanis str. Illinois		Illinois					Annotation submitted by Purdue University	Complete Genome	2011-12-20		1
+GCF_000238995.1	ASM23899v1	Mycoplasma haemocanis str. Illinois		Illinois					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2011-12-20		1
+GCA_000281235.1	ASM28123v1	Candidatus Mycoplasma haematolamae str. Purdue		Purdue					Annotation submitted by Purdue University	Complete Genome	2012-07-24		1
+GCF_000281235.1	ASM28123v1	Candidatus Mycoplasma haematolamae str. Purdue		Purdue					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2012-07-24		1
+GCA_000477415.1	ASM47741v1	Mycoplasma parvum str. Indiana		Indiana					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-10-21		1
+GCF_000477415.1	ASM47741v1	Mycoplasma parvum str. Indiana		Indiana					GCF_000477415.1-RS_2024_12_11	Complete Genome	2013-10-21		1
+GCA_030718845.1	ASM3071884v1	Mycoplasma seminis		2200					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-08-14		1
+GCF_030718845.1	ASM3071884v1	Mycoplasma seminis		2200					GCF_030718845.1-RS_2024_08_13	Complete Genome	2023-08-14		1
+GCA_048074525.1	ASM4807452v1	Mycoplasma aquilae ATCC BAA-1896		1449					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-26		1
+GCF_048074525.1	ASM4807452v1	Mycoplasma aquilae ATCC BAA-1896		1449					GCF_048074525.1-RS_2025_02_27	Complete Genome	2025-03-01		1
+GCA_004362335.1	ASM436233v1	Mycoplasma testudineum		ATCC 700618					Annotation submitted by DOE Joint Genome Institute	Contig	2019-03-22	SNWN01	
+GCF_004362335.1	ASM436233v1	Mycoplasma testudineum		ATCC 700618					GCF_004362335.1-RS_2024_04_19	Contig	2019-03-22	SNWN01	
+GCA_000702705.1	ASM70270v1	Mycoplasma simbae ATCC 49888		ATCC 49888						Contig	2014-06-11	JNJG01	
+GCF_000702705.1	ASM70270v1	Mycoplasma simbae ATCC 49888		ATCC 49888					GCF_000702705.1-RS_2024_05_02	Contig	2014-06-11	JNJG01	
+GCA_000733865.1	ASM73386v1	Mycoplasma buteonis		ATCC 51371						Scaffold	2014-07-24	JPOK01	12
+GCF_000733865.1	ASM73386v1	Mycoplasma buteonis		ATCC 51371					GCF_000733865.1-RS_2024_05_02	Scaffold	2014-07-24	JPOK01	12
+GCA_017052595.1	ASM1705259v1	Mycoplasma procyoni		LR5794					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-27	JAFIDB01	
+GCF_017052595.1	ASM1705259v1	Mycoplasma procyoni		LR5794					GCF_017052595.1-RS_2024_09_05	Contig	2021-02-27	JAFIDB01	
+GCA_000687815.1	ASM68781v1	Mycoplasma elephantis ATCC 51980		ATCC 51980						Contig	2014-04-08	JHXU01	
+GCF_000687815.1	ASM68781v1	Mycoplasma elephantis ATCC 51980		ATCC 51980					GCF_000687815.1-RS_2024_05_02	Contig	2014-04-08	JHXU01	
+GCA_030077865.1	ASM3007786v1	Mycoplasma phocimorsus		M5725					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-05-25	JASDDP01	
+GCF_030077865.1	ASM3007786v1	Mycoplasma phocimorsus		M5725					GCF_030077865.1-RS_2024_05_25	Contig	2023-05-25	JASDDP01	
+GCA_004335975.1	ASM433597v1	Mycoplasma marinum		PE					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2019-03-08	PSZO01	
+GCF_004335975.1	ASM433597v1	Mycoplasma marinum		PE					GCF_004335975.1-RS_2024_10_23	Contig	2019-03-08	PSZO01	
+GCA_004335995.1	5H	Mycoplasma todarodis		5H					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2019-03-08	PSZP01	
+GCF_004335995.1	5H	Mycoplasma todarodis		5H					GCF_004335995.1-RS_2025_03_07	Contig	2019-03-08	PSZP01	
+GCA_000622205.1	ASM62220v1	Mycoplasma leonicaptivi ATCC 49890		ATCC 49890						Scaffold	2014-04-08	JHWE01	80
+GCF_000622205.1	ASM62220v1	Mycoplasma leonicaptivi ATCC 49890		ATCC 49890					GCF_000622205.1-RS_2024_05_02	Scaffold	2014-04-08	JHWE01	80
+GCA_025779955.1	ASM2577995v1	Mycoplasma enhydrae		6803-13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-10-20	JAOXHI01	
+GCF_025779955.1	ASM2577995v1	Mycoplasma enhydrae		6803-13					GCF_025779955.1-RS_2024_11_18	Contig	2022-10-20	JAOXHI01	
+GCA_000319365.1	ASM31936v1	Candidatus Mycoplasma haematominutum 'Birmingham 1'		Birmingham 1					Annotation submitted by University of Bristol	Contig	2011-11-22		
+GCF_000319365.1	ASM31936v1	Candidatus Mycoplasma haematominutum 'Birmingham 1'		Birmingham 1					GCF_000319365.1-RS_2024_05_02	Contig	2011-11-22		
+GCA_025486335.1	ASM2548633v1	Mycoplasma zalophi		CSL 4296					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-09-28	JAOOPZ01	
+GCF_025486335.1	ASM2548633v1	Mycoplasma zalophi		CSL 4296					GCF_025486335.1-RS_2024_10_13	Contig	2022-09-28	JAOOPZ01	
+GCA_001645765.1	ASM164576v1	Candidatus Mycoplasma haematobovis		INIFAP01					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2016-05-17	LWUJ01	
+GCF_001645765.1	ASM164576v1	Candidatus Mycoplasma haematobovis		INIFAP01					GCF_001645765.1-RS_2024_08_19	Contig	2016-05-17	LWUJ01	
+GCA_024742155.1	ASM2474215v1	Mycoplasma zalophidermidis		CSL9942					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-08-23	JANSFS01	
+GCF_024742155.1	ASM2474215v1	Mycoplasma zalophidermidis		CSL9942					GCF_024742155.1-RS_2024_09_10	Contig	2022-08-23	JANSFS01	
+GCA_902712995.1	PRJEB35870	Candidatus Mycoplasma haematohominis		neocaledoniensis						Contig	2020-07-30	CACTIB01	
+GCF_902712995.1	PRJEB35870	Candidatus Mycoplasma haematohominis		neocaledoniensis					GCF_902712995.1-RS_2024_08_08	Contig	2020-07-30	CACTIB01	
+GCA_000011445.1	ASM1144v1	Mycoplasma mycoides subsp. mycoides SC str. PG1		PG1					Annotation submitted by Royal Institute of Technology, Stockholm, Sweden	Complete Genome	2007-02-27		1
+GCF_000011445.1	ASM1144v1	Mycoplasma mycoides subsp. mycoides SC str. PG1		PG1					GCF_000011445.1-RS_2025_02_25	Complete Genome	2007-02-27		1
+GCA_000953375.1	F38.1	Mycoplasma capricolum subsp. capripneumoniae		type strain: F38 = NCTC 10192					Annotation submitted by SIB	Complete Genome	2014-08-27		1
+GCF_000953375.1	F38.1	Mycoplasma capricolum subsp. capripneumoniae		F38 = NCTC 10192T					GCF_000953375.1-RS_2025_02_25	Complete Genome	2014-08-27		1
+GCA_000327395.2	ASM32739v2	Mycoplasma feriruminatoris		G5847					Annotation submitted by International Livestock Research Institute	Complete Genome	2022-02-24		1
+GCF_000327395.2	ASM32739v2	Mycoplasma feriruminatoris		G5847					GCF_000327395.2-RS_2024_12_02	Complete Genome	2022-02-24		1
+GCA_000224105.1	ASM22410v1	Mycoplasma putrefaciens KS1		KS1					Annotation submitted by University of Missouri	Complete Genome	2011-08-19		1
+GCF_000224105.1	ASM22410v1	Mycoplasma putrefaciens KS1		KS1					GCF_000224105.1-RS_2025_02_25	Complete Genome	2011-08-19		1
+GCA_013305285.1	ASM1330528v1	Mycoplasma mycoides		T1/44 GP					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-09		1
+GCF_013305285.1	ASM1330528v1	Mycoplasma mycoides		T1/44 GP					GCF_013305285.1-RS_2025_02_25	Complete Genome	2020-06-09		1
+GCA_018406545.1	ASM1840654v1	Mycoplasma mycoides		Caprivi					Annotation submitted by Istituto Zooprofilattico Sperimentale delle Venezie	Complete Genome	2021-04-28		1
+GCF_018406545.1	ASM1840654v1	Mycoplasma mycoides		Caprivi					GCF_018406545.1-RS_2025_02_25	Complete Genome	2021-04-28		1
+GCA_000800785.1	ASM80078v1	Mycoplasma mycoides subsp. mycoides		izsam_mm5713					Annotation submitted by IZSAM	Complete Genome	2014-12-11		1
+GCF_000800785.1	ASM80078v1	Mycoplasma mycoides subsp. mycoides		izsam_mm5713					GCF_000800785.1-RS_2025_02_25	Complete Genome	2014-12-11		1
+GCA_001564435.1	ASM156443v1	Mycoplasma mycoides subsp. mycoides		T1/44					Annotation submitted by INRA Univ Bordeaux	Complete Genome	2016-02-22		1
+GCF_001564435.1	ASM156443v1	Mycoplasma mycoides subsp. mycoides		T1/44					GCF_001564435.1-RS_2025_02_25	Complete Genome	2016-02-22		1
+GCA_001554075.1	ASM155407v1	Mycoplasma mycoides subsp. mycoides		Ben50					Annotation submitted by Chinese National Human Genome Center at Shanghai	Complete Genome	2016-02-09		1
+GCF_001554075.1	ASM155407v1	Mycoplasma mycoides subsp. mycoides		Ben50					GCF_001554075.1-RS_2025_02_25	Complete Genome	2016-02-09		1
+GCA_001554055.1	ASM155405v1	Mycoplasma mycoides subsp. mycoides		Ben1					Annotation submitted by Chinese National Human Genome Center at Shanghai	Complete Genome	2016-02-09		1
+GCF_001554055.1	ASM155405v1	Mycoplasma mycoides subsp. mycoides		Ben1					GCF_001554055.1-RS_2025_02_25	Complete Genome	2016-02-09		1
+GCA_001554155.1	ASM155415v1	Mycoplasma mycoides subsp. mycoides		Ben468					Annotation submitted by Chinese National Human Genome Center at Shanghai	Complete Genome	2016-02-09		1
+GCF_001554155.1	ASM155415v1	Mycoplasma mycoides subsp. mycoides		Ben468					GCF_001554155.1-RS_2025_02_25	Complete Genome	2016-02-09		1
+GCA_016767155.1	ASM1676715v1	Mycoplasma mycoides subsp. capri		Ker.TCR. LT					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-01-28		1
+GCF_016767155.1	ASM1676715v1	Mycoplasma mycoides subsp. capri		Ker.TCR. LT					GCF_016767155.1-RS_2025_02_25	Complete Genome	2021-01-28		1
+GCA_018389565.1	ASM1838956v1	Mycoplasma mycoides subsp. capri		My-I					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389565.1	ASM1838956v1	Mycoplasma mycoides subsp. capri		My-I					GCF_018389565.1-RS_2025_02_25	Complete Genome	2021-05-17		1
+GCA_018389625.1	ASM1838962v1	Mycoplasma mycoides subsp. capri		M-18					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389625.1	ASM1838962v1	Mycoplasma mycoides subsp. capri		M-18					GCF_018389625.1-RS_2024_12_20	Complete Genome	2021-05-17		1
+GCA_018389585.1	ASM1838958v1	Mycoplasma mycoides subsp. capri		My-325					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389585.1	ASM1838958v1	Mycoplasma mycoides subsp. capri		My-325					GCF_018389585.1-RS_2024_12_20	Complete Genome	2021-05-17		1
+GCA_018389765.1	ASM1838976v1	Mycoplasma mycoides subsp. capri		7730					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389765.1	ASM1838976v1	Mycoplasma mycoides subsp. capri		7730					GCF_018389765.1-RS_2024_12_20	Complete Genome	2021-05-17		1
+GCA_018389605.1	ASM1838960v1	Mycoplasma mycoides subsp. capri		M-5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389605.1	ASM1838960v1	Mycoplasma mycoides subsp. capri		M-5					GCF_018389605.1-RS_2024_12_20	Complete Genome	2021-05-17		1
+GCA_000023165.1	ASM2316v1	Mycoplasma mycoides subsp. capri str. GM12		GM12					Annotation submitted by J. Craig Venter Institute	Complete Genome	2009-08-21		1
+GCF_000023165.1	ASM2316v1	Mycoplasma mycoides subsp. capri str. GM12		GM12					GCF_000023165.1-RS_2025_02_25	Complete Genome	2009-08-21		1
+GCA_001267815.1	ASM126781v1	Mycoplasma mycoides subsp. capri		GM12						Complete Genome	2015-08-17		1
+GCF_001267815.1	ASM126781v1	Mycoplasma mycoides subsp. capri		GM12					GCF_001267815.1-RS_2025_02_25	Complete Genome	2015-08-17		1
+GCA_900489825.1	WT-YCP-cl7-3-2-VL648	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489825.1	WT-YCP-cl7-3-2-VL648	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489825.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489725.1	MMC-Mcap-MMC-u1-3-P2	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489725.1	MMC-Mcap-MMC-u1-3-P2	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489725.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489785.1	MMC-Mcap-oric-u-6-1	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489785.1	MMC-Mcap-oric-u-6-1	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489785.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489795.1	MMC-TET	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489795.1	MMC-TET	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489795.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489565.1	MMC-glpF	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489565.1	MMC-glpF	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489565.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_026167645.1	ASM2616764v1	Mycoplasma mycoides subsp. capri		HN-A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-14		1
+GCF_026167645.1	ASM2616764v1	Mycoplasma mycoides subsp. capri		HN-A					GCF_026167645.1-RS_2024_12_21	Complete Genome	2022-11-14		1
+GCA_000023685.1	ASM2368v1	Mycoplasma mycoides subsp. capri str. GM12		GM12					Annotation submitted by JCVI	Complete Genome	2009-08-21		1
+GCF_000023685.1	ASM2368v1	Mycoplasma mycoides subsp. capri str. GM12		GM12					GCF_000023685.1-RS_2024_08_05	Complete Genome	2009-08-21		1
+GCA_018389645.1	ASM1838964v1	Mycoplasma mycoides subsp. capri		IVB-X					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389645.1	ASM1838964v1	Mycoplasma mycoides subsp. capri		IVB-X					GCF_018389645.1-RS_2024_12_20	Complete Genome	2021-05-17		1
+GCA_900489575.1	MMC-glpU	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489575.1	MMC-glpU	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489575.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489705.1	MMC-Mcap-Mmc-u1-4-P4	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489705.1	MMC-Mcap-Mmc-u1-4-P4	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489705.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489655.1	MMC-Mcap.dnaA	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489655.1	MMC-Mcap.dnaA	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489655.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489545.1	MMC-glpQ	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489545.1	MMC-glpQ	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489545.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489525.1	MMC-glpK	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489525.1	MMC-glpK	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489525.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489515.1	MMC-glpFKO	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489515.1	MMC-glpFKO	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489515.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489675.1	MMC-GTS	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489675.1	MMC-GTS	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489675.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489765.1	MMC-GTS-glpU	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489765.1	MMC-GTS-glpU	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489765.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489715.1	MMC-GTS-gIpF-gIpU	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489715.1	MMC-GTS-gIpF-gIpU	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489715.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489665.1	MMC-GTS-glpFKO	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489665.1	MMC-GTS-glpFKO	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489665.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489805.1	WT-YCP-cl5-2-W303	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489805.1	WT-YCP-cl5-2-W303	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489805.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489595.1	MMC-glpF-glpU	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489595.1	MMC-glpF-glpU	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489595.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489685.1	MMC-GTS-glpF	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489685.1	MMC-GTS-glpF	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489685.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_900489625.1	MMC-glpO	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489625.1	MMC-glpO	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489625.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_018389685.1	ASM1838968v1	Mycoplasma mycoides subsp. capri		G1283.94					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389685.1	ASM1838968v1	Mycoplasma mycoides subsp. capri		G1283.94					GCF_018389685.1-RS_2024_12_20	Complete Genome	2021-05-17		1
+GCA_018389665.1	ASM1838966v1	Mycoplasma mycoides subsp. capri		G1313.94					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389665.1	ASM1838966v1	Mycoplasma mycoides subsp. capri		G1313.94					GCF_018389665.1-RS_2024_12_20	Complete Genome	2021-05-17		1
+GCA_018389825.1	ASM1838982v1	Mycoplasma mycoides subsp. capri		152/93					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		2
+GCF_018389825.1	ASM1838982v1	Mycoplasma mycoides subsp. capri		152/93					GCF_018389825.1-RS_2025_02_25	Complete Genome	2021-05-17		2
+GCA_018389545.1	ASM1838954v1	Mycoplasma mycoides subsp. capri		Wi8079					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389545.1	ASM1838954v1	Mycoplasma mycoides subsp. capri		Wi8079					GCF_018389545.1-RS_2024_03_29	Complete Genome	2021-05-17		1
+GCA_018389805.1	ASM1838980v1	Mycoplasma mycoides subsp. capri		171/93					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389805.1	ASM1838980v1	Mycoplasma mycoides subsp. capri		171/93					GCF_018389805.1-RS_2024_12_20	Complete Genome	2021-05-17		1
+GCA_018389725.1	ASM1838972v1	Mycoplasma mycoides subsp. capri		83/93					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389725.1	ASM1838972v1	Mycoplasma mycoides subsp. capri		83/93					GCF_018389725.1-RS_2024_12_20	Complete Genome	2021-05-17		1
+GCA_018389745.1	ASM1838974v1	Mycoplasma mycoides subsp. capri		80/93					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-17		1
+GCF_018389745.1	ASM1838974v1	Mycoplasma mycoides subsp. capri		80/93					GCF_018389745.1-RS_2024_12_20	Complete Genome	2021-05-17		1
+GCA_900489555.1	MMC68	Mycoplasma mycoides subsp. capri		GM12			synthetic		Annotation submitted by SIB	Complete Genome	2019-02-12		1
+GCF_900489555.1	MMC68	Mycoplasma mycoides subsp. capri		GM12			synthetic		GCF_900489555.1-RS_2025_02_25	Complete Genome	2019-02-12		1
+GCA_000143865.1	ASM14386v1	Mycoplasma mycoides subsp. mycoides SC str. Gladysdale		Gladysdale					Annotation submitted by JCVI	Complete Genome	2010-07-26		1
+GCF_000143865.1	ASM14386v1	Mycoplasma mycoides subsp. mycoides SC str. Gladysdale		Gladysdale					GCF_000143865.1-RS_2025_02_25	Complete Genome	2010-07-26		1
+GCA_000253075.1	ASM25307v1	Mycoplasma mycoides subsp. capri LC str. 95010		95010					Annotation submitted by Genoscope	Complete Genome	2011-04-12		2
+GCF_000253075.1	ASM25307v1	Mycoplasma mycoides subsp. capri LC str. 95010		95010					GCF_000253075.1-RS_2025_02_25	Complete Genome	2011-04-12		2
+GCA_011045555.1	ASM1104555v1	Mycoplasma capricolum subsp. capripneumoniae		04012					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-02		1
+GCF_011045555.1	ASM1104555v1	Mycoplasma capricolum subsp. capripneumoniae		04012					GCF_011045555.1-RS_2025_02_25	Complete Genome	2020-03-02		1
+GCA_011464495.1	ASM1146449v1	Mycoplasma capricolum subsp. capripneumoniae		C5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011464495.1	ASM1146449v1	Mycoplasma capricolum subsp. capripneumoniae		C5					GCF_011464495.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_011464655.1	ASM1146465v1	Mycoplasma capricolum subsp. capripneumoniae		2/90					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011464655.1	ASM1146465v1	Mycoplasma capricolum subsp. capripneumoniae		2/90					GCF_011464655.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_000952915.1	9231-Abomsa assembly V8	Mycoplasma capricolum subsp. capripneumoniae		9231-Abomsa					Annotation submitted by CIRAD	Complete Genome	2014-08-16		1
+GCF_000952915.1	9231-Abomsa assembly V8	Mycoplasma capricolum subsp. capripneumoniae		9231-Abomsa					GCF_000952915.1-RS_2025_02_25	Complete Genome	2014-08-16		1
+GCA_029783395.1	ASM2978339v1	Mycoplasma capricolum subsp. capripneumoniae		14020					Annotation submitted by INRAE	Complete Genome	2023-04-17		1
+GCF_029783395.1	ASM2978339v1	Mycoplasma capricolum subsp. capripneumoniae		14020					GCF_029783395.1-RS_2024_04_17	Complete Genome	2023-04-17		1
+GCA_011464815.1	ASM1146481v1	Mycoplasma capricolum subsp. capripneumoniae		AMRC-C758					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011464815.1	ASM1146481v1	Mycoplasma capricolum subsp. capripneumoniae		AMRC-C758					GCF_011464815.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_011464195.1	ASM1146419v1	Mycoplasma capricolum subsp. capripneumoniae		Yatta/B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011464195.1	ASM1146419v1	Mycoplasma capricolum subsp. capripneumoniae		Yatta/B					GCF_011464195.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_011463895.1	ASM1146389v1	Mycoplasma capricolum subsp. capripneumoniae		8991					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011463895.1	ASM1146389v1	Mycoplasma capricolum subsp. capripneumoniae		8991					GCF_011463895.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_011464075.1	ASM1146407v1	Mycoplasma capricolum subsp. capripneumoniae		Erer					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011464075.1	ASM1146407v1	Mycoplasma capricolum subsp. capripneumoniae		Erer					GCF_011464075.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_011464975.1	ASM1146497v1	Mycoplasma capricolum subsp. capripneumoniae		033C1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011464975.1	ASM1146497v1	Mycoplasma capricolum subsp. capripneumoniae		033C1					GCF_011464975.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_006970065.1	ASM697006v1	Mycoplasma capricolum subsp. capripneumoniae		JF6034					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-07-15		1
+GCF_006970065.1	ASM697006v1	Mycoplasma capricolum subsp. capripneumoniae		JF6034					GCF_006970065.1-RS_2025_02_25	Complete Genome	2019-07-15		1
+GCA_000953235.1	ILRI181.1	Mycoplasma capricolum subsp. capripneumoniae		ILRI181					Annotation submitted by SIB	Complete Genome	2014-09-04		1
+GCF_000953235.1	ILRI181.1	Mycoplasma capricolum subsp. capripneumoniae		ILRI181					GCF_000953235.1-RS_2025_02_25	Complete Genome	2014-09-04		1
+GCA_006970285.1	ASM697028v1	Mycoplasma capricolum subsp. capripneumoniae		JF6042					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-07-15		1
+GCF_006970285.1	ASM697028v1	Mycoplasma capricolum subsp. capripneumoniae		JF6042					GCF_006970285.1-RS_2025_02_25	Complete Genome	2019-07-15		1
+GCA_006969105.1	ASM696910v1	Mycoplasma capricolum subsp. capripneumoniae		JF6037					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-07-15		1
+GCF_006969105.1	ASM696910v1	Mycoplasma capricolum subsp. capripneumoniae		JF6037					GCF_006969105.1-RS_2025_02_25	Complete Genome	2019-07-15		1
+GCA_011464035.1	ASM1146403v1	Mycoplasma capricolum subsp. capripneumoniae		Bagamoyo					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011464035.1	ASM1146403v1	Mycoplasma capricolum subsp. capripneumoniae		Bagamoyo					GCF_011464035.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_024758785.1	ASM2475878v1	Mycoplasma capricolum subsp. capripneumoniae		zly1309F					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-29		1
+GCF_024758785.1	ASM2475878v1	Mycoplasma capricolum subsp. capripneumoniae		zly1309F					GCF_024758785.1-RS_2025_02_25	Complete Genome	2022-08-29		1
+GCA_011464375.1	ASM1146437v1	Mycoplasma capricolum subsp. capripneumoniae		438LP					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011464375.1	ASM1146437v1	Mycoplasma capricolum subsp. capripneumoniae		438LP					GCF_011464375.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_011463755.1	ASM1146375v1	Mycoplasma capricolum subsp. capripneumoniae		05021					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011463755.1	ASM1146375v1	Mycoplasma capricolum subsp. capripneumoniae		05021					GCF_011463755.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_011464055.1	ASM1146405v1	Mycoplasma capricolum subsp. capripneumoniae		95043					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011464055.1	ASM1146405v1	Mycoplasma capricolum subsp. capripneumoniae		95043					GCF_011464055.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_011463995.1	ASM1146399v1	Mycoplasma capricolum subsp. capripneumoniae		12002					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011463995.1	ASM1146399v1	Mycoplasma capricolum subsp. capripneumoniae		12002					GCF_011463995.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_011464015.1	ASM1146401v1	Mycoplasma capricolum subsp. capripneumoniae		C550/1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-19		1
+GCF_011464015.1	ASM1146401v1	Mycoplasma capricolum subsp. capripneumoniae		C550/1					GCF_011464015.1-RS_2025_02_25	Complete Genome	2020-03-19		1
+GCA_027942315.1	ASM2794231v1	Mycoplasma capricolum subsp. capricolum		HN-B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-23		1
+GCF_027942315.1	ASM2794231v1	Mycoplasma capricolum subsp. capricolum		HN-B					GCF_027942315.1-RS_2025_02_24	Complete Genome	2023-01-23		1
+GCA_000835085.1	ASM83508v1	Mycoplasma capricolum subsp. capripneumoniae 87001		87001					Annotation submitted by NShanghai-MOST Key Laboratory of Health and  Disease Genomics, Chinese National Human Genome Center at Shanghai,  Shanghai, China, No. 250, Bibo Road, Pudong District	Complete Genome	2015-02-10		1
+GCF_000835085.1	ASM83508v1	Mycoplasma capricolum subsp. capripneumoniae 87001		87001					GCF_000835085.1-RS_2025_02_25	Complete Genome	2015-02-10		1
+GCA_000192395.2	ASM19239v2	Mycoplasma capricolum subsp. capripneumoniae M1601		M1601					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-09-16		1
+GCF_000192395.2	ASM19239v2	Mycoplasma capricolum subsp. capripneumoniae M1601		M1601					GCF_000192395.2-RS_2025_02_25	Complete Genome	2016-09-16		1
+GCA_029677685.1	ASM2967768v1	Mycoplasma feriruminatoris		L14822					Annotation submitted by INRA Univ Bordeaux	Complete Genome	2023-04-11		1
+GCF_029677685.1	ASM2967768v1	Mycoplasma feriruminatoris		L14822					GCF_029677685.1-RS_2024_04_11	Complete Genome	2023-04-11		1
+GCA_029677745.1	ASM2967774v1	Mycoplasma feriruminatoris		L15181					Annotation submitted by INRAE Univ Bordeaux	Complete Genome	2023-04-11		1
+GCF_029677745.1	ASM2967774v1	Mycoplasma feriruminatoris		L15181					GCF_029677745.1-RS_2024_04_11	Complete Genome	2023-04-11		1
+GCA_047715995.1	ASM4771599v1	Mycoplasma feriruminatoris		IVB14/OD_0535					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-12		1
+GCF_047715995.1	ASM4771599v1	Mycoplasma feriruminatoris		IVB14/OD_0535					GCF_047715995.1-RS_2025_02_13	Complete Genome	2025-02-13		1
+GCA_029677885.1	ASM2967788v1	Mycoplasma feriruminatoris		L15407					Annotation submitted by INRAE Univ Bordeaux	Complete Genome	2023-04-11		1
+GCF_029677885.1	ASM2967788v1	Mycoplasma feriruminatoris		L15407					GCF_029677885.1-RS_2024_04_11	Complete Genome	2023-04-11		1
+GCA_029678025.1	ASM2967802v1	Mycoplasma feriruminatoris		L14815					Annotation submitted by INRA Univ Bordeaux	Complete Genome	2023-04-11		1
+GCF_029678025.1	ASM2967802v1	Mycoplasma feriruminatoris		L14815					GCF_029678025.1-RS_2024_04_11	Complete Genome	2023-04-11		1
+GCA_029677725.1	ASM2967772v1	Mycoplasma feriruminatoris		L13461					Annotation submitted by INRAE Univ Bordeaux	Complete Genome	2023-04-11		1
+GCF_029677725.1	ASM2967772v1	Mycoplasma feriruminatoris		L13461					GCF_029677725.1-RS_2024_04_11	Complete Genome	2023-04-11		1
+GCA_029677985.1	ASM2967798v1	Mycoplasma feriruminatoris		L15568					Annotation submitted by INRAE Univ Bordeaux	Complete Genome	2023-04-11		1
+GCF_029677985.1	ASM2967798v1	Mycoplasma feriruminatoris		L15568					GCF_029677985.1-RS_2024_04_11	Complete Genome	2023-04-11		1
+GCA_039907745.1	ASM3990774v1	Mycoplasma feriruminatoris		0535deltaMIBMIP					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-29		1
+GCF_039907745.1	ASM3990774v1	Mycoplasma feriruminatoris		0535deltaMIBMIP					GCF_039907745.1-RS_2024_05_30	Complete Genome	2024-05-31		1
+GCA_029678005.1	ASM2967800v1	Mycoplasma feriruminatoris		F11561					Annotation submitted by INRAE Univ Bordeaux	Complete Genome	2023-04-11		1
+GCF_029678005.1	ASM2967800v1	Mycoplasma feriruminatoris		F11561					GCF_029678005.1-RS_2024_04_11	Complete Genome	2023-04-11		1
+GCA_000186985.3	ASM18698v3	Mycoplasma haemofelis Ohio2		Ohio2					Annotation submitted by Department of Comarative Pathobiology, Perdue University	Complete Genome	2011-05-27		1
+GCF_000186985.1	ASM18698v3	Mycoplasma haemofelis Ohio2		Ohio2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2012-05-01		1
+GCA_000376625.1	ASM37662v1	Mycoplasma putrefaciens Mput9231		Mput9231					Annotation submitted by EVOLMYCO	Complete Genome	2013-04-22		1
+GCF_000376625.1	ASM37662v1	Mycoplasma putrefaciens Mput9231		Mput9231					GCF_000376625.1-RS_2025_02_25	Complete Genome	2013-04-22		1
+GCA_000203215.1	ASM20321v1	Mycoplasma suis KI3806		KI3806					Annotation submitted by Institute of Veterinary Bacteriology	Complete Genome	2011-02-17		1
+GCF_000203215.1	ASM20321v1	Mycoplasma suis KI3806		KI3806					GCF_000203215.1-RS_2025_02_16	Complete Genome	2011-02-17		1
+GCA_009792315.1	ASM979231v1	Mycoplasma sp. NEAQ87857		NEAQ87857					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-12-23		1
+GCF_009792315.1	ASM979231v1	Mycoplasma sp. NEAQ87857		NEAQ87857					GCF_009792315.1-RS_2024_08_15	Complete Genome	2019-12-23		1
+GCA_024339025.1	ASM2433902v1	Mycoplasma bradburyae		IZSV97/66					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-07-20		1
+GCF_024339025.1	ASM2433902v1	Mycoplasma bradburyae		IZSV97/66					GCF_024339025.1-RS_2024_12_16	Complete Genome	2022-07-20		1
+GCA_024582775.1	ASM2458277v1	Mycoplasma sp. 3686d		3686d					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-07		1
+GCF_024582775.1	ASM2458277v1	Mycoplasma sp. 3686d		3686d					GCF_024582775.1-RS_2024_09_06	Complete Genome	2022-08-07		1
+GCA_013348745.1	ASM1334874v1	Mycoplasma sp. OR1901		OR1901					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-17		1
+GCF_013348745.1	ASM1334874v1	Mycoplasma sp. OR1901		OR1901					GCF_013348745.1-RS_2024_08_25	Complete Genome	2020-06-17		1
+GCA_019873825.1	ASM1987382v1	Mycoplasma sp. E35C					E35C		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-09-03		1
+GCF_019873825.1	ASM1987382v1	Mycoplasma sp. E35C					E35C		GCF_019873825.1-RS_2024_08_18	Complete Genome	2021-09-03		1
+GCA_019720735.1	ASM1972073v1	Mycoplasma sp. Ms02		Ms02					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-08-23		1
+GCF_019720735.1	ASM1972073v1	Mycoplasma sp. Ms02		Ms02					GCF_019720735.1-RS_2024_08_18	Complete Genome	2021-08-23		1
+GCA_012516495.1	ASM1251649v1	Mycoplasma sp. 1654_15		1654_15					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-04-19		1
+GCF_012516495.1	ASM1251649v1	Mycoplasma sp. 1654_15		1654_15					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-04-19		1
+GCA_007858495.1	ASM785849v1	Mycoplasma anserisalpingitidis		MYCAV93					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-08-06		1
+GCF_007858495.1	ASM785849v1	Mycoplasma anserisalpingitidis		MYCAV93					GCF_007858495.1-RS_2025_03_11	Complete Genome	2019-08-06		1
+GCA_020497585.1	ASM2049758v1	Mycoplasma anserisalpingitidis		MA271					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-10-14		1
+GCF_020497585.1	ASM2049758v1	Mycoplasma anserisalpingitidis		MA271					GCF_020497585.1-RS_2024_11_18	Complete Genome	2021-10-14		1
+GCA_020497635.1	ASM2049763v1	Mycoplasma anserisalpingitidis		MYCAV271					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-10-14		1
+GCF_020497635.1	ASM2049763v1	Mycoplasma anserisalpingitidis		MYCAV271					GCF_020497635.1-RS_2024_11_18	Complete Genome	2021-10-14		1
+GCA_007858515.1	ASM785851v1	Mycoplasma anserisalpingitidis		MYCAV177					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-08-06		1
+GCF_007858515.1	ASM785851v1	Mycoplasma anserisalpingitidis		MYCAV177					GCF_007858515.1-RS_2025_01_28	Complete Genome	2019-08-06		1
+GCA_014352955.1	ASM1435295v1	Mycoplasma sp. Pen4		Pen4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-09-01		1
+GCF_014352955.1	ASM1435295v1	Mycoplasma sp. Pen4		Pen4					GCF_014352955.1-RS_2024_08_17	Complete Genome	2020-09-01		1
+GCA_024582695.1	ASM2458269v1	Mycoplasma sp. 1578d		1578d					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-07		1
+GCF_024582695.1	ASM2458269v1	Mycoplasma sp. 1578d		1578d					GCF_024582695.1-RS_2024_09_06	Complete Genome	2022-08-07		1
+GCA_048074655.1	ASM4807465v1	Mycoplasma sp. VS42A		VS42A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-26		1
+GCF_048074655.1	ASM4807465v1	Mycoplasma sp. VS42A		VS42A					GCF_048074655.1-RS_2025_02_27	Complete Genome	2025-03-01		1
+GCA_048074515.1	ASM4807451v1	Mycoplasma sp. 654		654					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-26		1
+GCF_048074515.1	ASM4807451v1	Mycoplasma sp. 654		654					GCF_048074515.1-RS_2025_02_27	Complete Genome	2025-03-01		1
+GCA_048076875.1	ASM4807687v1	Mycoplasma sp. Z331B		Z331B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-26		1
+GCF_048076875.1	ASM4807687v1	Mycoplasma sp. Z331B		Z331B					GCF_048076875.1-RS_2025_02_27	Complete Genome	2025-03-01		1
+GCA_048076865.1	ASM4807686v1	Mycoplasma sp. 005V		005V					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-26		1
+GCF_048076865.1	ASM4807686v1	Mycoplasma sp. 005V		005V					GCF_048076865.1-RS_2025_02_27	Complete Genome	2025-03-01		1
+GCA_024582715.1	ASM2458271v1	Mycoplasma sp. 2045		2045					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-07		1
+GCF_024582715.1	ASM2458271v1	Mycoplasma sp. 2045		2045					GCF_024582715.1-RS_2024_09_06	Complete Genome	2022-08-07		1
+GCA_035609225.1	ASM3560922v1	Mycoplasma sp. 888		888					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-01-12		1
+GCF_035609225.1	ASM3560922v1	Mycoplasma sp. 888		888					GCF_035609225.1-RS_2025_02_26	Complete Genome	2024-01-12		1
+GCA_024582675.1	ASM2458267v1	Mycoplasma sp. 1018B		1018B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-07		1
+GCF_024582675.1	ASM2458267v1	Mycoplasma sp. 1018B		1018B					GCF_024582675.1-RS_2024_09_06	Complete Genome	2022-08-07		1
+GCA_001484045.1	ASM148404v1	Mycoplasma sp. (ex Biomphalaria glabrata)					Barreiro1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-01-04		1
+GCF_001484045.1	ASM148404v1	Mycoplasma sp. (ex Biomphalaria glabrata)					Barreiro1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-01-04		1
+GCA_000253095.1	ASM25309v1	Mycoplasma leachii 99/014/6		99/014/6					Annotation submitted by Swiss Institute of Bioinformatics (Vital-IT)	Chromosome	2011-07-04		1
+GCF_000253095.1	ASM25309v1	Mycoplasma leachii 99/014/6		99/014/6					GCF_000253095.1-RS_2025_02_25	Chromosome	2011-07-04		1
+GCA_006494695.1	ASM649469v1	Mycoplasma nasistruthionis		Ms03					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2019-06-27		1
+GCF_006494695.1	ASM649469v1	Mycoplasma nasistruthionis		Ms03					GCF_006494695.1-RS_2024_03_28	Chromosome	2019-06-27		1
+GCA_017084445.1	ASM1708444v1	Mycoplasma sp. Mirounga ES2805-ORL		ES2805-ORL					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2021-03-01		1
+GCF_017084445.1	ASM1708444v1	Mycoplasma sp. Mirounga ES2805-ORL		ES2805-ORL					GCF_017084445.1-RS_2024_08_25	Chromosome	2021-03-01		1
+GCA_023612375.1	ASM2361237v1	Mycoplasma sp. SG1		SG1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2022-05-31		1
+GCF_023612375.1	ASM2361237v1	Mycoplasma sp. SG1		SG1					GCF_023612375.1-RS_2025_02_20	Chromosome	2022-05-31		1
+GCA_000339035.1	ASM33903v1	Mycoplasma mycoides subsp. capri PG3		PG3						Scaffold	2013-02-19	ANIV01	9
+GCF_000339035.1	ASM33903v1	Mycoplasma mycoides subsp. capri PG3		PG3					GCF_000339035.1-RS_2025_02_25	Scaffold	2013-02-19	ANIV01	9
+GCA_000590435.1	Version 1.0	Mycoplasma mycoides subsp. capri PG3		PG3					Annotation submitted by EVOLMYCO	Contig	2014-03-12	JFAE01	
+GCF_000590435.1	Version 1.0	Mycoplasma mycoides subsp. capri PG3		PG3					GCF_000590435.1-RS_2025_02_25	Contig	2014-03-12	JFAE01	
+GCA_002245785.1	ASM224578v1	Mycoplasma testudineum		BH29					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-08-10	NNCE01	25
+GCF_002245785.1	ASM224578v1	Mycoplasma testudineum		BH29					GCF_002245785.1-RS_2024_04_27	Scaffold	2017-08-10	NNCE01	25
+GCA_028439405.1	ASM2843940v1	Mycoplasma bradburyae		T158					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-02-02	JAJHZM01	
+GCF_028439405.1	ASM2843940v1	Mycoplasma bradburyae		T158					GCF_028439405.1-RS_2024_10_16	Contig	2023-02-02	JAJHZM01	
+GCA_030700385.1	ASM3070038v1	Mycoplasma mycoides		LHL201018680-6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYYR01	
+GCF_030700385.1	ASM3070038v1	Mycoplasma mycoides		LHL201018680-6					GCF_030700385.1-RS_2024_08_09	Contig	2023-08-08	JAUYYR01	
+GCA_030700495.1	ASM3070049v1	Mycoplasma mycoides		LHL201018669-3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYYX01	
+GCF_030700495.1	ASM3070049v1	Mycoplasma mycoides		LHL201018669-3					GCF_030700495.1-RS_2024_08_09	Contig	2023-08-08	JAUYYX01	
+GCA_030700395.1	ASM3070039v1	Mycoplasma mycoides		LHL201018680-5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYYS01	
+GCF_030700395.1	ASM3070039v1	Mycoplasma mycoides		LHL201018680-5					GCF_030700395.1-RS_2024_08_09	Contig	2023-08-08	JAUYYS01	
+GCA_030700565.1	ASM3070056v1	Mycoplasma mycoides		LHL201018669-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYYY01	
+GCF_030700565.1	ASM3070056v1	Mycoplasma mycoides		LHL201018669-2					GCF_030700565.1-RS_2024_08_09	Contig	2023-08-08	JAUYYY01	
+GCA_030700445.1	ASM3070044v1	Mycoplasma mycoides		LHL201018680-4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYYT01	
+GCF_030700445.1	ASM3070044v1	Mycoplasma mycoides		LHL201018680-4					GCF_030700445.1-RS_2024_08_09	Contig	2023-08-08	JAUYYT01	
+GCA_030700425.1	ASM3070042v1	Mycoplasma mycoides		LHL201018680-8					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYYQ01	
+GCF_030700425.1	ASM3070042v1	Mycoplasma mycoides		LHL201018680-8					GCF_030700425.1-RS_2024_08_09	Contig	2023-08-08	JAUYYQ01	
+GCA_030700465.1	ASM3070046v1	Mycoplasma mycoides		LHL201018680-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYYV01	
+GCF_030700465.1	ASM3070046v1	Mycoplasma mycoides		LHL201018680-1					GCF_030700465.1-RS_2024_08_09	Contig	2023-08-08	JAUYYV01	
+GCA_030700485.1	ASM3070048v1	Mycoplasma mycoides		LHL201018680-3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYYU01	
+GCF_030700485.1	ASM3070048v1	Mycoplasma mycoides		LHL201018680-3					GCF_030700485.1-RS_2024_08_09	Contig	2023-08-08	JAUYYU01	
+GCA_030700545.1	ASM3070054v1	Mycoplasma mycoides		LHL201018615-3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYYZ01	
+GCF_030700545.1	ASM3070054v1	Mycoplasma mycoides		LHL201018615-3					GCF_030700545.1-RS_2024_08_09	Contig	2023-08-08	JAUYYZ01	
+GCA_030700595.1	ASM3070059v1	Mycoplasma mycoides		LHL201018615-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYZA01	
+GCF_030700595.1	ASM3070059v1	Mycoplasma mycoides		LHL201018615-2					GCF_030700595.1-RS_2024_08_09	Contig	2023-08-08	JAUYZA01	
+GCA_030700585.1	ASM3070058v1	Mycoplasma mycoides		LHL201018615					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYZB01	
+GCF_030700585.1	ASM3070058v1	Mycoplasma mycoides		LHL201018615					GCF_030700585.1-RS_2024_08_09	Contig	2023-08-08	JAUYZB01	
+GCA_030700645.1	ASM3070064v1	Mycoplasma mycoides		LHL201016100					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-08	JAUYZC01	
+GCF_030700645.1	ASM3070064v1	Mycoplasma mycoides		LHL201016100					GCF_030700645.1-RS_2024_08_09	Contig	2023-08-08	JAUYZC01	
+GCA_000959055.1	ASM95905v1	Mycoplasma mycoides subsp. mycoides		B237					Annotation submitted by International Livestock Research Institute	Contig	2015-03-20	LAEW01	
+GCF_000959055.1	ASM95905v1	Mycoplasma mycoides subsp. mycoides		B237					GCF_000959055.1-RS_2024_10_21	Contig	2015-03-20	LAEW01	
+GCA_006265105.1	ASM626510v1	Mycoplasma mycoides subsp. mycoides		AP108					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2019-06-11	VCPH01	
+GCF_006265105.1	ASM626510v1	Mycoplasma mycoides subsp. mycoides		AP108					GCF_006265105.1-RS_2024_10_23	Contig	2019-06-11	VCPH01	
+GCA_006265075.1	ASM626507v1	Mycoplasma mycoides subsp. mycoides		Apf9					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2019-06-11	VCPG01	
+GCF_006265075.1	ASM626507v1	Mycoplasma mycoides subsp. mycoides		Apf9					GCF_006265075.1-RS_2024_10_23	Contig	2019-06-11	VCPG01	
+GCA_000959065.1	ASM95906v1	Mycoplasma mycoides subsp. mycoides		Afade					Annotation submitted by International Livestock Research Institute	Contig	2015-03-20	LAEX01	
+GCF_000959065.1	ASM95906v1	Mycoplasma mycoides subsp. mycoides		Afade					GCF_000959065.1-RS_2024_10_21	Contig	2015-03-20	LAEX01	
+GCA_003034315.1	ASM303431v1	Mycoplasma mycoides subsp. mycoides C425/93		C425/93					Annotation submitted by EVOLMYCO	Contig	2018-04-05	LAUW01	
+GCF_003034315.1	ASM303431v1	Mycoplasma mycoides subsp. mycoides C425/93		C425/93					GCF_003034315.1-RS_2025_02_25	Contig	2018-04-05	LAUW01	
+GCA_003034275.1	ASM303427v1	Mycoplasma mycoides subsp. mycoides B345/93		B345/93					Annotation submitted by EVOLMYCO	Contig	2018-04-05	LAUV01	
+GCF_003034275.1	ASM303427v1	Mycoplasma mycoides subsp. mycoides B345/93		B345/93					GCF_003034275.1-RS_2025_02_25	Contig	2018-04-05	LAUV01	
+GCA_003034355.1	ASM303435v1	Mycoplasma mycoides subsp. mycoides PO-67		PO-67					Annotation submitted by EVOLMYCO	Contig	2018-04-05	LATJ01	
+GCF_003034355.1	ASM303435v1	Mycoplasma mycoides subsp. mycoides PO-67		PO-67					GCF_003034355.1-RS_2025_02_25	Contig	2018-04-05	LATJ01	
+GCA_003034345.1	ASM303434v1	Mycoplasma mycoides subsp. mycoides str. Gemu Goffa		Gemu Goffa					Annotation submitted by EVOLMYCO	Contig	2018-04-05	LAUY01	
+GCF_003034345.1	ASM303434v1	Mycoplasma mycoides subsp. mycoides str. Gemu Goffa		Gemu Goffa					GCF_003034345.1-RS_2025_02_25	Contig	2018-04-05	LAUY01	
+GCA_003034305.1	ASM303430v1	Mycoplasma mycoides subsp. mycoides KH3J		KH3J					Annotation submitted by EVOLMYCO	Contig	2018-04-05	LAUX01	
+GCF_003034305.1	ASM303430v1	Mycoplasma mycoides subsp. mycoides KH3J		KH3J					GCF_003034305.1-RS_2025_02_25	Contig	2018-04-05	LAUX01	
+GCA_000830335.1	ASM83033v1	Mycoplasma capricolum subsp. capricolum		GM508D					Annotation submitted by University of Missouri - Columbia	Contig	2015-01-30	JXQB01	
+GCF_000830335.1	ASM83033v1	Mycoplasma capricolum subsp. capricolum		GM508D					GCF_000830335.1-RS_2024_10_21	Contig	2015-01-30	JXQB01	
+GCA_001005165.1	ASM100516v1	Mycoplasma capricolum subsp. capricolum		14DL0024					Annotation submitted by University of Copenhagen	Scaffold	2015-05-08	LBMF01	7
+GCF_001005165.1	ASM100516v1	Mycoplasma capricolum subsp. capricolum		14DL0024					GCF_001005165.1-RS_2024_10_21	Scaffold	2015-05-08	LBMF01	7
+GCA_041021285.1	ASM4102128v1	Mycoplasma capricolum subsp. capricolum		9_23_152801						Scaffold	2024-08-02	JBFMID01	64
+GCF_041021285.1	ASM4102128v1	Mycoplasma capricolum subsp. capricolum		9_23_152801					GCF_041021285.1-RS_2024_08_03	Scaffold	2024-08-02	JBFMID01	64
+GCA_023195465.1	ASM2319546v1	Mycoplasma capricolum subsp. capricolum		MCC MOR20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2022-04-30	JALPNW01	93
+GCF_023195465.1	ASM2319546v1	Mycoplasma capricolum subsp. capricolum		MCC MOR20					GCF_023195465.1-RS_2024_09_05	Scaffold	2022-04-30	JALPNW01	93
+GCA_000731875.1	ASM73187v1	Mycoplasma capricolum subsp. capricolum 14232		14232					Annotation submitted by EVOLMYCO	Contig	2014-07-21	JFDO01	
+GCF_000731875.1	ASM73187v1	Mycoplasma capricolum subsp. capricolum 14232		14232					GCF_000731875.1-RS_2025_02_25	Contig	2014-07-21	JFDO01	
+GCA_000731685.1	ASM73168v1	Mycoplasma capricolum subsp. capripneumoniae 99108		99108					Annotation submitted by EVOLMYCO	Contig	2014-07-18	JMJI01	
+GCF_000731685.1	ASM73168v1	Mycoplasma capricolum subsp. capripneumoniae 99108		99108					GCF_000731685.1-RS_2025_02_25	Contig	2014-07-18	JMJI01	
+GCA_030815295.1	ASM3081529v1	Mycoplasma yeatsii		DSM 22019					Annotation submitted by DOE Joint Genome Institute	Contig	2023-08-18	JAUSWP01	
+GCF_030815295.1	ASM3081529v1	Mycoplasma yeatsii		DSM 22019					GCF_030815295.1-RS_2024_08_20	Contig	2023-08-18	JAUSWP01	
+GCA_003034265.1	ASM303426v1	Mycoplasma leachii 06049		06049					Annotation submitted by EVOLMYCO	Contig	2018-04-05	LAUU01	
+GCF_003034265.1	ASM303426v1	Mycoplasma leachii 06049		06049					GCF_003034265.1-RS_2025_02_25	Contig	2018-04-05	LAUU01	
+GCA_000380285.1	version 1.0	Mycoplasma yeatsii 13926		13926					Annotation submitted by EVOLMYCO	Contig	2013-04-23	AORK01	
+GCF_000380285.1	version 1.0	Mycoplasma yeatsii 13926		13926					GCF_000380285.1-RS_2024_03_27	Contig	2013-04-23	AORK01	
+GCA_003265155.1	ASM326515v1	Mycoplasma wenyonii		INIFAP02					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-06-26	QKVO01	
+GCF_003265155.1	ASM326515v1	Mycoplasma wenyonii		INIFAP02					GCF_003265155.1-RS_2024_09_29	Contig	2018-06-26	QKVO01	
+GCA_017116825.1	ASM1711682v1	Mycoplasma enhydrae		3839-13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-03-01	JAFIRD01	
+GCF_017116825.1	ASM1711682v1	Mycoplasma enhydrae		3839-13					GCF_017116825.1-RS_2024_09_05	Contig	2021-03-01	JAFIRD01	
+GCA_025780015.1	ASM2578001v1	Mycoplasma enhydrae		6207-11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-10-20	JAOXHH01	
+GCF_025780015.1	ASM2578001v1	Mycoplasma enhydrae		6207-11					GCF_025780015.1-RS_2024_11_18	Contig	2022-10-20	JAOXHH01	
+GCA_006439365.1	ASM643936v1	Mycoplasma struthionis		Ms01					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2019-06-24	VFSY01	
+GCF_006439365.1	ASM643936v1	Mycoplasma struthionis		Ms01					GCF_006439365.1-RS_2025_02_25	Contig	2019-06-24	VFSY01	
+GCA_015708155.1	ASM1570815v1	Mycoplasma sp. 'Moose RK'		Moose RK					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-12-01	JADDYD01	
+GCF_015708155.1	ASM1570815v1	Mycoplasma sp. 'Moose RK'		Moose RK					GCF_015708155.1-RS_2024_09_18	Contig	2020-12-01	JADDYD01	
+GCA_020035355.1	ASM2003535v1	Mycoplasma tauri		U97					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-09-18	JAIQCC01	
+GCF_020035355.1	ASM2003535v1	Mycoplasma tauri		U97					GCF_020035355.1-RS_2024_09_05	Contig	2021-09-18	JAIQCC01	
+GCA_018914005.1	ASM1891400v1	Mycoplasma zalophi		CSL9976					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-06-16	JAHMHI01	
+GCF_018914005.1	ASM1891400v1	Mycoplasma zalophi		CSL9976					GCF_018914005.1-RS_2024_09_05	Contig	2021-06-16	JAHMHI01	
+GCA_004011945.1	ASM401194v1	Mycoplasma sp. ATU-Cv-508		ATU-Cv-508						Contig	2019-01-11	RYZU01	
+GCF_004011945.1	ASM401194v1	Mycoplasma sp. ATU-Cv-508		ATU-Cv-508					GCF_004011945.1-RS_2024_05_12	Contig	2019-01-11	RYZU01	
+GCA_017116885.1	ASM1711688v1	Mycoplasma sp. CSL10166		CSL10166					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-03-01	JAFIRF01	
+GCF_017116885.1	ASM1711688v1	Mycoplasma sp. CSL10166		CSL10166					GCF_017116885.1-RS_2024_09_18	Contig	2021-03-01	JAFIRF01	
+GCA_048286885.1	ASM4828688v1	Mycoplasma sp. Z663		Z663					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAJ01	
+GCF_048286885.1	ASM4828688v1	Mycoplasma sp. Z663		Z663					GCF_048286885.1-RS_2025_03_03	Contig	2025-03-02	JBLWAJ01	
+GCA_048284425.1	ASM4828442v1	Mycoplasma sp. 1458C		1458C					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZK01	
+GCF_048284425.1	ASM4828442v1	Mycoplasma sp. 1458C		1458C					GCF_048284425.1-RS_2025_03_03	Contig	2025-03-02	JBLVZK01	
+GCA_048286135.1	ASM4828613v1	Mycoplasma sp. CR		CR					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAQ01	
+GCF_048286135.1	ASM4828613v1	Mycoplasma sp. CR		CR					GCF_048286135.1-RS_2025_03_03	Contig	2025-03-02	JBLWAQ01	
+GCA_018914065.1	ASM1891406v1	Mycoplasma zalophi		CSL 5346					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-06-16	JAHMHH01	
+GCF_018914065.1	ASM1891406v1	Mycoplasma zalophi		CSL 5346					GCF_018914065.1-RS_2024_09_05	Contig	2021-06-16	JAHMHH01	
+GCA_018913965.1	ASM1891396v1	Mycoplasma sp. CSL7491-lung		CSL7491-lung					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-06-16	JAHMHG01	
+GCF_018913965.1	ASM1891396v1	Mycoplasma sp. CSL7491-lung		CSL7491-lung					GCF_018913965.1-RS_2024_09_18	Contig	2021-06-16	JAHMHG01	
+GCA_034863325.1	ASM3486332v1	Mycoplasma sp. 4404		4404					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-12-31	JAYFFE01	
+GCF_034863325.1	ASM3486332v1	Mycoplasma sp. 4404		4404					GCF_034863325.1-RS_2025_02_20	Contig	2023-12-31	JAYFFE01	
+GCA_048286415.1	ASM4828641v1	Mycoplasma sp. 2634B		2634B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAP01	
+GCF_048286415.1	ASM4828641v1	Mycoplasma sp. 2634B		2634B					GCF_048286415.1-RS_2025_03_03	Contig	2025-03-02	JBLWAP01	
+GCA_016924815.1	ASM1692481v1	Mycoplasma phocoeninasale		CSL7498					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-23	JAFFTE01	
+GCF_016924815.1	ASM1692481v1	Mycoplasma phocoeninasale		CSL7498					GCF_016924815.1-RS_2025_03_13	Contig	2021-02-23	JAFFTE01	
+GCA_048286915.1	ASM4828691v1	Mycoplasma sp. Sp33II		Sp33II					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAS01	
+GCF_048286915.1	ASM4828691v1	Mycoplasma sp. Sp33II		Sp33II					GCF_048286915.1-RS_2025_03_03	Contig	2025-03-02	JBLWAS01	
+GCA_048286875.1	ASM4828687v1	Mycoplasma sp. HF3V		HF3V					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAR01	
+GCF_048286875.1	ASM4828687v1	Mycoplasma sp. HF3V		HF3V					GCF_048286875.1-RS_2025_03_03	Contig	2025-03-02	JBLWAR01	
+GCA_004011965.1	ASM401196v1	Mycoplasma sp. ATU-Cv-703		ATU-Cv-703						Scaffold	2019-01-11	RYZV01	1
+GCF_004011965.1	ASM401196v1	Mycoplasma sp. ATU-Cv-703		ATU-Cv-703					GCF_004011965.1-RS_2024_05_12	Scaffold	2019-01-11	RYZV01	1
+GCA_030077835.1	ASM3007783v1	Mycoplasma phocimorsus		M6879					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-05-25	JASEJV01	
+GCF_030077835.1	ASM3007783v1	Mycoplasma phocimorsus		M6879					GCF_030077835.1-RS_2024_05_25	Contig	2023-05-25	JASEJV01	
+GCA_030077875.1	ASM3007787v1	Mycoplasma phocimorsus		M6447					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-05-25	JASEJT01	
+GCF_030077875.1	ASM3007787v1	Mycoplasma phocimorsus		M6447					GCF_030077875.1-RS_2024_05_25	Contig	2023-05-25	JASEJT01	
+GCA_048284625.1	ASM4828462v1	Mycoplasma sp. 1932B		1932B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZT01	
+GCF_048284625.1	ASM4828462v1	Mycoplasma sp. 1932B		1932B					GCF_048284625.1-RS_2025_03_03	Contig	2025-03-02	JBLVZT01	
+GCA_048284735.1	ASM4828473v1	Mycoplasma sp. VS410B		VS410B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAL01	
+GCF_048284735.1	ASM4828473v1	Mycoplasma sp. VS410B		VS410B					GCF_048284735.1-RS_2025_03_03	Contig	2025-03-02	JBLWAL01	
+GCA_034863365.1	ASM3486336v1	Mycoplasma sp. 1199		1199					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-12-31	JAYFFA01	
+GCF_034863365.1	ASM3486336v1	Mycoplasma sp. 1199		1199					GCF_034863365.1-RS_2025_02_20	Contig	2023-12-31	JAYFFA01	
+GCA_048284715.1	ASM4828471v1	Mycoplasma sp. VS428		VS428					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAH01	
+GCF_048284715.1	ASM4828471v1	Mycoplasma sp. VS428		VS428					GCF_048284715.1-RS_2025_03_03	Contig	2025-03-02	JBLWAH01	
+GCA_030077825.1	ASM3007782v1	Mycoplasma phocimorsus		M6620					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-05-25	JASDAY01	
+GCF_030077825.1	ASM3007782v1	Mycoplasma phocimorsus		M6620					GCF_030077825.1-RS_2024_08_06	Contig	2023-05-25	JASDAY01	
+GCA_034863305.1	ASM3486330v1	Mycoplasma sp. 744		744					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-12-31	JAYFFF01	
+GCF_034863305.1	ASM3486330v1	Mycoplasma sp. 744		744					GCF_034863305.1-RS_2025_02_23	Contig	2023-12-31	JAYFFF01	
+GCA_048286215.1	ASM4828621v1	Mycoplasma sp. MV126		MV126					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZZ01	
+GCF_048286215.1	ASM4828621v1	Mycoplasma sp. MV126		MV126					GCF_048286215.1-RS_2025_03_03	Contig	2025-03-02	JBLVZZ01	
+GCA_048285685.1	ASM4828568v1	Mycoplasma sp. 4F		4F					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZN01	
+GCF_048285685.1	ASM4828568v1	Mycoplasma sp. 4F		4F					GCF_048285685.1-RS_2025_03_03	Contig	2025-03-02	JBLVZN01	
+GCA_017116845.1	ASM1711684v1	Mycoplasma sp. CSL10137		CSL10137					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-03-01	JAFIRE01	
+GCF_017116845.1	ASM1711684v1	Mycoplasma sp. CSL10137		CSL10137					GCF_017116845.1-RS_2024_09_18	Contig	2021-03-01	JAFIRE01	
+GCA_048284415.1	ASM4828441v1	Mycoplasma sp. SK928A		SK928A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZU01	
+GCF_048284415.1	ASM4828441v1	Mycoplasma sp. SK928A		SK928A					GCF_048284415.1-RS_2025_03_03	Contig	2025-03-02	JBLVZU01	
+GCA_048285335.1	ASM4828533v1	Mycoplasma sp. VS509_3		VS509_3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZS01	
+GCF_048285335.1	ASM4828533v1	Mycoplasma sp. VS509_3		VS509_3					GCF_048285335.1-RS_2025_03_03	Contig	2025-03-02	JBLVZS01	
+GCA_034863285.1	ASM3486328v1	Mycoplasma sp. 2704		2704					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-12-31	JAYFFD01	
+GCF_034863285.1	ASM3486328v1	Mycoplasma sp. 2704		2704					GCF_034863285.1-RS_2025_02_20	Contig	2023-12-31	JAYFFD01	
+GCA_018914045.1	ASM1891404v1	Mycoplasma miroungigenitalium		ES3225-GEN-MYC					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-06-16	JAHMHL01	
+GCF_018914045.1	ASM1891404v1	Mycoplasma miroungigenitalium		ES3225-GEN-MYC					GCF_018914045.1-RS_2024_09_05	Contig	2021-06-16	JAHMHL01	
+GCA_018914085.1	ASM1891408v1	Mycoplasma miroungigenitalium		ES3157-GEN-MYC					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-06-16	JAHMHM01	
+GCF_018914085.1	ASM1891408v1	Mycoplasma miroungigenitalium		ES3157-GEN-MYC					GCF_018914085.1-RS_2024_09_05	Contig	2021-06-16	JAHMHM01	
+GCA_048286195.1	ASM4828619v1	Mycoplasma sp. 31_09		31_09					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZM01	
+GCF_048286195.1	ASM4828619v1	Mycoplasma sp. 31_09		31_09					GCF_048286195.1-RS_2025_03_03	Contig	2025-03-02	JBLVZM01	
+GCA_018914015.1	ASM1891401v1	Mycoplasma zalophidermidis		CSL7743-GEN					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-06-16	JAHMHJ01	
+GCF_018914015.1	ASM1891401v1	Mycoplasma zalophidermidis		CSL7743-GEN					GCF_018914015.1-RS_2024_09_05	Contig	2021-06-16	JAHMHJ01	
+GCA_048284655.1	ASM4828465v1	Mycoplasma sp. 3118		3118					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZL01	
+GCF_048284655.1	ASM4828465v1	Mycoplasma sp. 3118		3118					GCF_048284655.1-RS_2025_03_03	Contig	2025-03-02	JBLVZL01	
+GCA_048286255.1	ASM4828625v1	Mycoplasma sp. T193		T193					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZP01	
+GCF_048286255.1	ASM4828625v1	Mycoplasma sp. T193		T193					GCF_048286255.1-RS_2025_03_03	Contig	2025-03-02	JBLVZP01	
+GCA_034863245.1	ASM3486324v1	Mycoplasma sp. 2248		2248					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-12-31	JAYFFC01	
+GCF_034863245.1	ASM3486324v1	Mycoplasma sp. 2248		2248					GCF_034863245.1-RS_2025_02_20	Contig	2023-12-31	JAYFFC01	
+GCA_048284765.1	ASM4828476v1	Mycoplasma sp. 46852		46852					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAG01	
+GCF_048284765.1	ASM4828476v1	Mycoplasma sp. 46852		46852					GCF_048284765.1-RS_2025_03_03	Contig	2025-03-02	JBLWAG01	
+GCA_048285635.1	ASM4828563v1	Mycoplasma sp. HF11B		HF11B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAE01	
+GCF_048285635.1	ASM4828563v1	Mycoplasma sp. HF11B		HF11B					GCF_048285635.1-RS_2025_03_03	Contig	2025-03-02	JBLWAE01	
+GCA_028439375.1	ASM2843937v1	Mycoplasma bradburyae		T264					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-02-02	JAJHZP01	
+GCF_028439375.1	ASM2843937v1	Mycoplasma bradburyae		T264					GCF_028439375.1-RS_2025_03_02	Contig	2023-02-02	JAJHZP01	
+GCA_028439415.1	ASM2843941v1	Mycoplasma bradburyae		T230					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-02-02	JAJHZO01	
+GCF_028439415.1	ASM2843941v1	Mycoplasma bradburyae		T230					GCF_028439415.1-RS_2025_03_02	Contig	2023-02-02	JAJHZO01	
+GCA_025209835.1	ASM2520983v1	Mycoplasma sp. HS2188		HS2188					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-09-14	JAOAOI01	
+GCF_025209835.1	ASM2520983v1	Mycoplasma sp. HS2188		HS2188					GCF_025209835.1-RS_2024_11_06	Contig	2022-09-14	JAOAOI01	
+GCA_048284635.1	ASM4828463v1	Mycoplasma sp. VS403A		VS403A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZR01	
+GCF_048284635.1	ASM4828463v1	Mycoplasma sp. VS403A		VS403A					GCF_048284635.1-RS_2025_03_03	Contig	2025-03-02	JBLVZR01	
+GCA_048284745.1	ASM4828474v1	Mycoplasma sp. Z631		Z631					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAI01	
+GCF_048284745.1	ASM4828474v1	Mycoplasma sp. Z631		Z631					GCF_048284745.1-RS_2025_03_03	Contig	2025-03-02	JBLWAI01	
+GCA_048286395.1	ASM4828639v1	Mycoplasma sp. 3137		3137					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAK01	
+GCF_048286395.1	ASM4828639v1	Mycoplasma sp. 3137		3137					GCF_048286395.1-RS_2025_03_03	Contig	2025-03-02	JBLWAK01	
+GCA_048285675.1	ASM4828567v1	Mycoplasma sp. Sp48II		Sp48II					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAF01	
+GCF_048285675.1	ASM4828567v1	Mycoplasma sp. Sp48II		Sp48II					GCF_048285675.1-RS_2025_03_03	Contig	2025-03-02	JBLWAF01	
+GCA_048286295.1	ASM4828629v1	Mycoplasma sp. Z355B		Z355B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAM01	
+GCF_048286295.1	ASM4828629v1	Mycoplasma sp. Z355B		Z355B					GCF_048286295.1-RS_2025_03_03	Contig	2025-03-02	JBLWAM01	
+GCA_048285065.1	ASM4828506v1	Mycoplasma sp. Z707		Z707					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAO01	
+GCF_048285065.1	ASM4828506v1	Mycoplasma sp. Z707		Z707					GCF_048285065.1-RS_2025_03_03	Contig	2025-03-02	JBLWAO01	
+GCA_024834065.1	ASM2483406v1	Mycoplasma sp. CSL7475-4		CSL7475-4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-09-01	JANUYA01	
+GCF_024834065.1	ASM2483406v1	Mycoplasma sp. CSL7475-4		CSL7475-4					GCF_024834065.1-RS_2024_11_06	Contig	2022-09-01	JANUYA01	
+GCA_018913985.1	ASM1891398v1	Mycoplasma zalophidermidis		CSL 4779					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-06-16	JAHMHK01	
+GCF_018913985.1	ASM1891398v1	Mycoplasma zalophidermidis		CSL 4779					GCF_018913985.1-RS_2024_09_05	Contig	2021-06-16	JAHMHK01	
+GCA_028439365.1	ASM2843936v1	Mycoplasma bradburyae		T363					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-02-02	JAJHZQ01	
+GCF_028439365.1	ASM2843936v1	Mycoplasma bradburyae		T363					GCF_028439365.1-RS_2024_08_06	Contig	2023-02-02	JAJHZQ01	
+GCA_048286275.1	ASM4828627v1	Mycoplasma sp. 653B		653B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAA01	
+GCF_048286275.1	ASM4828627v1	Mycoplasma sp. 653B		653B					GCF_048286275.1-RS_2025_03_03	Contig	2025-03-02	JBLWAA01	
+GCA_028439445.1	ASM2843944v1	Mycoplasma bradburyae		K3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-02-02	JAJHZN01	
+GCF_028439445.1	ASM2843944v1	Mycoplasma bradburyae		K3					GCF_028439445.1-RS_2025_03_02	Contig	2023-02-02	JAJHZN01	
+GCA_048286155.1	ASM4828615v1	Mycoplasma sp. AA7A		AA7A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZO01	
+GCF_048286155.1	ASM4828615v1	Mycoplasma sp. AA7A		AA7A					GCF_048286155.1-RS_2025_03_03	Contig	2025-03-02	JBLVZO01	
+GCA_034863345.1	ASM3486334v1	Mycoplasma sp. 1232		1232					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-12-31	JAYFFB01	
+GCF_034863345.1	ASM3486334v1	Mycoplasma sp. 1232		1232					GCF_034863345.1-RS_2025_02_20	Contig	2023-12-31	JAYFFB01	
+GCA_048285715.1	ASM4828571v1	Mycoplasma sp. B6400		B6400					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZX01	
+GCF_048285715.1	ASM4828571v1	Mycoplasma sp. B6400		B6400					GCF_048285715.1-RS_2025_03_03	Contig	2025-03-02	JBLVZX01	
+GCA_048286855.1	ASM4828685v1	Mycoplasma sp. VS299A		VS299A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAN01	
+GCF_048286855.1	ASM4828685v1	Mycoplasma sp. VS299A		VS299A					GCF_048286855.1-RS_2025_03_03	Contig	2025-03-02	JBLWAN01	
+GCA_048284645.1	ASM4828464v1	Mycoplasma sp. Z407A		Z407A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAB01	
+GCF_048284645.1	ASM4828464v1	Mycoplasma sp. Z407A		Z407A					GCF_048284645.1-RS_2025_03_03	Contig	2025-03-02	JBLWAB01	
+GCA_047785185.1	ASM4778518v1	Mycoplasma sp. 4079		4079					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-02-16	JBLNNG01	
+GCF_047785185.1	ASM4778518v1	Mycoplasma sp. 4079		4079					GCF_047785185.1-RS_2025_02_17	Contig	2025-02-16	JBLNNG01	
+GCA_034863425.1	ASM3486342v1	Mycoplasma sp. 21DD0573		21DD0573					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-12-31	JAYFEZ01	
+GCF_034863425.1	ASM3486342v1	Mycoplasma sp. 21DD0573		21DD0573					GCF_034863425.1-RS_2025_02_20	Contig	2023-12-31	JAYFEZ01	
+GCA_048285035.1	ASM4828503v1	Mycoplasma sp. VS292A		VS292A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAD01	
+GCF_048285035.1	ASM4828503v1	Mycoplasma sp. VS292A		VS292A					GCF_048285035.1-RS_2025_03_03	Contig	2025-03-02	JBLWAD01	
+GCA_048284475.1	ASM4828447v1	Mycoplasma sp. Z244B		Z244B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZI01	
+GCF_048284475.1	ASM4828447v1	Mycoplasma sp. Z244B		Z244B					GCF_048284475.1-RS_2025_03_03	Contig	2025-03-02	JBLVZI01	
+GCA_030077715.1	ASM3007771v1	Mycoplasma phocimorsus		M6921					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-05-25	JASEJW01	
+GCF_030077715.1	ASM3007771v1	Mycoplasma phocimorsus		M6921					GCF_030077715.1-RS_2024_05_25	Contig	2023-05-25	JASEJW01	
+GCA_020035425.1	ASM2003542v1	Mycoplasma tauri		229/8					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-09-18	JAIQBX01	
+GCF_020035425.1	ASM2003542v1	Mycoplasma tauri		229/8					GCF_020035425.1-RS_2024_09_05	Contig	2021-09-18	JAIQBX01	
+GCA_048285655.1	ASM4828565v1	Mycoplasma sp. SH20		SH20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZV01	
+GCF_048285655.1	ASM4828565v1	Mycoplasma sp. SH20		SH20					GCF_048285655.1-RS_2025_03_03	Contig	2025-03-02	JBLVZV01	
+GCA_040062715.1	ASM4006271v1	Mycoplasma sp. 21DD0294		21DD0294					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-06-04	JBEBFN01	
+GCF_040062715.1	ASM4006271v1	Mycoplasma sp. 21DD0294		21DD0294					GCF_040062715.1-RS_2024_06_05	Contig	2024-06-04	JBEBFN01	
+GCA_030077805.1	ASM3007780v1	Mycoplasma phocimorsus		M6642					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-05-25	JASEJU01	
+GCF_030077805.1	ASM3007780v1	Mycoplasma phocimorsus		M6642					GCF_030077805.1-RS_2024_05_25	Contig	2023-05-25	JASEJU01	
+GCA_048284435.1	ASM4828443v1	Mycoplasma sp. VS424B		VS424B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZJ01	
+GCF_048284435.1	ASM4828443v1	Mycoplasma sp. VS424B		VS424B					GCF_048284435.1-RS_2025_03_03	Contig	2025-03-02	JBLVZJ01	
+GCA_020035415.1	ASM2003541v1	Mycoplasma tauri		2946H					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-09-18	JAIQBZ01	
+GCF_020035415.1	ASM2003541v1	Mycoplasma tauri		2946H					GCF_020035415.1-RS_2024_09_05	Contig	2021-09-18	JAIQBZ01	
+GCA_048284315.1	ASM4828431v1	Mycoplasma sp. B6188		B6188					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZW01	
+GCF_048284315.1	ASM4828431v1	Mycoplasma sp. B6188		B6188					GCF_048284315.1-RS_2025_03_03	Contig	2025-03-02	JBLVZW01	
+GCA_048284615.1	ASM4828461v1	Mycoplasma sp. SK341A		SK341A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLWAC01	
+GCF_048284615.1	ASM4828461v1	Mycoplasma sp. SK341A		SK341A					GCF_048284615.1-RS_2025_03_03	Contig	2025-03-02	JBLWAC01	
+GCA_048286235.1	ASM4828623v1	Mycoplasma sp. BRA290		BRA290					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZY01	
+GCF_048286235.1	ASM4828623v1	Mycoplasma sp. BRA290		BRA290					GCF_048286235.1-RS_2025_03_03	Contig	2025-03-02	JBLVZY01	
+GCA_025515455.1	ASM2551545v1	Mycoplasma sp. CSL7503-lung		CSL7503-lung					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-10-01	JAOPHP01	
+GCF_025515455.1	ASM2551545v1	Mycoplasma sp. CSL7503-lung		CSL7503-lung					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-10-01	JAOPHP01	
+GCA_020035375.1	ASM2003537v1	Mycoplasma tauri		3385/17					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-09-18	JAIQCA01	
+GCF_020035375.1	ASM2003537v1	Mycoplasma tauri		3385/17					GCF_020035375.1-RS_2024_09_05	Contig	2021-09-18	JAIQCA01	
+GCA_048381515.1	ASM4838151v1	Mycoplasma sp. 4463		4463					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-04	JBLWID01	
+GCF_048381515.1	ASM4838151v1	Mycoplasma sp. 4463		4463					GCF_048381515.1-RS_2025_03_05	Contig	2025-03-04	JBLWID01	
+GCA_001199495.1	ASM119949v1	Mycoplasma sp. HU2014		HU2014					Annotation submitted by University of Missouri - Columbia	Scaffold	2015-08-04	LFYS01	75
+GCF_001199495.1	ASM119949v1	Mycoplasma sp. HU2014		HU2014					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2015-08-04	LFYS01	75
+GCA_020035435.1	ASM2003543v1	Mycoplasma tauri		1331					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-09-18	JAIQBY01	
+GCF_020035435.1	ASM2003543v1	Mycoplasma tauri		1331					GCF_020035435.1-RS_2024_09_05	Contig	2021-09-18	JAIQBY01	
+GCA_048286175.1	ASM4828617v1	Mycoplasma sp. Z473B		Z473B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-02	JBLVZQ01	
+GCF_048286175.1	ASM4828617v1	Mycoplasma sp. Z473B		Z473B					GCF_048286175.1-RS_2025_03_03	Contig	2025-03-02	JBLVZQ01	
+GCA_020035335.1	ASM2003533v1	Mycoplasma tauri		CH-Wi4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-09-18	JAIQCB01	
+GCF_020035335.1	ASM2003533v1	Mycoplasma tauri		CH-Wi4					GCF_020035335.1-RS_2024_09_05	Contig	2021-09-18	JAIQCB01	
+GCA_001554095.1	ASM155409v1	Mycoplasma mycoides subsp. mycoides		Ben181					Annotation submitted by Chinese National Human Genome Center at Shanghai	Complete Genome	2016-02-09		1
+GCF_001554095.1	ASM155409v1	Mycoplasma mycoides subsp. mycoides		Ben181					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-02-09		1
+GCA_001554115.1	ASM155411v1	Mycoplasma mycoides subsp. mycoides		Ben326					Annotation submitted by Chinese National Human Genome Center at Shanghai	Complete Genome	2016-02-09		1
+GCF_001554115.1	ASM155411v1	Mycoplasma mycoides subsp. mycoides		Ben326					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-02-09		1
+GCA_002009215.1	ASM200921v1	Mycoplasma capricolum subsp. capripneumoniae		zly1309F					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-03-02		1
+GCF_002009215.1	ASM200921v1	Mycoplasma capricolum subsp. capripneumoniae		zly1309F					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-03-02		1
+GCA_029203615.1	ASM2920361v1	Mycoplasma sp.					BAAFS1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-03-14		1
+GCA_029866545.1	ASM2986654v1	Mycoplasma sp. B17					B17			Chromosome	2023-04-25		1
+GCA_003813745.1	ASM381374v1	Mycoplasma mycoides subsp. capri str. G1201		G1201						Scaffold	2018-11-20	AJQV01	92
+GCF_003813745.1	ASM381374v1	Mycoplasma mycoides subsp. capri str. G1201		G1201					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-11-20	AJQV01	92
+GCA_021628585.1	ASM2162858v1	Mycoplasma sp.					nC33_lr_bin.52.fa			Contig	2022-01-26	JAJXSO01	
+GCA_024721275.1	ASM2472127v1	Mycoplasma sp.					MAG-1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-08-19	JAMPIX01	
+GCA_014803855.1	ASM1480385v1	Mycoplasma sp.					Mgla_MAG_17-bin_6-ref_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-09-29	JAAVAX01	
+GCA_024244685.1	ASM2424468v1	Mycoplasma sp.					Cca_4		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-07-12	JAAEOJ01	
+GCA_017448885.1	ASM1744888v1	Mycoplasma sp.					RGIG3231		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-03-19	JAFSKS01	
+GCA_017428395.1	ASM1742839v1	Mycoplasma sp.					RGIG2720		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-03-19	JAFRQY01	
+GCA_017959425.1	ASM1795942v1	Mycoplasma sp.					RGIG10295		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-04-14	JAGDAR01	
+GCA_029007055.1	ASM2900705v1	Mycoplasma sp.					SUG1191		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-02-18	JAQXHD01	
+GCA_021633105.1	ASM2163310v1	Mycoplasma sp.					B71_maxbin.009_sub.fa			Scaffold	2022-01-26	JAJWXX01	74
+GCA_028721765.1	ASM2872176v1	Mycoplasma sp.					SUG1964		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-02-18	JAQYIB01	
+GCA_045657345.1	ASM4565734v1	Mycoplasma sp.					T1900045542_YK20190236.MAGScoT_cleanbin_000022			Contig	2024-12-03	JAZOSV01	
+GCA_014804125.1	ASM1480412v1	Mycoplasma sp.					Mgla_MAG_3-bin_20		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-09-29	JAAVAL01	
+GCA_017389835.1	ASM1738983v1	Mycoplasma sp.					RGIG1050		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-03-18	JAFPDS01	
+GCA_021623605.1	ASM2162360v1	Mycoplasma sp.					B29_34.fa			Scaffold	2022-01-26	JAJWIW01	386
+GCA_029258155.1	ASM2925815v1	Mycoplasma sp.					cluster1_bin.47			Contig	2023-03-17	JARHZN01	
+GCA_029992245.1	ASM2999224v1	Mycoplasma sp.					Bin2		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2023-05-12	SWDU01	668
+GCA_905201245.1	ERR260250-mag-bin.9	uncultured Mycoplasma sp.					ERR260250-bin.9			Contig	2021-02-03	CAJKNI01	
+GCA_009884515.1	ASM988451v1	Candidatus Mycoplasma liparidae					TS03-2017			Contig	2020-01-15	RHHX01	
+GCA_902491065.1	UHGG-TPA_MGYG-HGUT-03981	uncultured Mycoplasma sp.					MGYG-HGUT-03981			Contig	2021-03-12	CABUGD01	
+GCA_001641205.1	ASM164120v1	Mycoplasma sp. Bg1								Contig	2016-05-10	LSMX01	
+GCA_959604365.1	SRR16244389_bin.31_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR16244389_bin.31_MetaWRAP_v1.3_MAG			Contig	2023-07-23	CAUHAG01	
+GCA_001641225.1	ASM164122v1	Mycoplasma sp. Bg2								Contig	2016-05-10	LSMY01	
+GCA_902494425.1	UHGG-TPA_MGYG-HGUT-04352	uncultured Mycoplasma sp.					MGYG-HGUT-04352			Contig	2021-03-17	CABUSZ01	
+GCA_008326325.1	ASM832632v1	Candidatus Mycoplasma haematohominis					SWG34-3		Annotation submitted by Laboratory of Bacterial Genomics, Pathogen Genomics Center, National Institute of Infectious Diseases	Contig	2019-04-09	BIMN01	
+GCA_902480755.1	UHGG-TPA_MGYG-HGUT-02925	uncultured Mycoplasma sp.					MGYG-HGUT-02925			Contig	2021-03-13	CABSTY01	
+GCA_947039955.1	ERR2856173_bin.1_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR2856173_bin.1_metaWRAP_v1.3_MAG			Contig	2022-10-07	CAMRAC01	
+GCA_947039505.1	ERR3140032_bin.1_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR3140032_bin.1_metaWRAP_v1.3_MAG			Contig	2022-10-07	CAMQYZ01	
+GCA_902462505.1	UHGG-TPA_MGYG-HGUT-00434	uncultured Mycoplasma sp.					MGYG-HGUT-00434			Contig	2021-03-17	CABQBX01	
+GCA_947040455.1	ERR3140027_bin.1_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR3140027_bin.1_metaWRAP_v1.3_MAG			Contig	2022-10-07	CAMRBN01	
+GCA_902495475.1	UHGG-TPA_MGYG-HGUT-04455	uncultured Mycoplasma sp.					MGYG-HGUT-04455			Contig	2021-03-12	CABUWZ01	
+GCA_902467675.1	UHGG-TPA_MGYG-HGUT-00958	uncultured Mycoplasma sp.					MGYG-HGUT-00958			Contig	2021-03-13	CABQVN01	
+GCA_905210225.1	ERR321471-mag-bin.4	uncultured Mycoplasma sp.					ERR321471-bin.4			Contig	2021-02-03	CAJLVY01	
+GCA_938004935.1	ERR1600683_bin.86_CONCOCT_v1.1_MAG	uncultured Mycoplasma sp.					ERR1600683_bin.86_CONCOCT_v1.1_MAG			Contig	2023-01-09	CALLOX01	
+GCA_902476115.1	UHGG-TPA_MGYG-HGUT-02139	uncultured Mycoplasma sp.					MGYG-HGUT-02139			Contig	2021-04-02	CABSBW01	
+GCA_959599195.1	SRR16280056_bin.26_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR16280056_bin.26_MetaWRAP_v1.3_MAG			Contig	2023-07-23	CAUGGW01	
+GCA_902491365.1	UHGG-TPA_MGYG-HGUT-03998	uncultured Mycoplasma sp.					MGYG-HGUT-03998			Contig	2021-03-12	CABUHJ01	
+GCA_958424785.1	ERR9578309_bin.20_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR9578309_bin.20_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CATZUO01	
+GCA_958450885.1	SRR17382093_bin.23_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR17382093_bin.23_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CAUDNX01	
+GCA_902493595.1	UHGG-TPA_MGYG-HGUT-04242	uncultured Mycoplasma sp.					MGYG-HGUT-04242			Contig	2021-03-09	CABUPU01	
+GCA_959603175.1	SRR16280022_bin.41_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR16280022_bin.41_MetaWRAP_v1.3_MAG			Contig	2023-07-23	CAUGVV01	
+GCA_959602935.1	SRR16280033_bin.38_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR16280033_bin.38_MetaWRAP_v1.3_MAG			Contig	2023-07-23	CAUGUT01	
+GCA_905196965.1	ERR2013636-mag-bin.23	uncultured Mycoplasma sp.					ERR2013636-bin.23			Contig	2021-02-03	CAJJWZ01	
+GCA_947347355.1	SRR14698352_bin.3_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR14698352_bin.3_metawrap_v1.3_MAG			Contig	2022-11-27	CANAEB01	
+GCA_947648205.1	SRR15510240_bin.26_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR15510240_bin.26_metawrap_v1.3_MAG			Contig	2022-12-21	CANSNC01	
+GCA_902468555.1	UHGG-TPA_MGYG-HGUT-01043	uncultured Mycoplasma sp.					MGYG-HGUT-01043			Contig	2021-03-17	CABQZA01	
+GCA_905197455.1	ERR414302-mag-bin.51	uncultured Mycoplasma sp.					ERR414302-bin.51			Contig	2021-02-03	CAJJYY01	
+GCA_958417855.1	ERR9578330_bin.48_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR9578330_bin.48_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CATZDZ01	
+GCA_009832225.1	ASM983222v1	Mycoplasma sp. MF12		MF12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2020-01-06	QQRP01	32
+GCF_009832225.1	ASM983222v1	Mycoplasma sp. MF12		MF12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2020-01-06	QQRP01	32
+GCA_902493475.1	UHGG-TPA_MGYG-HGUT-04218	uncultured Mycoplasma sp.					MGYG-HGUT-04218			Contig	2021-03-12	CABUPA01	
+GCA_902474205.1	UHGG-TPA_MGYG-HGUT-01946	uncultured Mycoplasma sp.					MGYG-HGUT-01946			Contig	2021-04-07	CABRUW01	
+GCA_958454365.1	SRR18940301_bin.13_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR18940301_bin.13_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CAUEBI01	
+GCA_000433475.1	MGS956	Mycoplasma sp. CAG:956							Annotation submitted by DTU	Scaffold	2013-07-17	CAZA01	44
+GCF_000433475.1	MGS956	Mycoplasma sp. CAG:956								Scaffold	2013-07-17	CAZA01	44
+GCA_902480195.1	UHGG-TPA_MGYG-HGUT-02870	uncultured Mycoplasma sp.					MGYG-HGUT-02870			Contig	2021-03-16	CABSRV01	
+GCA_000438195.1	MGS776	Mycoplasma sp. CAG:776							Annotation submitted by DTU	Scaffold	2013-07-17	CBKH01	33
+GCF_000438195.1	MGS776	Mycoplasma sp. CAG:776								Scaffold	2013-07-17	CBKH01	33
+GCA_958417735.1	ERR9762700_bin.35_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR9762700_bin.35_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CATZDU01	
+GCA_946554525.1	SRR19792994_bin.62_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR19792994_bin.62_metawrap_v1.3_MAG			Contig	2022-09-13	CAMNSE01	
+GCA_905187465.1	ERR321465-mag-bin.10	uncultured Mycoplasma sp.					ERR321465-bin.10			Contig	2021-02-03	CAJJIH01	
+GCA_947059005.1	ERR9465703_bin.58_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					ERR9465703_bin.58_metawrap_v1.3_MAG			Contig	2022-10-14	CAMSIJ01	
+GCA_958454955.1	SRR22541660_bin.19_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR22541660_bin.19_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CAUEDQ01	
+GCA_945947035.1	SRR15057922_bin.27_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR15057922_bin.27_metaWRAP_v1.3_MAG			Contig	2022-09-10	CAMEXD01	
+GCA_902474025.1	UHGG-TPA_MGYG-HGUT-01926	uncultured Mycoplasma sp.					MGYG-HGUT-01926			Contig	2021-03-17	CABRTT01	
+GCA_902479525.1	UHGG-TPA_MGYG-HGUT-02804	uncultured Mycoplasma sp.					MGYG-HGUT-02804			Contig	2021-03-13	CABSPD01	
+GCA_959603945.1	SRR16279921_bin.15_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR16279921_bin.15_MetaWRAP_v1.3_MAG			Contig	2023-07-23	CAUGYZ01	
+GCA_902474375.1	UHGG-TPA_MGYG-HGUT-01962	uncultured Mycoplasma sp.					MGYG-HGUT-01962			Contig	2021-03-13	CABRVL01	
+GCA_958421075.1	ERR9578261_bin.6_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR9578261_bin.6_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CATZKV01	
+GCA_963539735.1	ERR10228831_bin.4_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR10228831_bin.4_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUTMT01	
+GCA_947642635.1	SRR15510239_bin.10_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR15510239_bin.10_metawrap_v1.3_MAG			Contig	2022-12-21	CANRTI01	
+GCA_958404535.1	ERR9492499_bin.19_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR9492499_bin.19_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CATYBM01	
+GCA_905211065.1	ERR414252-mag-bin.1	uncultured Mycoplasma sp.					ERR414252-bin.1			Contig	2021-02-03	CAJLYZ01	
+GCA_000433455.1	MGS877	Mycoplasma sp. CAG:877							Annotation submitted by DTU	Scaffold	2013-07-17	CAYV01	29
+GCF_000433455.1	MGS877	Mycoplasma sp. CAG:877								Scaffold	2013-07-17	CAYV01	29
+GCA_958427565.1	ERR9578317_bin.44_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR9578317_bin.44_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CAUACS01	
+GCA_902488205.1	UHGG-TPA_MGYG-HGUT-03665	uncultured Mycoplasma sp.					MGYG-HGUT-03665			Contig	2021-03-13	CABTVB01	
+GCA_905213055.1	ERR414332-mag-bin.1	uncultured Mycoplasma sp.					ERR414332-bin.1			Contig	2021-02-03	CAJMGX01	
+GCA_902494265.1	UHGG-TPA_MGYG-HGUT-04333	uncultured Mycoplasma sp.					MGYG-HGUT-04333			Contig	2021-03-09	CABUSG01	
+GCA_902494965.1	UHGG-TPA_MGYG-HGUT-04406	uncultured Mycoplasma sp.					MGYG-HGUT-04406			Contig	2021-03-09	CABUVE01	
+GCA_946500895.1	ERR4968593_bin.11_MetaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR4968593_bin.11_MetaWRAP_v1.1_MAG			Contig	2023-04-04	CAMMXG01	
+GCA_000437315.1	MGS472	Mycoplasma sp. CAG:472							Annotation submitted by DTU	Scaffold	2013-07-17	CBIV01	48
+GCF_000437315.1	MGS472	Mycoplasma sp. CAG:472								Scaffold	2013-07-17	CBIV01	48
+GCA_948473105.1	SRR15730540_bin.22_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR15730540_bin.22_metawrap_v1.3_MAG			Contig	2023-02-03	CAOKWE01	
+GCA_902474975.1	UHGG-TPA_MGYG-HGUT-02024	uncultured Mycoplasma sp.					MGYG-HGUT-02024			Contig	2021-03-13	CABRXO01	
+GCA_905193235.1	ERR2013557-mag-bin.28	uncultured Mycoplasma sp.					ERR2013557-bin.28			Contig	2021-02-03	CAJJNX01	
+GCA_937981625.1	SRR5650133_bin.59_CONCOCT_v1.1_MAG	uncultured Mycoplasma sp.					SRR5650133_bin.59_CONCOCT_v1.1_MAG			Contig	2023-01-09	CALJOR01	
+GCA_945915275.1	SRR15057920_bin.10_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR15057920_bin.10_metaWRAP_v1.3_MAG			Contig	2022-09-10	CAMEEZ01	
+GCA_947646115.1	SRR15730527_bin.41_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR15730527_bin.41_metawrap_v1.3_MAG			Contig	2022-12-21	CANSFH01	
+GCA_949285105.1	O21_L1_389389_idba_bin.69	uncultured Mycoplasma sp.					O21_L1_389389_idba_bin.69			Contig	2023-06-16	CASDXH01	
+GCA_947074005.1	SRR12464019_bin.7_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR12464019_bin.7_metawrap_v1.3_MAG			Contig	2022-10-17	CAMTNY01	
+GCA_963542265.1	ERR10228861_bin.30_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR10228861_bin.30_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUTWN01	
+GCA_930980195.1	ERR3414581_bin.96_metaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR3414581_bin.96_metaWRAP_v1.1_MAG			Contig	2022-02-26	CAKNIH01	
+GCA_905199155.1	ERR414477-mag-bin.3	uncultured Mycoplasma sp.					ERR414477-bin.3			Contig	2021-02-03	CAJKFK01	
+GCA_963533875.1	SRR15839757_bin.16_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR15839757_bin.16_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUSQD01	
+GCA_946486265.1	ERR4303163_bin.49_MetaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR4303163_bin.49_MetaWRAP_v1.1_MAG			Contig	2023-04-04	CAMLTS01	
+GCA_947649445.1	SRR15633989_bin.6_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR15633989_bin.6_metawrap_v1.3_MAG			Contig	2022-12-21	CANSRN01	
+GCA_930971515.1	ERR3414584_bin.95_metaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR3414584_bin.95_metaWRAP_v1.1_MAG			Contig	2022-02-26	CAKNGH01	
+GCA_963635205.1	H07654-L1_cleanbin_000010_GreatApes	Mycoplasma sp. CAG:611					H07654-L1_cleanbin_000010			Scaffold	2023-12-07	CAVHER01	97
+GCA_930982015.1	ERR3414580_bin.4_metaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR3414580_bin.4_metaWRAP_v1.1_MAG			Contig	2022-02-26	CAKNJJ01	
+GCA_930990255.1	ERR3414588_bin.119_metaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR3414588_bin.119_metaWRAP_v1.1_MAG			Contig	2022-02-26	CAKNOX01	
+GCA_958436285.1	SRR22541653_bin.28_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR22541653_bin.28_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CAUBJM01	
+GCA_958411775.1	ERR9354182_bin.33_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR9354182_bin.33_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CATYRM01	
+GCA_002298905.1	ASM229890v1	Mycoplasma sp. UBA710					UBA710			Scaffold	2017-09-12	DBMA01	42
+GCA_964616405.1	SRP287540_co1_217	uncultured Mycoplasma sp.					SRP287540_co1_217			Scaffold	2025-01-06	CAZTRE01	76
+GCA_964345805.1	ERP107106_co1_81	uncultured Mycoplasma sp.					ERP107106_co1_81			Scaffold	2025-01-05	CAYFSK01	44
+GCA_964470055.1	SRP315200_co2_747	uncultured Mycoplasma sp.					SRP315200_co2_747			Contig	2025-01-06	CAYXZZ01	
+GCA_958352875.1	ERR9578194_bin.23_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR9578194_bin.23_MetaWRAP_v1.3_MAG			Contig	2023-07-18	CATWQH01	
+GCA_947039385.1	ERR3139998_bin.2_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR3139998_bin.2_metaWRAP_v1.3_MAG			Contig	2022-10-07	CAMQYR01	
+GCA_947653365.1	SRR15510218_bin.11_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR15510218_bin.11_metawrap_v1.3_MAG			Contig	2022-12-25	CANTGW01	
+GCA_964445515.1	SRP324684_co1_32	uncultured Mycoplasma sp.					SRP324684_co1_32			Scaffold	2025-01-04	CAYUKZ01	35
+GCA_964430785.1	binchicken_co354_426	uncultured Mycoplasma sp.					binchicken_co354_426			Scaffold	2025-01-05	CAYSFJ01	57
+GCA_949288045.1	CO.B2.metabat-bins.275	uncultured Mycoplasma sp.					CO.B2.metabat-bins.275			Contig	2023-06-15	CASEIC01	
+GCA_946497735.1	ERR4969151_bin.101_MetaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR4969151_bin.101_MetaWRAP_v1.1_MAG			Contig	2023-04-04	CAMMLO01	
+GCA_000434175.1	MGS611	Mycoplasma sp. CAG:611							Annotation submitted by DTU	Scaffold	2013-07-17	CBBK01	56
+GCF_000434175.1	MGS611	Mycoplasma sp. CAG:611								Scaffold	2013-07-17	CBBK01	56
+GCA_946498145.1	ERR4968593_bin.55_MetaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR4968593_bin.55_MetaWRAP_v1.1_MAG			Contig	2023-04-03	CAMMNC01	
+GCA_964538205.1	SRP225648_co1_101	uncultured Mycoplasma sp.					SRP225648_co1_101			Scaffold	2025-01-06	CAZIFN01	77
+GCA_946496505.1	ERR4968704_bin.38_MetaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR4968704_bin.38_MetaWRAP_v1.1_MAG			Contig	2023-04-04	CAMMGX01	
+GCA_937973845.1	ERR525959_bin.3_CONCOCT_v1.1_MAG	uncultured Mycoplasma sp.					ERR525959_bin.3_CONCOCT_v1.1_MAG			Contig	2023-01-09	CALJJT01	
+GCA_947177125.1	SRR14411294_bin.6_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR14411294_bin.6_metawrap_v1.3_MAG			Contig	2022-10-28	CAMWTH01	
+GCA_964528885.1	binchicken_co354_458	uncultured Mycoplasma sp.					binchicken_co354_458			Scaffold	2025-01-06	CAZGTT01	108
+GCA_963540865.1	ERR10228878_bin.18_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR10228878_bin.18_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUTRC01	
+GCA_930989445.1	ERR3414583_bin.80_metaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR3414583_bin.80_metaWRAP_v1.1_MAG			Contig	2022-02-26	CAKNLU01	
+GCA_905206505.1	ERR414261-mag-bin.1	uncultured Mycoplasma sp.					ERR414261-bin.1			Contig	2021-02-03	CAJLHR01	
+GCA_937876935.1	SRR4116657_bin.0_CONCOCT_v1.1_MAG	uncultured Mycoplasma sp.					SRR4116657_bin.0_CONCOCT_v1.1_MAG			Contig	2023-01-09	CALFJU01	
+GCA_963642805.1	H07649-L1_cleanbin_000041_GreatApes	Mycoplasma sp. CAG:472					H07649-L1_cleanbin_000041			Scaffold	2023-12-10	CAVIIK01	231
+GCA_945871295.1	SRR17382100_bin.37_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR17382100_bin.37_metaWRAP_v1.3_MAG			Contig	2022-09-09	CAMBVF01	
+GCA_902476285.1	UHGG-TPA_MGYG-HGUT-02167	uncultured Mycoplasma sp.					MGYG-HGUT-02167			Contig	2021-03-17	CABSCU01	
+GCA_964487215.1	SRP192927_co9_111	uncultured Mycoplasma sp.					SRP192927_co9_111			Scaffold	2025-01-05	CAZAPU01	85
+GCA_902470465.1	UHGG-TPA_MGYG-HGUT-01239	uncultured Mycoplasma sp.					MGYG-HGUT-01239			Contig	2021-04-02	CABRGQ01	
+GCA_964499645.1	SRP192927_co1_122	uncultured Mycoplasma sp.					SRP192927_co1_122			Scaffold	2025-01-05	CAZCLV01	90
+GCA_946492135.1	ERR4303222_bin.38_MetaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR4303222_bin.38_MetaWRAP_v1.1_MAG			Contig	2023-04-04	CAMLYX01	
+GCA_964430375.1	SRP225648_co1_561	uncultured Mycoplasma sp.					SRP225648_co1_561			Scaffold	2025-01-06	CAYSEZ01	115
+GCA_938038805.1	ERR688623_bin.84_CONCOCT_v1.1_MAG	uncultured Mycoplasma sp.					ERR688623_bin.84_CONCOCT_v1.1_MAG			Contig	2023-01-09	CALHTH01	
+GCA_964455135.1	binchicken_co365_217	uncultured Mycoplasma sp.					binchicken_co365_217			Scaffold	2025-01-05	CAYVXN01	100
+GCA_963547655.1	SRR23388440_bin.6_MetaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR23388440_bin.6_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUURD01	
+GCA_947040465.1	ERR3139992_bin.3_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR3139992_bin.3_metaWRAP_v1.3_MAG			Contig	2022-10-07	CAMRBO01	
+GCA_949284615.1	Batch1_idba_bin.247	uncultured Mycoplasma sp.					Batch1_idba_bin.247			Contig	2023-06-15	CASDWL01	
+GCA_963641245.1	H07655-L1_cleanbin_000034_GreatApes	Mycoplasma sp. CAG:956					H07655-L1_cleanbin_000034			Scaffold	2023-12-09	CAVIDA01	231
+GCA_964491445.1	SRP313737_co1_58	uncultured Mycoplasma sp.					SRP313737_co1_58			Scaffold	2025-01-05	CAZBFY01	145
+GCA_964510115.1	SRP287540_co2_279	uncultured Mycoplasma sp.					SRP287540_co2_279			Scaffold	2025-01-05	CAZEAD01	114
+GCA_902497105.1	UHGG-TPA_MGYG-HGUT-04620	uncultured Mycoplasma sp.					MGYG-HGUT-04620			Contig	2021-04-07	CABVDO01	
+GCA_964598285.1	SRP294416_co3_664	uncultured Mycoplasma sp.					SRP294416_co3_664			Scaffold	2025-01-05	CAZRBE01	104
+GCA_905236435.1	RUG30354	uncultured Mycoplasma sp.					Rumen_Coassembly_mag_350			Contig	2021-03-17	CAJOPZ01	
+GCA_938015955.1	ERR2619724_bin.12_CONCOCT_v1.1_MAG	uncultured Mycoplasma sp.					ERR2619724_bin.12_CONCOCT_v1.1_MAG			Contig	2023-01-09	CALLXG01	
+GCA_947174035.1	SRR14411351_bin.1_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR14411351_bin.1_metawrap_v1.3_MAG			Contig	2022-10-28	CAMWHH01	
+GCA_947565485.1	SRR19759418_bin.41_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR19759418_bin.41_metawrap_v1.3_MAG			Contig	2022-12-13	CANOGG01	
+GCA_902471995.1	UHGG-TPA_MGYG-HGUT-01721	uncultured Mycoplasma sp.					MGYG-HGUT-01721			Contig	2021-03-09	CABRMF01	
+GCA_946998935.1	SRR16916845_bin.8_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					SRR16916845_bin.8_metaWRAP_v1.3_MAG			Contig	2022-09-25	CAMQBE01	
+GCA_902406085.1	UHGG_MGYG-HGUT-04261	uncultured Mycoplasma sp.					MGYG-HGUT-04261			Contig	2019-08-14	CABPCM01	
+GCA_905209745.1	ERR260232-mag-bin.11	uncultured Mycoplasma sp.					ERR260232-bin.11			Contig	2021-02-03	CAJLUG01	
+GCA_964555755.1	SRP278969_co1_29	uncultured Mycoplasma sp.					SRP278969_co1_29			Scaffold	2025-01-05	CAZKTT01	155
+GCA_947177535.1	SRR14411298_bin.5_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR14411298_bin.5_metawrap_v1.3_MAG			Contig	2022-10-28	CAMWUV01	
+GCA_905207875.1	ERR321619-mag-bin.18	uncultured Mycoplasma sp.					ERR321619-bin.18			Contig	2021-02-03	CAJLMY01	
+GCA_964571505.1	SRP222994_co1_10	uncultured Mycoplasma sp.					SRP222994_co1_10			Scaffold	2025-01-04	CAZNBN01	75
+GCA_905210965.1	ERR414235-mag-bin.17	uncultured Mycoplasma sp.					ERR414235-bin.17			Contig	2021-02-03	CAJLYU01	
+GCA_947174195.1	SRR14411280_bin.3_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR14411280_bin.3_metawrap_v1.3_MAG			Contig	2022-10-28	CAMWIC01	
+GCA_964545135.1	binchicken_co365_34	uncultured Mycoplasma sp.					binchicken_co365_34			Scaffold	2025-01-05	CAZJEY01	149
+GCA_964460565.1	SRP313737_co1_162	uncultured Mycoplasma sp.					SRP313737_co1_162			Scaffold	2025-01-06	CAYWQZ01	205
+GCA_947041065.1	ERR2856183_bin.2_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR2856183_bin.2_metaWRAP_v1.3_MAG			Contig	2022-10-07	CAMRCV01	
+GCA_947088625.1	SRR14038243_bin.49_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR14038243_bin.49_metawrap_v1.3_MAG			Contig	2022-10-21	CAMUHF01	
+GCA_947388575.1	SRR15214592_bin.42_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR15214592_bin.42_metawrap_v1.3_MAG			Contig	2022-11-27	CANDSI01	
+GCA_949293065.1	Batch3_idba_bin.1624	uncultured Mycoplasma sp.					Batch3_idba_bin.1624			Contig	2023-06-15	CASFBV01	
+GCA_964546185.1	binchicken_co354_48	uncultured Mycoplasma sp.					binchicken_co354_48			Scaffold	2025-01-05	CAZJIX01	186
+GCA_947036295.1	ERR3139977_bin.1_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR3139977_bin.1_metaWRAP_v1.3_MAG			Contig	2022-10-07	CAMQQN01	
+GCA_946497225.1	ERR4836966_bin.112_MetaWRAP_v1.1_MAG	uncultured Mycoplasma sp.					ERR4836966_bin.112_MetaWRAP_v1.1_MAG			Contig	2023-04-03	CAMMJS01	
+GCA_947174315.1	SRR14411281_bin.4_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					SRR14411281_bin.4_metawrap_v1.3_MAG			Contig	2022-10-28	CAMWIP01	
+GCA_947039965.1	ERR3139995_bin.6_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR3139995_bin.6_metaWRAP_v1.3_MAG			Contig	2022-10-07	CAMRAF01	
+GCA_947037945.1	ERR3139996_bin.7_metaWRAP_v1.3_MAG	uncultured Mycoplasma sp.					ERR3139996_bin.7_metaWRAP_v1.3_MAG			Contig	2022-10-07	CAMQUS01	
+GCA_964634865.1	SRP225648_co1_556	uncultured Mycoplasma sp.					SRP225648_co1_556			Scaffold	2025-01-05	CAZWJL01	215
+GCA_902485545.1	UHGG-TPA_MGYG-HGUT-03407	uncultured Mycoplasma sp.					MGYG-HGUT-03407			Contig	2021-03-09	CABTKY01	
+GCA_947064695.1	ERR9465706_bin.41_metawrap_v1.3_MAG	uncultured Mycoplasma sp.					ERR9465706_bin.41_metawrap_v1.3_MAG			Contig	2022-10-14	CAMSWF01	
+GCA_963597215.1	H07660-L1_cleanbin_000049_GreatApes	Mycoplasma sp. CAG:472					H07660-L1_cleanbin_000049			Scaffold	2023-12-09	CAVBOT01	136
+GCA_001917275.1	ASM191727v1	Mycoplasma sp. CAG:611_25_7					CAG:611_25_7		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2016-12-23	MNUA01	126

@@ -1,0 +1,7 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_001029245.1	ASM102924v1	Spiroplasma mirum		GNAT3597					Annotation submitted by Academia Sinica	Complete Genome	2015-06-17		1
+GCF_001029245.1	ASM102924v1	Spiroplasma mirum		GNAT3597					GCF_001029245.1-RS_2024_12_12	Complete Genome	2015-06-17		1
+GCA_000565195.1	ASM56519v1	Spiroplasma mirum ATCC 29335		SMCA					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2014-02-07		1
+GCF_000565195.1	ASM56519v1	Spiroplasma mirum ATCC 29335		SMCA					GCF_000565195.1-RS_2025_02_25	Complete Genome	2014-02-07		1
+GCA_000517365.1	ASM51736v1	Spiroplasma mirum ATCC 29335		ATCC 29335					Annotation submitted by Nanjing Normal University	Complete Genome	2014-01-09		1
+GCF_000517365.1	ASM51736v1	Spiroplasma mirum ATCC 29335		ATCC 29335					GCF_000517365.1-RS_2024_12_13	Complete Genome	2014-01-09		1

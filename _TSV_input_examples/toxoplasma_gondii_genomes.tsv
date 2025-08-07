@@ -1,0 +1,31 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000006565.2	TGA4	Toxoplasma gondii ME49		ME49					Annotation submitted by J. Craig Venter Institute	Chromosome	2013-08-02	ABPA02	2276
+GCF_000006565.2	TGA4	Toxoplasma gondii ME49		ME49					Annotation submitted by NCBI RefSeq	Chromosome	2013-08-02	ABPA02	2276
+GCA_016808245.1	ASM1680824v1	Toxoplasma gondii		CTG						Chromosome	2021-02-04	JACGUD01	25
+GCA_019455585.1	ASM1945558v1	Toxoplasma gondii		ME49			B7			Chromosome	2021-08-09	JACEHA01	35
+GCA_019455545.1	UPITT_Tgon_RH88_1.0	Toxoplasma gondii		RH88						Chromosome	2021-08-09	JADBJC01	18
+GCA_033216535.1	TgRH_pasteur	Toxoplasma gondii		delta Ku80			RH			Chromosome	2023-11-02	JAVJAM01	46
+GCA_013099955.1	tgrh88	Toxoplasma gondii		RH-88					Annotation submitted by The J. Craig Venter Institute	Chromosome	2020-05-15	JAAUHK01	196
+GCA_009761385.1	ASM976138v1	Toxoplasma gondii		TR01						Chromosome	2019-12-17	WOEV01	444
+GCA_000256705.2	TGCAST v2	Toxoplasma gondii CAST		CAST					Annotation submitted by J. Craig Venter Institute	Scaffold	2018-12-03	AHIV02	2661
+GCA_014898695.1	ASM1489869v1	Toxoplasma gondii		ME49xCTG			S27			Scaffold	2020-10-20	JACGXV01	48
+GCA_016807875.1	ASM1680787v1	Toxoplasma gondii		ME49xCTG			S21			Contig	2021-02-04	JACGUB01	28
+GCA_019455475.1	ASM1945547v1	Toxoplasma gondii		ME49xCTG			D3X1			Contig	2021-08-09	JACEGZ01	37
+GCA_016807885.1	ASM1680788v1	Toxoplasma gondii		ME49xCTG			CL13			Contig	2021-02-04	JACGUC01	31
+GCA_016807865.1	ASM1680786v1	Toxoplasma gondii		ME49xCTG			S26			Contig	2021-02-04	JACGUA01	233
+GCA_001593265.1	ToxRH1.0	Toxoplasma gondii RH		RH						Scaffold	2016-03-16	LLKL01	441
+GCA_000149715.2	TGGT1	Toxoplasma gondii GT1		GT1					Annotation submitted by TIGR	Scaffold	2013-07-19	AAQM03	1601
+GCA_000150015.2	TGVEG	Toxoplasma gondii VEG		VEG					Annotation submitted by TIGR	Scaffold	2013-11-19	AAYL02	1340
+GCA_000224845.2	TGVAND v2	Toxoplasma gondii VAND		VAND					Annotation submitted by http://www.jcvi.org	Scaffold	2014-08-15	AEYJ02	2137
+GCA_000325525.2	TGGABGALDOM2_v2.1	Toxoplasma gondii GAB2-2007-GAL-DOM2		GAB2-2007-GAL-DOM2					Annotation submitted by J. Craig Venter Institute	Scaffold	2014-08-13	AHZU02	2481
+GCA_000224885.2	TGP89A v02	Toxoplasma gondii p89		p89					Annotation submitted by J. Craig Venter Institute	Scaffold	2014-08-13	AEYI02	2150
+GCA_000250965.2	TGARI v2	Toxoplasma gondii ARI		ARI					Annotation submitted by The J. Craig Venter Institute	Scaffold	2016-03-14	AGQS02	2723
+GCA_000224865.2	TGMAS1 v2	Toxoplasma gondii MAS		MAS					Annotation submitted by J. Craig Venter Institute	Scaffold	2014-08-15	AEXC02	2180
+GCA_000256725.2	TGCATPRC2 v2	Toxoplasma gondii TgCatPRC2		TgCatPRC2					Annotation submitted by The J. Craig Venter Institute	Scaffold	2016-03-23	AHZP02	3060
+GCA_000278365.1	ASM27836v1	Toxoplasma gondii CtCo5		CtCo5						Contig	2012-07-17	AKIR01	6177
+GCA_000224825.2	TGCATBR9_v2	Toxoplasma gondii TgCATBr9		TgCATBr9						Scaffold	2018-04-20	AFHV02	2452
+GCA_000338675.2	TGCOUG_v2	Toxoplasma gondii COUG		COUG						Scaffold	2017-11-07	AGQR02	4205
+GCA_000224905.2	TGFOU1v02	Toxoplasma gondii FOU		FOU					Annotation submitted by J. Craig Venter Institute	Scaffold	2014-08-13	AEYH02	2869
+GCA_000224805.2	TGRUB v2	Toxoplasma gondii RUB		RUB					Annotation submitted by J. Craig Venter Institute	Scaffold	2014-08-13	AFYV02	2424
+GCA_000259835.1	TGCATBR5	Toxoplasma gondii TgCATBr5		TgCATBr5						Contig	2011-08-26	AFPV01	6995
+GCA_947322955.1	TgCkUg2	Toxoplasma gondii		TgCkUg2						Contig	2022-11-27	CAMZOD01	36913

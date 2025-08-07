@@ -1,0 +1,65 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCF_001457635.1	NCTC7465	Streptococcus pneumoniae		NCTC7465					GCF_001457635.1-RS_2024_10_11	Complete Genome	2015-03-22		1
+GCF_019048645.1	ASM1904864v1	Streptococcus mutans		FDAARGOS 1458					GCF_019048645.1-RS_2024_07_20	Complete Genome	2021-06-28		1
+GCF_900636475.1	42197_F01	Streptococcus anginosus		NCTC10713					GCF_900636475.1-RS_2024_12_13	Complete Genome	2018-12-20		1
+GCF_900637025.1	46338_H01	Streptococcus oralis ATCC 35037		NCTC 11427					GCF_900637025.1-RS_2025_03_16	Complete Genome	2018-12-20		1
+GCF_900475505.1	42925_G01	Streptococcus sanguinis		NCTC7863					GCF_900475505.1-RS_2024_12_22	Complete Genome	2018-06-17		1
+GCF_019046945.1	ASM1904694v1	Streptococcus gordonii		FDAARGOS 1454					GCF_019046945.1-RS_2024_07_20	Complete Genome	2021-06-28		1
+GCF_900475975.1	46931_F01	Streptococcus intermedius		NCTC11324					GCF_900475975.1-RS_2024_12_13	Complete Genome	2018-06-17		1
+GCF_900475595.1	44343_G01	Streptococcus uberis		NCTC3858					GCF_900475595.1-RS_2024_12_13	Complete Genome	2018-06-17		1
+GCF_016725005.1	ASM1672500v1	Streptococcus constellatus		FDAARGOS_1156					GCF_016725005.1-RS_2024_12_11	Complete Genome	2021-01-20		1
+GCF_000164675.2	ASM16467v2	Streptococcus parasanguinis ATCC 15912		ATCC 15912					GCF_000164675.2-RS_2024_12_22	Complete Genome	2011-06-10		1
+GCF_900636575.1	42912_C01	Streptococcus canis		NCTC12191					GCF_900636575.1-RS_2024_12_13	Complete Genome	2018-12-20		1
+GCF_000187935.1	ASM18793v2	Streptococcus parauberis NCFD 2020		NCFD 2020					GCF_000187935.1-RS_2024_07_24	Complete Genome	2011-03-25	AEUT02	1
+GCF_021654455.1	ASM2165445v1	Streptococcus parasuis		SUT-286					GCF_021654455.1-RS_2025_03_13	Complete Genome	2021-12-28		1
+GCF_003172995.1	ASM317299v1	Streptococcus sobrinus		SL1					GCF_003172995.1-RS_2025_03_29	Complete Genome	2018-05-27		1
+GCF_900475445.1	42727_F01	Streptococcus cristatus ATCC 51100		NCTC 12479					GCF_900475445.1-RS_2024_12_13	Complete Genome	2018-06-17		1
+GCF_016127275.1	ASM1612727v1	Streptococcus infantarius		FDAARGOS_1019					GCF_016127275.1-RS_2024_12_13	Complete Genome	2020-12-20		1
+GCF_011387195.1	ASM1138719v1	Streptococcus ruminicola		CNU_G2					GCF_011387195.1-RS_2025_03_28	Complete Genome	2020-03-17		2
+GCF_900475675.1	45473_D02	Streptococcus lutetiensis		NCTC13774					GCF_900475675.1-RS_2024_12_09	Complete Genome	2018-06-17		1
+GCF_003609975.1	ASM360997v1	Streptococcus ruminantium		GUT-187					GCF_003609975.1-RS_2024_12_09	Complete Genome	2018-04-12		1
+GCF_900475415.1	42206_H01	Streptococcus porcinus		NCTC10999					GCF_900475415.1-RS_2024_10_23	Complete Genome	2018-06-17		1
+GCF_900476055.1	53750_F01	Streptococcus australis		NCTC13166					GCF_900476055.1-RS_2024_12_11	Complete Genome	2018-06-17		1
+GCF_900636885.1	44927_H01	Streptococcus urinalis		NCTC13766					GCF_900636885.1-RS_2024_12_13	Complete Genome	2018-12-20		1
+GCF_003627135.1	ASM362713v1	Streptococcus koreensis		KCOM 2890 (=JS71)					GCF_003627135.1-RS_2025_03_07	Complete Genome	2018-10-07		1
+GCF_900187085.1	50624_E01	Streptococcus merionis		NCTC13788					GCF_900187085.1-RS_2024_12_13	Complete Genome	2017-08-15		1
+GCF_900637075.1	48128_D02	Streptococcus pseudoporcinus		NCTC13786					GCF_900637075.1-RS_2024_12_13	Complete Genome	2018-12-20		1
+GCF_900475025.1	41906_G01	Streptococcus ferus		NCTC12278					GCF_900475025.1-RS_2024_12_13	Complete Genome	2018-06-17		1
+GCF_003086355.1	ASM308635v2	Streptococcus chenjunshii		Z15					GCF_003086355.1-RS_2025_04_05	Complete Genome	2018-08-27		1
+GCF_037076355.1	ASM3707635v1	Streptococcus parapneumoniae		SP4011					GCF_037076355.1-RS_2025_03_16	Complete Genome	2024-04-05		1
+GCF_001623565.1	ASM162356v1	Streptococcus marmotae		HTS5					GCF_001623565.1-RS_2025_03_03	Complete Genome	2016-04-19		3
+GCF_032595075.1	ASM3259507v1	Streptococcus iners		29887					GCF_032595075.1-RS_2025_01_26	Complete Genome	2023-10-12		2
+GCF_001708305.1	ASM170830v1	Streptococcus himalayensis		HTS2					GCF_001708305.1-RS_2024_11_06	Complete Genome	2016-08-23		1
+GCF_001642085.1	ASM164208v1	Streptococcus pantholopis		TA 26					GCF_001642085.1-RS_2025_03_05	Complete Genome	2016-05-11		1
+GCF_018137985.1	ASM1813798v1	Streptococcus oriscaviae		HKU75					GCF_018137985.1-RS_2024_05_17	Complete Genome	2021-04-24		1
+GCF_001598035.1	ASM159803v1	Streptococcus halotolerans		HTS9					GCF_001598035.1-RS_2025_03_03	Complete Genome	2016-03-28		1
+GCF_018127725.1	ASM1812772v1	Streptococcus lactarius		CCUG 66490					GCF_018127725.1-RS_2025_03_29	Complete Genome	2021-04-22		1
+GCF_032594915.1	ASM3259491v1	Streptococcus suivaginalis		29896					GCF_032594915.1-RS_2025_01_26	Complete Genome	2023-10-12		1
+GCF_034134805.1	ASM3413480v1	Streptococcus lingualis		S5					GCF_034134805.1-RS_2024_12_02	Complete Genome	2023-12-06		1
+GCF_002355215.1	ASM235521v1	Streptococcus troglodytae		TKU 31					GCF_002355215.1-RS_2025_04_14	Complete Genome	2015-02-05		1
+GCF_017639855.1	ASM1763985v1	Streptococcus zhangguiae		zg-86					GCF_017639855.1-RS_2024_12_01	Complete Genome	2021-03-30		1
+GCF_024346585.1	ASM2434658v1	Streptococcus toyakuensis		TP1632					GCF_024346585.1-RS_2025_03_16	Complete Genome	2022-04-27		1
+GCF_003595525.1	ASM359552v1	Streptococcus respiraculi		HTS25					GCF_003595525.1-RS_2025_03_29	Complete Genome	2017-08-08		2
+GCF_042140045.1	ASM4214004v1	Streptococcus nidrosiense		SO-23-1					GCF_042140045.1-RS_2024_11_20	Complete Genome	2024-09-25		1
+GCF_000479335.1	ASM47933v1	Streptococcus ilei		I-G2					GCF_000479335.1-RS_2024_09_03	Complete Genome	2013-10-24		1
+GCF_034137685.1	ASM3413768v1	Streptococcus dentalis		S1					GCF_034137685.1-RS_2024_12_02	Complete Genome	2023-12-06		1
+GCF_003627155.1	ASM362715v1	Streptococcus gwangjuensis		KCOM 1679 (=ChDC B345)					GCF_003627155.1-RS_2025_03_16	Complete Genome	2018-10-07		1
+GCF_003963555.1	ASM396355v1	Streptococcus periodonticum		KCOM 2412					GCF_003963555.1-RS_2024_11_20	Complete Genome	2018-12-23		1
+GCF_900475035.1	41965_F01	Streptococcus pyogenes		NCTC12064					GCF_900475035.1-RS_2024_12_13	Complete Genome	2018-06-17		1
+GCF_001552035.1	ASM155203v1	Streptococcus agalactiae		NGBS128					GCF_001552035.1-RS_2025_03_28	Complete Genome	2016-02-08		2
+GCF_000026745.1	ASM2674v1	Streptococcus suis BM407		BM407					GCF_000026745.1-RS_2025_03_28	Complete Genome	2009-07-07		2
+GCF_903886475.1	Streptococcus_thermophilus_CIRM_65	Streptococcus thermophilus					STH_CIRM_65		GCF_903886475.1-RS_2024_12_11	Complete Genome	2020-07-10		2
+GCF_016128095.1	ASM1612809v1	Streptococcus dysgalactiae		FDAARGOS_1017					GCF_016128095.1-RS_2025_05_06	Complete Genome	2020-12-20		2
+GCF_000253315.1	ASM25331v1	Streptococcus salivarius JIM8777		JIM8777					GCF_000253315.1-RS_2024_12_11	Complete Genome	2011-06-27		1
+GCF_015689395.1	ASM1568939v1	Streptococcus equi subsp. zooepidemicus		SEZ13					GCF_015689395.1-RS_2024_05_17	Complete Genome	2020-11-25		2
+GCF_000831485.1	ASM83148v1	Streptococcus iniae		YSFST01-82					GCF_000831485.1-RS_2024_12_09	Complete Genome	2015-02-03		1
+GCF_001281025.1	ASM128102v1	Streptococcus mitis		KCOM 1350 (= ChDC B183)					GCF_001281025.1-RS_2025_03_16	Complete Genome	2015-09-11		1
+GCF_013267695.1	ASM1326769v1	Streptococcus gallolyticus		FDAARGOS_755					GCF_013267695.1-RS_2025_03_28	Complete Genome	2020-06-04		1
+GCF_002953735.1	ASM295373v1	Streptococcus pluranimalium		TH11417					GCF_002953735.1-RS_2024_12_09	Complete Genome	2018-02-01		1
+GCF_004843545.1	ASM484354v1	Streptococcus pasteurianus		WUSP067					GCF_004843545.1-RS_2024_12_09	Complete Genome	2019-04-24		1
+GCF_000221985.1	ASM22198v1	Streptococcus pseudopneumoniae IS7493		IS7493					GCF_000221985.1-RS_2025_03_20	Complete Genome	2011-07-29		2
+GCF_029866925.1	ASM2986692v1	Streptococcus macedonicus		SGM CIP105683					GCF_029866925.1-RS_2025_04_24	Complete Genome	2023-04-25		2
+GCF_008803015.1	ASM880301v1	Streptococcus ratti		ATCC 31377					GCF_008803015.1-RS_2024_11_18	Complete Genome	2019-10-02		1
+GCF_900636445.1	41965_G01	Streptococcus vestibularis		NCTC12167					GCF_900636445.1-RS_2024_12_11	Complete Genome	2018-12-20		1
+GCF_019774635.1	ASM1977463v1	Streptococcus halichoeri		Shali_VAS-CPH					GCF_019774635.1-RS_2024_12_11	Complete Genome	2021-08-26		1
+GCF_041081565.1	ASM4108156v1	Streptococcus hillyeri		S23-3001-2					GCF_041081565.1-RS_2024_08_07	Complete Genome	2024-08-08		1

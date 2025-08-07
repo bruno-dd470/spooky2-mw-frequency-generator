@@ -1,0 +1,109 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000859985.2	ViralProj15217	Human alphaherpesvirus 1		17					Annotation submitted by MRC - University of Glasgow Centre for Virus Research	Complete Genome	2011-10-19		1
+GCF_000859985.2	ViralProj15217	Human alphaherpesvirus 1		17					Annotation submitted by NCBI RefSeq	Complete Genome	2015-05-12		1
+GCA_027935665.1	ASM2793566v1	Human alphaherpesvirus 1		17					Annotation submitted by MRC Virology Unit	Complete Genome	2009-02-04		1
+GCA_027936225.1	ASM2793622v1	Human alphaherpesvirus 1		HSV1-v57_d3_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027936425.1	ASM2793642v1	Human alphaherpesvirus 1		HSV-H15119					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027936485.1	ASM2793648v1	Human alphaherpesvirus 1		HSV-H1312					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027937035.1	ASM2793703v1	Human alphaherpesvirus 1		Ty148					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027937225.1	ASM2793722v1	Human alphaherpesvirus 1		HSV1-San-Francisco-USA-1982-H193-BB					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-07-28		1
+GCA_027937325.1	ASM2793732v1	Human alphaherpesvirus 1		HSV-H12113					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027937355.1	ASM2793735v1	Human alphaherpesvirus 1		HSV1-v60_d3_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027937365.1	ASM2793736v1	Human alphaherpesvirus 1		MacIntyre					Annotation submitted by Laboratory of Human Retrovirology and Immunoinformatics, Applied Developmental Research Directorate, Frederick National Laboratory for Cancer Research	Complete Genome	2019-08-06		1
+GCA_027937405.1	ASM2793740v1	Human alphaherpesvirus 1		McKrae					Annotation submitted by Laboratory of Human Retrovirology and Immunoinformatics, Applied Developmental Research Directorate, Frederick National Laboratory for Cancer Research	Complete Genome	2019-08-06		1
+GCA_027937425.1	ASM2793742v1	Human alphaherpesvirus 1		HSV1-v72_d53_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_003052245.1	ASM305224v1	Human alphaherpesvirus 1		17					Annotation submitted by McGeoch D.J., MRC Virology Institute, Institute of Virology, Church Street, Glasgow G11 5JR, GB	Complete Genome	1993-04-21		1
+GCA_027937455.1	ASM2793745v1	Human alphaherpesvirus 1		17					Annotation submitted by Institute for Virology and Immunobiology, University of Wuerzburg	Complete Genome	2020-11-07		1
+GCA_027937465.1	ASM2793746v1	Human alphaherpesvirus 1		F					Annotation submitted by Dept. of Molecular Biology and Lewis-Sigler Institute for Integrative Genomics, Princeton University	Complete Genome	2010-03-08		1
+GCA_027937485.1	ASM2793748v1	Human alphaherpesvirus 1		HSV-H1412					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027937495.1	ASM2793749v1	Human alphaherpesvirus 1					ZW6		Annotation submitted by Institute of medical biology, Chinese Academy of Medical Sciences	Complete Genome	2017-03-24		1
+GCA_027937505.1	ASM2793750v1	Human alphaherpesvirus 1		H129					Annotation submitted by Dept. of Molecular Biology and Lewis-Sigler Institute for Integrative Genomics, Princeton University	Complete Genome	2010-03-08		1
+GCA_027937515.1	ASM2793751v1	Human alphaherpesvirus 1		KOS					Annotation submitted by Department of Molecular Biosciences, University of Kansas	Complete Genome	2012-03-21		1
+GCA_027937525.1	ASM2793752v1	Human alphaherpesvirus 1					KOS		Annotation submitted by Department of Microbiology and Immunobiology, Harvard Medical School	Complete Genome	2015-11-16		1
+GCA_027937535.1	ASM2793753v1	Human alphaherpesvirus 1		HSV-H12118					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027937545.1	ASM2793754v1	Human alphaherpesvirus 1					KOS 1.1		Annotation submitted by Department of Microbiology and Immunobiology, Harvard Medical School	Complete Genome	2015-11-16		1
+GCA_027937575.1	ASM2793757v1	Human alphaherpesvirus 1		HSV-H12114					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027937645.1	ASM2793764v1	Human alphaherpesvirus 1		K86					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027937655.1	ASM2793765v1	Human alphaherpesvirus 1		HSV1-v58_d1_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027937685.1	ASM2793768v1	Human alphaherpesvirus 1		astronaunt_in_orbit_rash_HSV_1					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-06-08		1
+GCA_027937695.1	ASM2793769v1	Human alphaherpesvirus 1		HSV-H1311					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027937715.1	ASM2793771v1	Human alphaherpesvirus 1		HSV1-v69_d2_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027937765.1	ASM2793776v1	Human alphaherpesvirus 1					RE		Annotation submitted by Department of Ophthalmology, University of Pittsburgh	Complete Genome	2013-10-29		1
+GCA_027937775.1	ASM2793777v1	Human alphaherpesvirus 1		Ty25					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027937785.1	ASM2793778v1	Human alphaherpesvirus 1					Sc16		Annotation submitted by Microbial Sciences, University of Surrey	Complete Genome	2019-09-25		1
+GCA_027937795.1	ASM2793779v1	Human alphaherpesvirus 1		HSV1-Atlanta-USA-1965-E377					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-07-28		1
+GCA_027937805.1	ASM2793780v1	Human alphaherpesvirus 1		HSV-H1215					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Complete Genome	2019-01-25		1
+GCA_027937815.1	ASM2793781v1	Human alphaherpesvirus 1		HSV1-San-Francisco-USA-1979-DAB1					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-07-28		1
+GCA_027937835.1	ASM2793783v1	Human alphaherpesvirus 1		astronaunt_post_orbit_saliva_HSV_1					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-06-08		1
+GCA_027937845.1	ASM2793784v1	Human alphaherpesvirus 1		KOS					Annotation submitted by Ophthalmology, University of Pittsburgh	Complete Genome	2012-04-19		1
+GCA_027937855.1	ASM2793785v1	Human alphaherpesvirus 1					HSV-1/0116209/India/2011		Annotation submitted by Encephalitis Group, National Institute of Virology	Complete Genome	2015-04-28		1
+GCA_027937875.1	ASM2793787v1	Human alphaherpesvirus 1		v46_d349_gen_les3					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-04-21		1
+GCA_027937885.1	ASM2793788v1	Human alphaherpesvirus 1		HSV1-v61_d2_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027937895.1	ASM2793789v1	Human alphaherpesvirus 1		HSV1-v54_d71_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027937905.1	ASM2793790v1	Human alphaherpesvirus 1		HSV1-v52_d84_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027937915.1	ASM2793791v1	Human alphaherpesvirus 1		HSV1-v63_d284_cu_oral					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027937945.1	ASM2793794v1	Human alphaherpesvirus 1		HSV1-v76_d266_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027937955.1	ASM2793795v1	Human alphaherpesvirus 1		v46_d349_gen_les2					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-04-21		1
+GCA_027937965.1	ASM2793796v1	Human alphaherpesvirus 1		v40_unk_gen					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-04-21		1
+GCA_027937975.1	ASM2793797v1	Human alphaherpesvirus 1		HSV1-v74_d193_cu_gen					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027937985.1	ASM2793798v1	Human alphaherpesvirus 1		v46_d349_gen_les1					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-04-21		1
+GCA_027938005.1	ASM2793800v1	Human alphaherpesvirus 1		HSV1-San-Francisco-USA-1974-HTZ					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-07-28		1
+GCA_027938055.1	ASM2793805v1	Human alphaherpesvirus 1		v49_d257_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-04-21		1
+GCA_027938065.1	ASM2793806v1	Human alphaherpesvirus 1		HSV1-San-Francisco-USA-1982-H193-CSF					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-07-28		1
+GCA_027938085.1	ASM2793808v1	Human alphaherpesvirus 1		HSV1-v66_d6_cu_gen					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027938105.1	ASM2793810v1	Human alphaherpesvirus 1		v45_d4_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027938115.1	ASM2793811v1	Human alphaherpesvirus 1		HSV1-v46_d349_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027938155.1	ASM2793815v1	Human alphaherpesvirus 1		v49_d257_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027938165.1	ASM2793816v1	Human alphaherpesvirus 1		HSV1-v67_d346_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027938265.1	ASM2793826v1	Human alphaherpesvirus 1		HSV1-v70_d1_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027938275.1	ASM2793827v1	Human alphaherpesvirus 1					K(delta)25/26		Annotation submitted by Informatics, JCVI	Complete Genome	2017-07-19		1
+GCA_027938435.1	ASM2793843v1	Human alphaherpesvirus 1		HSV1-v68_d8_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027938525.1	ASM2793852v1	Human alphaherpesvirus 1		NIV1613762					Annotation submitted by Maximum Containment Laboratory, National Institue of Virology	Complete Genome	2018-07-27		1
+GCA_027939335.1	ASM2793933v1	Human alphaherpesvirus 1					MCL-18-H-1091		Annotation submitted by Maximum Containment Laboratory, National Institute of Virology	Complete Genome	2019-06-07		1
+GCA_027940055.1	ASM2794005v1	Human alphaherpesvirus 1		v42_d338_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-04-21		1
+GCA_027940065.1	ASM2794006v1	Human alphaherpesvirus 1		v42_d131_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-04-21		1
+GCA_027940075.1	ASM2794007v1	Human alphaherpesvirus 1		KOS79					Annotation submitted by Pennsylvannia State University	Complete Genome	2015-11-03		1
+GCA_027940085.1	ASM2794008v1	Human alphaherpesvirus 1		HSV1-v59_d121_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-10-11		1
+GCA_027940095.1	ASM2794009v1	Human alphaherpesvirus 1		v46_d349_gen					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-04-21		1
+GCA_027940115.1	ASM2794011v1	Human alphaherpesvirus 1		v46_d348_gen					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Complete Genome	2022-04-21		1
+GCA_027937415.1	ASM2793741v1	Human alphaherpesvirus 1					s17pp4		Annotation submitted by Microbial Sciences, University of Surrey	Chromosome	2019-09-25		1
+GCA_027937445.1	ASM2793744v1	Human alphaherpesvirus 1					s17pp5		Annotation submitted by Microbial Sciences, University of Surrey	Chromosome	2019-09-25		1
+GCA_027937065.1	ASM2793706v1	Human alphaherpesvirus 1		HSV1-v44_d2_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-10-11		1
+GCA_027937435.1	ASM2793743v1	Human alphaherpesvirus 1					s17pp3		Annotation submitted by Microbial Sciences, University of Surrey	Chromosome	2019-09-25		1
+GCA_027937605.1	ASM2793760v1	Human alphaherpesvirus 1					HSV-R-13		Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Chromosome	2017-09-21		1
+GCA_027936255.1	ASM2793625v1	Human alphaherpesvirus 1		HSV-H12117					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Chromosome	2019-01-25		1
+GCA_027937745.1	ASM2793774v1	Human alphaherpesvirus 1		v40_y14_oral2					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-04-21		1
+GCA_027937995.1	ASM2793799v1	Human alphaherpesvirus 1		v45_d4_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-04-21		1
+GCA_027937935.1	ASM2793793v1	Human alphaherpesvirus 1		v49_d349_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-04-21		1
+GCA_027938025.1	ASM2793802v1	Human alphaherpesvirus 1		v46_d345_gen					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-04-21		1
+GCA_027938135.1	ASM2793813v1	Human alphaherpesvirus 1		v48_d101_oral					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-04-21		1
+GCA_027938175.1	ASM2793817v1	Human alphaherpesvirus 1		HSV1-v62_d3_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-10-11		1
+GCA_027937705.1	ASM2793770v1	Human alphaherpesvirus 1		HSV1-San-Francisco-USA-1979-H144					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-07-28		1
+GCA_900089895.1	270_2007	Human alphaherpesvirus 1					270/2007		Annotation submitted by Friedrich-Loeffler-Institut, Institute of Diagnostic Virology, Suedufer 10, 17493, 17493, Germany	Chromosome	2016-08-25		1
+GCA_027937825.1	ASM2793782v1	Human alphaherpesvirus 1		HSV-v29_site16_day1					Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Chromosome	2018-07-02		1
+GCA_027937045.1	ASM2793704v1	Human alphaherpesvirus 1		HSV1-v73_d4_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-10-11		1
+GCA_027937375.1	ASM2793737v1	Human alphaherpesvirus 1		HSV1-San-Francisco-USA-1980-EKN					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-07-28		1
+GCA_027937555.1	ASM2793755v1	Human alphaherpesvirus 1					HSV-N-7		Annotation submitted by Department of Biochemistry and Molecular Biology, Pennsylvania State University	Chromosome	2017-09-21		1
+GCA_027937395.1	ASM2793739v1	Human alphaherpesvirus 1		HSV1-San-Francisco-USA-1967-RE					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-07-28		1
+GCA_027937755.1	ASM2793775v1	Human alphaherpesvirus 1		HSV1-v71_d395_cu_gen_les					Annotation submitted by Biochemistry/Molecular Biology, Pennsylvania State University	Chromosome	2022-10-11		1
+GCA_900089935.1	369_2007	Human alphaherpesvirus 1					369/2007		Annotation submitted by Friedrich-Loeffler-Institut, Institute of Diagnostic Virology, Suedufer 10, 17493, 17493, Germany	Chromosome	2016-08-25		1
+GCA_900089875.1	2158_2007	Human alphaherpesvirus 1					2158/2007		Annotation submitted by Friedrich-Loeffler-Institut, Institute of Diagnostic Virology, Suedufer 10, 17493, 17493, Germany	Chromosome	2016-08-25		1
+GCA_900089815.1	160_1982	Human alphaherpesvirus 1					160/1982		Annotation submitted by Friedrich-Loeffler-Institut, Institute of Diagnostic Virology, Suedufer 10, 17493, 17493, Germany	Chromosome	2016-08-25		1
+GCA_900089865.1	1319_2005	Human alphaherpesvirus 1					1319/2005		Annotation submitted by Friedrich-Loeffler-Institut, Institute of Diagnostic Virology, Suedufer 10, 17493, 17493, Germany	Chromosome	2016-08-25		1
+GCA_900089925.1	1394_2005	Human alphaherpesvirus 1					1394/2005		Annotation submitted by Friedrich-Loeffler-Institut, Institute of Diagnostic Virology, Suedufer 10, 17493, 17493, Germany	Chromosome	2016-08-25		1
+GCA_900090015.1	132_1998_1	Human alphaherpesvirus 1					132/1998		Annotation submitted by Friedrich-Loeffler-Institut, Institute of Diagnostic Virology, Suedufer 10, 17493, 17493, Germany	Chromosome	2016-08-25		1
+GCA_900089915.1	66_2007	Human alphaherpesvirus 1					66/2007		Annotation submitted by Friedrich-Loeffler-Institut, Institute of Diagnostic Virology, Suedufer 10, 17493, 17493, Germany	Chromosome	2016-08-25		1
+GCA_900089885.1	172_2010	Human alphaherpesvirus 1					172/2010		Annotation submitted by Friedrich-Loeffler-Institut, Institute of Diagnostic Virology, Suedufer 10, 17493, 17493, Germany	Chromosome	2016-08-25		1
+GCA_900089905.1	3083_2008	Human alphaherpesvirus 1					3083/2008		Annotation submitted by Friedrich-Loeffler-Institut, Institute of Diagnostic Virology, Suedufer 10, 17493, 17493, Germany	Chromosome	2016-08-25		1
+GCA_002847105.1	HHV1_denovo_p2B	Human alphaherpesvirus 1 strain 17		17			2B		Annotation submitted by ZOOLOGY DEPARTMENT, UNIVERSITY OF OXFORD, Applied Evolutionary Virology, SOUTH PARKS ROAD OX1 3PS, United Kingdom	Chromosome	2016-05-26		1
+GCA_027938255.1	ASM2793825v1	Human alphaherpesvirus 1 strain RH2		RH2					Annotation submitted by Contact:Gen Takahashi Department of Oral and Maxillofacial Surgery, Osaka University Graduate School of Dentistry, Osaka University; yamadaoka1-8, Suita, Osaka 565-0871, Japan	Chromosome	2012-12-18		1
+GCA_002847095.1	HHV1_denovo_p17	Human alphaherpesvirus 1 strain 17		17			p17		Annotation submitted by ZOOLOGY DEPARTMENT, UNIVERSITY OF OXFORD, Applied Evolutionary Virology, SOUTH PARKS ROAD OX1 3PS, United Kingdom	Chromosome	2016-05-26		1
+GCA_002847125.1	HHV1_denovo_p1A	Human alphaherpesvirus 1 strain 17		17			p1A		Annotation submitted by ZOOLOGY DEPARTMENT, UNIVERSITY OF OXFORD, Applied Evolutionary Virology, SOUTH PARKS ROAD OX1 3PS, United Kingdom	Chromosome	2016-05-26		1
+GCA_002847115.1	HHV1_denovo_p2C	Human alphaherpesvirus 1 strain 17		17			2C		Annotation submitted by ZOOLOGY DEPARTMENT, UNIVERSITY OF OXFORD, Applied Evolutionary Virology, SOUTH PARKS ROAD OX1 3PS, United Kingdom	Chromosome	2016-05-26		1
+GCA_002847135.1	HHV1_denovo_p5A	Human alphaherpesvirus 1 strain 17		17			p5A		Annotation submitted by ZOOLOGY DEPARTMENT, UNIVERSITY OF OXFORD, Applied Evolutionary Virology, SOUTH PARKS ROAD OX1 3PS, United Kingdom	Chromosome	2016-08-18		1
+GCA_900088405.1	HHV1_denovo_p5B	Human alphaherpesvirus 1 strain 17		17			5B		Annotation submitted by ZOOLOGY DEPARTMENT, UNIVERSITY OF OXFORD, Applied Evolutionary Virology, SOUTH PARKS ROAD OX1 3PS, United Kingdom	Chromosome	2016-05-26		1
+GCA_027936495.1	ASM2793649v1	Human alphaherpesvirus 1		B^3x1.1D					Annotation submitted by Microbiology and Immunology, Albert Einstein college of Medicine	Complete Genome	2022-08-19		1
+GCA_027937005.1	ASM2793700v1	Human alphaherpesvirus 1		B^3x1.1B					Annotation submitted by Microbiology and Immunology, Albert Einstein college of Medicine	Complete Genome	2022-08-19		1
+GCA_027937475.1	ASM2793747v1	Human alphaherpesvirus 1		B^3x1.1A					Annotation submitted by Microbiology and Immunology, Albert Einstein college of Medicine	Complete Genome	2022-08-19		1
+GCA_027937725.1	ASM2793772v1	Human alphaherpesvirus 1		B^3x1.1C					Annotation submitted by Microbiology and Immunology, Albert Einstein college of Medicine	Complete Genome	2022-08-19		1
+GCA_027937865.1	ASM2793786v1	Human alphaherpesvirus 1		Sample4_DOCK8						Complete Genome	2020-02-14		1

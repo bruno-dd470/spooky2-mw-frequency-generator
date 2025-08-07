@@ -1,0 +1,729 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_009734005.2	ASM973400v2	Enterococcus faecium		SRR24					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-02-05		2
+GCF_009734005.1	ASM973400v2	Enterococcus faecium		SRR24					GCF_009734005.1-RS_2024_03_28	Complete Genome	2020-02-05		2
+GCA_029023785.1	ASM2902378v1	Enterococcus faecium		DSM 20477						Complete Genome	2023-03-08		2
+GCF_029023785.1	ASM2902378v1	Enterococcus faecium		DSM 20477					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-03-08		2
+GCA_001720945.1	ASM172094v1	Enterococcus faecium		ISMMS_VRE_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-09-07		6
+GCF_001720945.1	ASM172094v1	Enterococcus faecium		ISMMS_VRE_1					GCF_001720945.1-RS_2024_04_20	Complete Genome	2016-09-07		6
+GCA_009697285.1	ASM969728v1	Enterococcus faecium		VRE					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-11-23		6
+GCF_009697285.1	ASM969728v1	Enterococcus faecium		VRE					GCF_009697285.1-RS_2025_01_21	Complete Genome	2019-11-23		6
+GCA_019977575.1	ASM1997757v1	Enterococcus faecium		AA622					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2021-07-14		7
+GCF_019977575.1	ASM1997757v1	Enterococcus faecium		AA622					GCF_019977575.1-RS_2024_11_30	Complete Genome	2021-07-14		7
+GCA_900639535.1	E8202_hybrid_assembly	Enterococcus faecium					E8202			Complete Genome	2019-01-02		7
+GCF_900639535.1	E8202_hybrid_assembly	Enterococcus faecium					E8202		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		7
+GCA_002007625.1	ASM200762v1	Enterococcus faecium		2014-VREF-41					Annotation submitted by Asia Pacific Foundation for Infectious Diseases (APFID)	Complete Genome	2017-02-28		5
+GCF_002007625.1	ASM200762v1	Enterococcus faecium		2014-VREF-41					GCF_002007625.1-RS_2025_01_13	Complete Genome	2017-02-28		5
+GCA_900639715.1	E8414_hybrid_assembly	Enterococcus faecium					E8414			Complete Genome	2019-01-02		9
+GCF_900639715.1	E8414_hybrid_assembly	Enterococcus faecium					E8414		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		9
+GCA_900639485.1	E7240_hybrid_assembly	Enterococcus faecium					E7240			Complete Genome	2019-01-02		10
+GCF_900639485.1	E7240_hybrid_assembly	Enterococcus faecium					E7240		GCF_900639485.1-RS_2025_02_12	Complete Genome	2019-01-02		10
+GCA_002025045.1	ASM202504v1	Enterococcus faecium					2014-VREF-268		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-03-13		4
+GCF_002025045.1	ASM202504v1	Enterococcus faecium					2014-VREF-268		GCF_002025045.1-RS_2025_01_13	Complete Genome	2017-03-13		4
+GCA_019977495.1	ASM1997749v1	Enterococcus faecium		AA620					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2021-07-14		6
+GCF_019977495.1	ASM1997749v1	Enterococcus faecium		AA620					GCF_019977495.1-RS_2024_11_30	Complete Genome	2021-07-14		6
+GCA_023204955.1	ASM2320495v1	Enterococcus faecium		UCH1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-02		8
+GCF_023204955.1	ASM2320495v1	Enterococcus faecium		UCH1					GCF_023204955.1-RS_2024_06_08	Complete Genome	2022-05-02		8
+GCA_016415405.1	ASM1641540v1	Enterococcus faecium		Dallas 144_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		8
+GCF_016415405.1	ASM1641540v1	Enterococcus faecium		Dallas 144_1					GCF_016415405.1-RS_2025_02_19	Complete Genome	2020-12-28		8
+GCA_038441135.1	ASM3844113v1	Enterococcus faecium		2016C01-052					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-23		8
+GCF_038441135.1	ASM3844113v1	Enterococcus faecium		2016C01-052					GCF_038441135.1-RS_2024_04_24	Complete Genome	2024-04-25		8
+GCA_907163315.1	AUS2002	Enterococcus faecium		AUS2002			AUS2002			Complete Genome	2021-07-30		5
+GCF_907163315.1	AUS2002	Enterococcus faecium		AUS2002			AUS2002		GCF_907163315.1-RS_2024_09_13	Complete Genome	2021-07-30		5
+GCA_001518735.1	ASM151873v1	Enterococcus faecium		6E6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-01-20		3
+GCF_001518735.1	ASM151873v1	Enterococcus faecium		6E6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-01-20		3
+GCA_016415285.1	ASM1641528v1	Enterococcus faecium		Dallas 100_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		7
+GCF_016415285.1	ASM1641528v1	Enterococcus faecium		Dallas 100_1					GCF_016415285.1-RS_2025_02_19	Complete Genome	2020-12-28		7
+GCA_900639645.1	E8440_hybrid_assembly	Enterococcus faecium					E8440			Complete Genome	2019-01-02		9
+GCF_900639645.1	E8440_hybrid_assembly	Enterococcus faecium					E8440		GCF_900639645.1-RS_2024_06_01	Complete Genome	2019-01-02		9
+GCA_038439085.1	ASM3843908v1	Enterococcus faecium		2016C08-243					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-23		9
+GCF_038439085.1	ASM3843908v1	Enterococcus faecium		2016C08-243					GCF_038439085.1-RS_2024_04_24	Complete Genome	2024-04-25		9
+GCA_029167665.1	ASM2916766v1	Enterococcus faecium		GENOMIC22-005					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-03-12		9
+GCF_029167665.1	ASM2916766v1	Enterococcus faecium		GENOMIC22-005					GCF_029167665.1-RS_2024_04_20	Complete Genome	2023-03-12		9
+GCA_001895905.1	ASM189590v1	Enterococcus faecium		VRE001					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-12-09		4
+GCF_001895905.1	ASM189590v1	Enterococcus faecium		VRE001					GCF_001895905.1-RS_2025_03_07	Complete Genome	2016-12-09		4
+GCA_001886635.1	ASM188663v1	Enterococcus faecium		E1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-11-28		5
+GCF_001886635.1	ASM188663v1	Enterococcus faecium		E1					GCF_001886635.1-RS_2025_01_30	Complete Genome	2016-11-28		5
+GCA_022699565.1	ASM2269956v1	Enterococcus faecium		NY11066					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-27		6
+GCF_022699565.1	ASM2269956v1	Enterococcus faecium		NY11066					GCF_022699565.1-RS_2024_04_20	Complete Genome	2022-03-27		6
+GCA_900639465.1	E7429_hybrid_assembly	Enterococcus faecium					E7429			Complete Genome	2019-01-02		10
+GCF_900639465.1	E7429_hybrid_assembly	Enterococcus faecium					E7429		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		10
+GCA_900639545.1	E7933_hybrid_assembly	Enterococcus faecium					E7933			Complete Genome	2019-01-02		10
+GCF_900639545.1	E7933_hybrid_assembly	Enterococcus faecium					E7933		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		10
+GCA_900639615.1	E8328_hybrid_assembly	Enterococcus faecium					E8328			Complete Genome	2019-01-02		5
+GCF_900639615.1	E8328_hybrid_assembly	Enterococcus faecium					E8328		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		5
+GCA_900639595.1	E8377_hybrid_assembly	Enterococcus faecium					E8377			Complete Genome	2019-01-02		7
+GCF_900639595.1	E8377_hybrid_assembly	Enterococcus faecium					E8377		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		7
+GCA_900639625.1	E8284_hybrid_assembly	Enterococcus faecium					E8284			Complete Genome	2019-01-02		6
+GCF_900639625.1	E8284_hybrid_assembly	Enterococcus faecium					E8284		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		6
+GCA_016406465.1	ASM1640646v1	Enterococcus faecium		Dallas 51_4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		13
+GCF_016406465.1	ASM1640646v1	Enterococcus faecium		Dallas 51_4					GCF_016406465.1-RS_2025_02_19	Complete Genome	2020-12-27		13
+GCA_026073415.1	ASM2607341v1	Enterococcus faecium		JHP80					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		3
+GCF_026073415.1	ASM2607341v1	Enterococcus faecium		JHP80					GCF_026073415.1-RS_2024_12_11	Complete Genome	2022-08-10		3
+GCA_016864255.1	ASM1686425v1	Enterococcus faecium		WGS1811-4-7					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-02-11		5
+GCF_016864255.1	ASM1686425v1	Enterococcus faecium		WGS1811-4-7					GCF_016864255.1-RS_2024_04_20	Complete Genome	2021-02-11		5
+GCA_900639395.1	E6975_hybrid_assembly	Enterococcus faecium					E6975			Complete Genome	2019-01-02		9
+GCF_900639395.1	E6975_hybrid_assembly	Enterococcus faecium					E6975		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		9
+GCA_016415025.1	ASM1641502v1	Enterococcus faecium		Dallas 97_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		8
+GCF_016415025.1	ASM1641502v1	Enterococcus faecium		Dallas 97_1					GCF_016415025.1-RS_2025_02_19	Complete Genome	2020-12-28		8
+GCA_038665115.1	ASM3866511v1	Enterococcus faecium		EF9953					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-28		5
+GCF_038665115.1	ASM3866511v1	Enterococcus faecium		EF9953					GCF_038665115.1-RS_2024_04_30	Complete Genome	2024-05-01		5
+GCA_016406545.1	ASM1640654v1	Enterococcus faecium		Dallas 53_2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		6
+GCF_016406545.1	ASM1640654v1	Enterococcus faecium		Dallas 53_2					GCF_016406545.1-RS_2025_02_19	Complete Genome	2020-12-27		6
+GCA_005886715.1	ASM588671v1	Enterococcus faecium		UAMSEF_09					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-29		6
+GCF_005886715.1	ASM588671v1	Enterococcus faecium		UAMSEF_09					GCF_005886715.1-RS_2024_06_17	Complete Genome	2019-05-29		6
+GCA_003020765.1	ASM302076v1	Enterococcus faecium		AUSMDU00004142						Complete Genome	2018-03-27		5
+GCF_003020765.1	ASM302076v1	Enterococcus faecium		AUSMDU00004142					GCF_003020765.1-RS_2024_11_30	Complete Genome	2018-03-27		5
+GCA_016406365.1	ASM1640636v1	Enterococcus faecium		Dallas 53_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		6
+GCF_016406365.1	ASM1640636v1	Enterococcus faecium		Dallas 53_1					GCF_016406365.1-RS_2025_02_18	Complete Genome	2020-12-27		6
+GCA_016406525.1	ASM1640652v1	Enterococcus faecium		Dallas 71_2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		8
+GCF_016406525.1	ASM1640652v1	Enterococcus faecium		Dallas 71_2					GCF_016406525.1-RS_2025_02_19	Complete Genome	2020-12-27		8
+GCA_002025065.1	ASM202506v1	Enterococcus faecium					2014-VREF-63		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-03-13		4
+GCF_002025065.1	ASM202506v1	Enterococcus faecium					2014-VREF-63		GCF_002025065.1-RS_2025_01_13	Complete Genome	2017-03-13		4
+GCA_014490015.1	ASM1449001v1	Enterococcus faecium		AML0157						Complete Genome	2020-09-07		5
+GCF_014490015.1	ASM1449001v1	Enterococcus faecium		AML0157					GCF_014490015.1-RS_2024_11_30	Complete Genome	2020-09-07		5
+GCA_016406345.1	ASM1640634v1	Enterococcus faecium		Dallas 91					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		7
+GCF_016406345.1	ASM1640634v1	Enterococcus faecium		Dallas 91					GCF_016406345.1-RS_2025_02_18	Complete Genome	2020-12-27		7
+GCA_907177285.1	USZ_VRE53_P46_hybrid_assembly	Enterococcus faecium					USZ_VRE53_P46			Complete Genome	2021-05-17		10
+GCF_907177285.1	USZ_VRE53_P46_hybrid_assembly	Enterococcus faecium					USZ_VRE53_P46		GCF_907177285.1-RS_2024_05_30	Complete Genome	2021-05-17		10
+GCA_008728475.1	ASM872847v1	Enterococcus faecium		V2937					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-09-30		9
+GCF_008728475.1	ASM872847v1	Enterococcus faecium		V2937					GCF_008728475.1-RS_2024_11_19	Complete Genome	2019-09-30		9
+GCA_020091325.1	ASM2009132v1	Enterococcus faecium		HJP554						Complete Genome	2021-09-22		5
+GCF_020091325.1	ASM2009132v1	Enterococcus faecium		HJP554					GCF_020091325.1-RS_2024_11_19	Complete Genome	2021-09-22		5
+GCA_045689675.1	ASM4568967v1	Enterococcus faecium		EfmR138					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-01-24		1
+GCF_045689675.1	ASM4568967v1	Enterococcus faecium		EfmR138					GCF_045689675.1-RS_2024_12_05	Complete Genome	2024-12-06		1
+GCA_900639605.1	E8290_hybrid_assembly	Enterococcus faecium					E8290			Complete Genome	2019-01-02		7
+GCF_900639605.1	E8290_hybrid_assembly	Enterococcus faecium					E8290		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		7
+GCA_033130085.1	ASM3313008v1	Enterococcus faecium		SU8419					Annotation submitted by Department of Health and Medical Sciences, Shinshu University Graduate School of Medicine	Complete Genome	2023-06-24		5
+GCF_033130085.1	ASM3313008v1	Enterococcus faecium		8419					GCF_033130085.1-RS_2024_11_19	Complete Genome	2023-06-24		5
+GCA_907176815.1	USZ_VRE67_P60_hybrid_assembly	Enterococcus faecium					USZ_VRE67_P60			Complete Genome	2021-05-17		9
+GCF_907176815.1	USZ_VRE67_P60_hybrid_assembly	Enterococcus faecium					USZ_VRE67_P60		GCF_907176815.1-RS_2024_05_30	Complete Genome	2021-05-17		9
+GCA_022699545.1	ASM2269954v1	Enterococcus faecium		NY11067					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-27		4
+GCF_022699545.1	ASM2269954v1	Enterococcus faecium		NY11067					GCF_022699545.1-RS_2024_04_10	Complete Genome	2022-03-27		4
+GCA_026409165.1	ASM2640916v1	Enterococcus faecium		DVT1681					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-26		4
+GCF_026409165.1	ASM2640916v1	Enterococcus faecium		DVT1681					GCF_026409165.1-RS_2025_02_21	Complete Genome	2022-11-26		4
+GCA_016406505.1	ASM1640650v1	Enterococcus faecium		Dallas 87_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		9
+GCF_016406505.1	ASM1640650v1	Enterococcus faecium		Dallas 87_1					GCF_016406505.1-RS_2025_02_19	Complete Genome	2020-12-27		9
+GCA_900639505.1	E7356_hybrid_assembly	Enterococcus faecium					E7356			Complete Genome	2019-01-02		5
+GCF_900639505.1	E7356_hybrid_assembly	Enterococcus faecium					E7356		GCF_900639505.1-RS_2025_02_12	Complete Genome	2019-01-02		5
+GCA_016415505.1	ASM1641550v1	Enterococcus faecium		Dallas 155					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		8
+GCF_016415505.1	ASM1641550v1	Enterococcus faecium		Dallas 155					GCF_016415505.1-RS_2025_02_19	Complete Genome	2020-12-28		8
+GCA_900092475.1	Ef_aus00233	Enterococcus faecium					Ef_aus00233			Complete Genome	2016-07-22		6
+GCF_900092475.1	Ef_aus00233	Enterococcus faecium					Ef_aus00233		GCF_900092475.1-RS_2025_02_11	Complete Genome	2016-07-22		6
+GCA_016406565.1	ASM1640656v1	Enterococcus faecium		Dallas 57					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		7
+GCF_016406565.1	ASM1640656v1	Enterococcus faecium		Dallas 57					GCF_016406565.1-RS_2025_02_19	Complete Genome	2020-12-27		7
+GCA_907165365.1	USZ_VRE32_P32_hybrid_assembly	Enterococcus faecium					USZ_VRE32_P32			Complete Genome	2021-05-17		9
+GCF_907165365.1	USZ_VRE32_P32_hybrid_assembly	Enterococcus faecium					USZ_VRE32_P32		GCF_907165365.1-RS_2024_05_30	Complete Genome	2021-05-17		9
+GCA_046197065.1	Ef_aus0233_delta_tetM	Enterococcus faecium		aus0233					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-12-18		8
+GCF_046197065.1	Ef_aus0233_delta_tetM	Enterococcus faecium		aus0233					GCF_046197065.1-RS_2024_12_19	Complete Genome	2024-12-19		8
+GCA_008728455.1	ASM872845v1	Enterococcus faecium		V1836					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-09-30		10
+GCF_008728455.1	ASM872845v1	Enterococcus faecium		V1836					GCF_008728455.1-RS_2024_11_30	Complete Genome	2019-09-30		10
+GCA_003020685.1	ASM302068v1	Enterococcus faecium		AUSMDU00004167						Complete Genome	2018-03-27		4
+GCF_003020685.1	ASM302068v1	Enterococcus faecium		AUSMDU00004167					GCF_003020685.1-RS_2024_11_30	Complete Genome	2018-03-27		4
+GCA_003071445.1	ASM307144v1	Enterococcus faecium		CFSAN059071					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-04-25		4
+GCF_003071445.1	ASM307144v1	Enterococcus faecium		CFSAN059071					GCF_003071445.1-RS_2024_04_03	Complete Genome	2018-04-25		4
+GCA_038441155.1	ASM3844115v1	Enterococcus faecium		2010C10-174					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-23		6
+GCF_038441155.1	ASM3844115v1	Enterococcus faecium		2010C10-174					GCF_038441155.1-RS_2024_04_25	Complete Genome	2024-04-25		6
+GCA_016406585.1	ASM1640658v1	Enterococcus faecium		Dallas 93_3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		6
+GCF_016406585.1	ASM1640658v1	Enterococcus faecium		Dallas 93_3					GCF_016406585.1-RS_2025_02_19	Complete Genome	2020-12-27		6
+GCA_900639495.1	E7471_hybrid_assembly	Enterococcus faecium					E7471			Complete Genome	2019-01-02		8
+GCF_900639495.1	E7471_hybrid_assembly	Enterococcus faecium					E7471		GCF_900639495.1-RS_2025_02_12	Complete Genome	2019-01-02		8
+GCA_030316155.1	ASM3031615v1	Enterococcus faecium		A2						Complete Genome	2023-06-21		2
+GCF_030316155.1	ASM3031615v1	Enterococcus faecium		A2					GCF_030316155.1-RS_2024_06_21	Complete Genome	2023-06-21		2
+GCA_003071425.1	ASM307142v1	Enterococcus faecium		CFSAN059070					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-04-25		4
+GCF_003071425.1	ASM307142v1	Enterococcus faecium		CFSAN059070					GCF_003071425.1-RS_2024_04_03	Complete Genome	2018-04-25		4
+GCA_016415105.1	ASM1641510v1	Enterococcus faecium		Dallas 103					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		8
+GCF_016415105.1	ASM1641510v1	Enterococcus faecium		Dallas 103					GCF_016415105.1-RS_2025_02_19	Complete Genome	2020-12-28		8
+GCA_015325925.1	ASM1532592v1	Enterococcus faecium		VRE3370					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-11-10		5
+GCF_015325925.1	ASM1532592v1	Enterococcus faecium		VRE3370					GCF_015325925.1-RS_2025_01_06	Complete Genome	2020-11-10		5
+GCA_016406385.1	ASM1640638v1	Enterococcus faecium		Dallas 55					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		6
+GCF_016406385.1	ASM1640638v1	Enterococcus faecium		Dallas 55					GCF_016406385.1-RS_2025_02_18	Complete Genome	2020-12-27		6
+GCA_016415325.1	ASM1641532v1	Enterococcus faecium		Dallas 107_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		7
+GCF_016415325.1	ASM1641532v1	Enterococcus faecium		Dallas 107_1					GCF_016415325.1-RS_2025_02_19	Complete Genome	2020-12-28		7
+GCA_907176135.1	USZ_VRE5_P5_hybrid_assembly	Enterococcus faecium					USZ_VRE5_P5			Complete Genome	2021-05-17		9
+GCF_907176135.1	USZ_VRE5_P5_hybrid_assembly	Enterococcus faecium					USZ_VRE5_P5		GCF_907176135.1-RS_2024_05_30	Complete Genome	2021-05-17		9
+GCA_003957785.1	ASM395778v1	Enterococcus faecium		RBWH1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-21		7
+GCF_003957785.1	ASM395778v1	Enterococcus faecium		RBWH1					GCF_003957785.1-RS_2024_12_16	Complete Genome	2018-12-21		7
+GCA_016406405.1	ASM1640640v1	Enterococcus faecium		Dallas 66					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		9
+GCF_016406405.1	ASM1640640v1	Enterococcus faecium		Dallas 66					GCF_016406405.1-RS_2025_02_18	Complete Genome	2020-12-27		9
+GCA_016415425.1	ASM1641542v1	Enterococcus faecium		Dallas 148					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		8
+GCF_016415425.1	ASM1641542v1	Enterococcus faecium		Dallas 148					GCF_016415425.1-RS_2025_02_19	Complete Genome	2020-12-28		8
+GCA_015999605.1	ASM1599960v1	Enterococcus faecium		Dallas 1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-13		7
+GCF_015999605.1	ASM1599960v1	Enterococcus faecium		Dallas 1					GCF_015999605.1-RS_2025_02_13	Complete Genome	2020-12-13		7
+GCA_038437885.1	ASM3843788v1	Enterococcus faecium		2016N21-233					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-23		8
+GCF_038437885.1	ASM3843788v1	Enterococcus faecium		2016N21-233					GCF_038437885.1-RS_2024_04_24	Complete Genome	2024-04-25		8
+GCA_016415465.1	ASM1641546v1	Enterococcus faecium		Dallas 131_2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		7
+GCF_016415465.1	ASM1641546v1	Enterococcus faecium		Dallas 131_2					GCF_016415465.1-RS_2025_02_19	Complete Genome	2020-12-28		7
+GCA_038441125.1	ASM3844112v1	Enterococcus faecium		2016S06-219					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-23		7
+GCF_038441125.1	ASM3844112v1	Enterococcus faecium		2016S06-219					GCF_038441125.1-RS_2024_04_24	Complete Genome	2024-04-25		7
+GCA_016406425.1	ASM1640642v1	Enterococcus faecium		Dallas 83					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		6
+GCF_016406425.1	ASM1640642v1	Enterococcus faecium		Dallas 83					GCF_016406425.1-RS_2025_02_18	Complete Genome	2020-12-27		6
+GCA_015999425.1	ASM1599942v1	Enterococcus faecium		VRE3382					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-13		4
+GCF_015999425.1	ASM1599942v1	Enterococcus faecium		VRE3382					GCF_015999425.1-RS_2025_02_13	Complete Genome	2020-12-13		4
+GCA_002848745.1	ASM284874v1	Enterococcus faecium		Efaecium_ER04526.3A					Annotation submitted by Icahn School of Medicine at Mount Sinai	Complete Genome	2017-12-28		5
+GCF_002848745.1	ASM284874v1	Enterococcus faecium		Efaecium_ER04526.3A					GCF_002848745.1-RS_2024_11_29	Complete Genome	2017-12-28		5
+GCA_002848705.1	ASM284870v1	Enterococcus faecium		Efaecium_ER04619.3A			isolate		Annotation submitted by Icahn School of Medicine at Mount Sinai	Complete Genome	2017-12-28		4
+GCF_002848705.1	ASM284870v1	Enterococcus faecium		Efaecium_ER04619.3A			isolate		GCF_002848705.1-RS_2024_11_29	Complete Genome	2017-12-28		4
+GCA_017584065.1	ASM1758406v1	Enterococcus faecium		VRE3355					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-03-25		8
+GCF_017584065.1	ASM1758406v1	Enterococcus faecium		VRE3355					GCF_017584065.1-RS_2024_04_19	Complete Genome	2021-03-25		8
+GCA_012933195.2	ASM1293319v2	Enterococcus faecium		A6521					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-09-30		11
+GCF_012933195.2	ASM1293319v2	Enterococcus faecium		A6521					GCF_012933195.2-RS_2024_11_30	Complete Genome	2020-09-30		11
+GCA_017897965.1	ASM1789796v1	Enterococcus faecium		VB6171					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-11		11
+GCF_017897965.1	ASM1789796v1	Enterococcus faecium		VB6171					GCF_017897965.1-RS_2024_05_14	Complete Genome	2021-04-11		11
+GCA_017898005.1	ASM1789800v1	Enterococcus faecium		VB6521					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-11		11
+GCF_017898005.1	ASM1789800v1	Enterococcus faecium		VB6521					GCF_017898005.1-RS_2024_05_14	Complete Genome	2021-04-11		11
+GCA_002848645.1	ASM284864v1	Enterococcus faecium		Efaecium_ER04120.3A					Annotation submitted by Icahn School of Medicine at Mount Sinai	Complete Genome	2017-12-28		5
+GCF_002848645.1	ASM284864v1	Enterococcus faecium		Efaecium_ER04120.3A					GCF_002848645.1-RS_2024_11_29	Complete Genome	2017-12-28		5
+GCA_002848665.1	ASM284866v1	Enterococcus faecium		Efaecium_ER04484.3A					Annotation submitted by Icahn School of Medicine at Mount Sinai	Complete Genome	2017-12-28		5
+GCF_002848665.1	ASM284866v1	Enterococcus faecium		Efaecium_ER04484.3A					GCF_002848665.1-RS_2024_11_29	Complete Genome	2017-12-28		5
+GCA_002777275.1	ASM277727v1	Enterococcus faecium		E232					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		5
+GCF_002777275.1	ASM277727v1	Enterococcus faecium		E232					GCF_002777275.1-RS_2025_03_05	Complete Genome	2017-11-16		5
+GCA_002761255.1	ASM276125v1	Enterococcus faecium		E240					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-07		5
+GCF_002761255.1	ASM276125v1	Enterococcus faecium		E240					GCF_002761255.1-RS_2025_03_05	Complete Genome	2017-11-07		5
+GCA_002761275.1	ASM276127v1	Enterococcus faecium		E243					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-07		5
+GCF_002761275.1	ASM276127v1	Enterococcus faecium		E243					GCF_002761275.1-RS_2025_03_05	Complete Genome	2017-11-07		5
+GCA_002848685.1	ASM284868v1	Enterococcus faecium		Efaecium_ER04462.3A					Annotation submitted by Icahn School of Medicine at Mount Sinai	Complete Genome	2017-12-28		5
+GCF_002848685.1	ASM284868v1	Enterococcus faecium		Efaecium_ER04462.3A					GCF_002848685.1-RS_2024_11_29	Complete Genome	2017-12-28		5
+GCA_002848725.1	ASM284872v1	Enterococcus faecium		Efaecium_ER04526.5A					Annotation submitted by Icahn School of Medicine at Mount Sinai	Complete Genome	2017-12-28		5
+GCF_002848725.1	ASM284872v1	Enterococcus faecium		Efaecium_ER04526.5A					GCF_002848725.1-RS_2024_11_29	Complete Genome	2017-12-28		5
+GCA_900639575.1	E8014_hybrid_assembly	Enterococcus faecium					E8014			Complete Genome	2019-01-02		6
+GCF_900639575.1	E8014_hybrid_assembly	Enterococcus faecium					E8014		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		6
+GCA_002848625.1	ASM284862v1	Enterococcus faecium		Efaecium_ER03933.3A			isolate		Annotation submitted by Icahn School of Medicine at Mount Sinai	Complete Genome	2017-12-28		4
+GCF_002848625.1	ASM284862v1	Enterococcus faecium		Efaecium_ER03933.3A			isolate		GCF_002848625.1-RS_2024_11_29	Complete Genome	2017-12-28		4
+GCA_003020745.1	ASM302074v1	Enterococcus faecium		AUSMDU00004024						Complete Genome	2018-03-27		3
+GCF_003020745.1	ASM302074v1	Enterococcus faecium		AUSMDU00004024					GCF_003020745.1-RS_2024_11_30	Complete Genome	2018-03-27		3
+GCA_022691445.1	ASM2269144v1	Enterococcus faecium		VRE-WC072					Annotation submitted by NYS DOH	Complete Genome	2022-03-24		5
+GCF_022691445.1	ASM2269144v1	Enterococcus faecium		VRE-WC072					GCF_022691445.1-RS_2024_04_07	Complete Genome	2022-03-24		5
+GCA_016126675.1	ASM1612667v1	Enterococcus faecium		Dallas 5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-20		8
+GCF_016126675.1	ASM1612667v1	Enterococcus faecium		Dallas 5					GCF_016126675.1-RS_2025_02_17	Complete Genome	2020-12-20		8
+GCA_016415485.1	ASM1641548v1	Enterococcus faecium		Dallas 163_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		7
+GCF_016415485.1	ASM1641548v1	Enterococcus faecium		Dallas 163_1					GCF_016415485.1-RS_2025_02_19	Complete Genome	2020-12-28		7
+GCA_016406445.1	ASM1640644v1	Enterococcus faecium		Dallas 17_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		7
+GCF_016406445.1	ASM1640644v1	Enterococcus faecium		Dallas 17_1					GCF_016406445.1-RS_2025_02_19	Complete Genome	2020-12-27		7
+GCA_002973755.2	ASM297375v2	Enterococcus faecium		15-307-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-27		12
+GCF_002973755.2	ASM297375v2	Enterococcus faecium		15-307-1					GCF_002973755.2-RS_2024_11_30	Complete Genome	2020-08-27		12
+GCA_003020725.1	ASM302072v1	Enterococcus faecium		AUSMDU00004028						Complete Genome	2018-03-27		5
+GCF_003020725.1	ASM302072v1	Enterococcus faecium		AUSMDU00004028					GCF_003020725.1-RS_2024_11_30	Complete Genome	2018-03-27		5
+GCA_038436665.1	ASM3843666v1	Enterococcus faecium		2016C10-291					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-23		6
+GCF_038436665.1	ASM3843666v1	Enterococcus faecium		2016C10-291					GCF_038436665.1-RS_2024_04_24	Complete Genome	2024-04-25		6
+GCA_900639665.1	E7114_hybrid_assembly	Enterococcus faecium					E7114			Complete Genome	2019-01-02		11
+GCF_900639665.1	E7114_hybrid_assembly	Enterococcus faecium					E7114		GCF_900639665.1-RS_2024_06_01	Complete Genome	2019-01-02		11
+GCA_007917315.3	ASM791731v3	Enterococcus faecium		VVEswe-S					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-10-05		10
+GCF_007917315.3	ASM791731v3	Enterococcus faecium		VVEswe-S					GCF_007917315.3-RS_2024_04_20	Complete Genome	2020-10-05		10
+GCA_007917035.3	ASM791703v3	Enterococcus faecium		VVEswe-R					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-05-07		9
+GCF_007917035.2	ASM791703v3	Enterococcus faecium		VVEswe-R					GCF_007917035.2-RS_2024_04_20	Complete Genome	2020-05-07		9
+GCA_001721065.1	ASM172106v1	Enterococcus faecium		ISMMS_VRE_7					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-09-07		5
+GCF_001721065.1	ASM172106v1	Enterococcus faecium		ISMMS_VRE_7					GCF_001721065.1-RS_2024_04_20	Complete Genome	2016-09-07		5
+GCA_038441145.1	ASM3844114v1	Enterococcus faecium		2016S01-202					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-23		5
+GCF_038441145.1	ASM3844114v1	Enterococcus faecium		2016S01-202					GCF_038441145.1-RS_2024_04_24	Complete Genome	2024-04-25		5
+GCA_038441015.1	ASM3844101v1	Enterococcus faecium		2016N17-104					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-23		7
+GCF_038441015.1	ASM3844101v1	Enterococcus faecium		2016N17-104					GCF_038441015.1-RS_2024_04_24	Complete Genome	2024-04-25		7
+GCA_022647825.1	ASM2264782v1	Enterococcus faecium		UAMS_EF58					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-21		6
+GCF_022647825.1	ASM2264782v1	Enterococcus faecium		UAMS_EF58					GCF_022647825.1-RS_2024_06_17	Complete Genome	2022-03-21		6
+GCA_022648125.1	ASM2264812v1	Enterococcus faecium		UAMS_EF55					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-21		5
+GCF_022648125.1	ASM2264812v1	Enterococcus faecium		UAMS_EF55					GCF_022648125.1-RS_2024_06_17	Complete Genome	2022-03-21		5
+GCA_022647945.1	ASM2264794v1	Enterococcus faecium		UAMS_EF57					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-21		6
+GCF_022647945.1	ASM2264794v1	Enterococcus faecium		UAMS_EF57					GCF_022647945.1-RS_2024_06_17	Complete Genome	2022-03-21		6
+GCA_015999405.1	ASM1599940v1	Enterococcus faecium		VRE3389					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-13		4
+GCF_015999405.1	ASM1599940v1	Enterococcus faecium		VRE3389					GCF_015999405.1-RS_2025_02_13	Complete Genome	2020-12-13		4
+GCA_016406605.1	ASM1640660v1	Enterococcus faecium		Dallas 93_2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		7
+GCF_016406605.1	ASM1640660v1	Enterococcus faecium		Dallas 93_2					GCF_016406605.1-RS_2025_02_19	Complete Genome	2020-12-27		7
+GCA_016415445.1	ASM1641544v1	Enterococcus faecium		Dallas 137					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		8
+GCF_016415445.1	ASM1641544v1	Enterococcus faecium		Dallas 137					GCF_016415445.1-RS_2025_02_19	Complete Genome	2020-12-28		8
+GCA_026073625.1	ASM2607362v1	Enterococcus faecium		GK923					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		5
+GCF_026073625.1	ASM2607362v1	Enterococcus faecium		GK923					GCF_026073625.1-RS_2024_12_11	Complete Genome	2022-08-10		5
+GCA_026073115.1	ASM2607311v1	Enterococcus faecium		JHP9					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		7
+GCF_026073115.1	ASM2607311v1	Enterococcus faecium		JHP9					GCF_026073115.1-RS_2024_12_11	Complete Genome	2022-08-10		7
+GCA_017815655.1	ASM1781565v1	Enterococcus faecium		VB12993					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-07		7
+GCF_017815655.1	ASM1781565v1	Enterococcus faecium		VB12993					GCF_017815655.1-RS_2024_04_29	Complete Genome	2021-04-07		7
+GCA_022749455.1	ASM2274945v1	Enterococcus faecium		NY13320					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-29		7
+GCF_022749455.1	ASM2274945v1	Enterococcus faecium		NY13320					GCF_022749455.1-RS_2024_04_11	Complete Genome	2022-03-29		7
+GCA_026073915.1	ASM2607391v1	Enterococcus faecium		GK961					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		5
+GCF_026073915.1	ASM2607391v1	Enterococcus faecium		GK961					GCF_026073915.1-RS_2024_12_11	Complete Genome	2022-08-10		5
+GCA_900639565.1	E8195_hybrid_assembly	Enterococcus faecium					E8195			Complete Genome	2019-01-02		8
+GCF_900639565.1	E8195_hybrid_assembly	Enterococcus faecium					E8195		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		8
+GCA_026073735.1	ASM2607373v1	Enterococcus faecium		GK941					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		6
+GCF_026073735.1	ASM2607373v1	Enterococcus faecium		GK941					GCF_026073735.1-RS_2024_12_11	Complete Genome	2022-08-10		6
+GCA_021228615.1	ASM2122861v1	Enterococcus faecium		NMVRE-001					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-19		6
+GCF_021228615.1	ASM2122861v1	Enterococcus faecium		NMVRE-001					GCF_021228615.1-RS_2025_02_16	Complete Genome	2021-12-19		6
+GCA_900639445.1	E7199_hybrid_assembly	Enterococcus faecium					E7199			Complete Genome	2019-01-02		6
+GCF_900639445.1	E7199_hybrid_assembly	Enterococcus faecium					E7199		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		6
+GCA_016415365.1	ASM1641536v1	Enterococcus faecium		Dallas 124_3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		8
+GCF_016415365.1	ASM1641536v1	Enterococcus faecium		Dallas 124_3					GCF_016415365.1-RS_2025_02_19	Complete Genome	2020-12-28		8
+GCA_016415385.1	ASM1641538v1	Enterococcus faecium		Dallas 124_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		8
+GCF_016415385.1	ASM1641538v1	Enterococcus faecium		Dallas 124_1					GCF_016415385.1-RS_2025_02_19	Complete Genome	2020-12-28		8
+GCA_907163255.1	AUS2001	Enterococcus faecium		AUS2001			AUS2001			Complete Genome	2021-07-30		5
+GCF_907163255.1	AUS2001	Enterococcus faecium		AUS2001			AUS2001		GCF_907163255.1-RS_2024_09_13	Complete Genome	2021-07-30		5
+GCA_005886655.1	ASM588665v1	Enterococcus faecium		UAMSEF_08					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-29		6
+GCF_005886655.1	ASM588665v1	Enterococcus faecium		UAMSEF_08					GCF_005886655.1-RS_2024_06_17	Complete Genome	2019-05-29		6
+GCA_012933075.2	ASM1293307v2	Enterococcus faecium		BP657					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-10		7
+GCF_012933075.2	ASM1293307v2	Enterococcus faecium		BP657					GCF_012933075.2-RS_2024_09_19	Complete Genome	2020-08-10		7
+GCA_005886545.1	ASM588654v1	Enterococcus faecium		UAMSEF_01					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-29		6
+GCF_005886545.1	ASM588654v1	Enterococcus faecium		UAMSEF_01					GCF_005886545.1-RS_2024_06_17	Complete Genome	2019-05-29		6
+GCA_001721905.1	ASM172190v1	Enterococcus faecium		ISMMS_VRE_11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-09-08		7
+GCF_001721905.1	ASM172190v1	Enterococcus faecium		ISMMS_VRE_11					GCF_001721905.1-RS_2024_04_22	Complete Genome	2016-09-08		7
+GCA_038441105.1	ASM3844110v1	Enterococcus faecium		2016C07-254					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-23		9
+GCF_038441105.1	ASM3844110v1	Enterococcus faecium		2016C07-254					GCF_038441105.1-RS_2024_04_25	Complete Genome	2024-04-25		9
+GCA_021713095.1	ASM2171309v1	Enterococcus faecium		UK043					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-29		6
+GCF_021713095.1	ASM2171309v1	Enterococcus faecium		UK043					GCF_021713095.1-RS_2025_03_14	Complete Genome	2022-01-29		6
+GCA_002880635.1	ASM288063v1	Enterococcus faecium		AALTL					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-01-16		3
+GCF_002880635.1	ASM288063v1	Enterococcus faecium		AALTL					GCF_002880635.1-RS_2024_11_29	Complete Genome	2018-01-16		3
+GCA_020736625.1	ASM2073662v1	Enterococcus faecium		SC1762-D					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-11-03		12
+GCF_020736625.1	ASM2073662v1	Enterococcus faecium		SC1762-D					GCF_020736625.1-RS_2024_12_22	Complete Genome	2021-11-03		12
+GCA_020736585.1	ASM2073658v1	Enterococcus faecium		SC1762					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-11-03		12
+GCF_020736585.1	ASM2073658v1	Enterococcus faecium		SC1762					GCF_020736585.1-RS_2024_12_22	Complete Genome	2021-11-03		12
+GCA_027286245.1	ASM2728624v1	Enterococcus faecium		EF0656					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-26		7
+GCF_027286245.1	ASM2728624v1	Enterococcus faecium		EF0656					GCF_027286245.1-RS_2025_02_14	Complete Genome	2022-12-26		7
+GCA_016415345.1	ASM1641534v1	Enterococcus faecium		Dallas 111					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		8
+GCF_016415345.1	ASM1641534v1	Enterococcus faecium		Dallas 111					GCF_016415345.1-RS_2025_02_19	Complete Genome	2020-12-28		8
+GCA_012933165.2	ASM1293316v2	Enterococcus faecium		A7214					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-09		8
+GCF_012933165.2	ASM1293316v2	Enterococcus faecium		A7214					GCF_012933165.2-RS_2024_10_13	Complete Genome	2020-08-09		8
+GCA_001953235.1	ASM195323v1	Enterococcus faecium		ISMMS_VRE_12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-01-17		5
+GCF_001953235.1	ASM195323v1	Enterococcus faecium		ISMMS_VRE_12					GCF_001953235.1-RS_2024_04_03	Complete Genome	2017-01-17		5
+GCA_900639355.1	E7025_hybrid_assembly	Enterococcus faecium					E7025			Complete Genome	2019-01-02		9
+GCF_900639355.1	E7025_hybrid_assembly	Enterococcus faecium					E7025		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		9
+GCA_005576735.1	ASM557673v1	Enterococcus faecium		VB3240					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-22		6
+GCF_005576735.1	ASM557673v1	Enterococcus faecium		VB3240					GCF_005576735.1-RS_2024_07_24	Complete Genome	2019-05-22		6
+GCA_002024245.1	ASM202424v1	Enterococcus faecium					2014-VREF-114			Complete Genome	2017-03-09		7
+GCF_002024245.1	ASM202424v1	Enterococcus faecium					2014-VREF-114		GCF_002024245.1-RS_2025_01_13	Complete Genome	2017-03-09		7
+GCA_900639365.1	E7171_hybrid_assembly	Enterococcus faecium					E7171			Complete Genome	2019-01-02		6
+GCF_900639365.1	E7171_hybrid_assembly	Enterococcus faecium					E7171		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		6
+GCA_025998395.1	ASM2599839v1	Enterococcus faecium		NUITM-VRE1					Annotation submitted by AMR Research Center, National Institute of Infectious Diseases	Complete Genome	2022-09-10		8
+GCF_025998395.1	ASM2599839v1	Enterococcus faecium		NUITM-VRE1					GCF_025998395.1-RS_2024_11_30	Complete Genome	2022-09-10		8
+GCA_016415565.1	ASM1641556v1	Enterococcus faecium		Dallas 158					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		6
+GCF_016415565.1	ASM1641556v1	Enterococcus faecium		Dallas 158					GCF_016415565.1-RS_2025_02_19	Complete Genome	2020-12-28		6
+GCA_009938285.1	ASM993828v1	Enterococcus faecium		KUHS13					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2020-01-22		4
+GCF_009938285.1	ASM993828v1	Enterococcus faecium		KUHS13					GCF_009938285.1-RS_2025_02_13	Complete Genome	2020-01-22		4
+GCA_001953255.1	ASM195325v1	Enterococcus faecium		ISMMS_VRE_9					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-01-17		5
+GCF_001953255.1	ASM195325v1	Enterococcus faecium		ISMMS_VRE_9					GCF_001953255.1-RS_2024_04_04	Complete Genome	2017-01-17		5
+GCA_038441115.1	ASM3844111v1	Enterococcus faecium		2016S09-053					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-23		7
+GCF_038441115.1	ASM3844111v1	Enterococcus faecium		2016S09-053					GCF_038441115.1-RS_2024_04_24	Complete Genome	2024-04-25		7
+GCA_016415545.1	ASM1641554v1	Enterococcus faecium		Dallas 154_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-28		6
+GCF_016415545.1	ASM1641554v1	Enterococcus faecium		Dallas 154_1					GCF_016415545.1-RS_2025_02_19	Complete Genome	2020-12-28		6
+GCA_012933295.2	ASM1293329v2	Enterococcus faecium		A15023					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-10		6
+GCF_012933295.2	ASM1293329v2	Enterococcus faecium		A15023					GCF_012933295.2-RS_2024_09_19	Complete Genome	2020-08-10		6
+GCA_015476295.1	ASM1547629v1	Enterococcus faecium		VRE3363					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-11-15		7
+GCF_015476295.1	ASM1547629v1	Enterococcus faecium		VRE3363					GCF_015476295.1-RS_2025_01_10	Complete Genome	2020-11-15		7
+GCA_022699225.1	ASM2269922v1	Enterococcus faecium		NY2032					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-27		6
+GCF_022699225.1	ASM2269922v1	Enterococcus faecium		NY2032					GCF_022699225.1-RS_2024_04_10	Complete Genome	2022-03-27		6
+GCA_017815695.1	ASM1781569v1	Enterococcus faecium		VB976					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-07		10
+GCF_017815695.1	ASM1781569v1	Enterococcus faecium		VB976					GCF_017815695.1-RS_2024_04_29	Complete Genome	2021-04-07		10
+GCA_018219325.1	ASM1821932v1	Enterococcus faecium		PR01996-12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-30		8
+GCF_018219325.1	ASM1821932v1	Enterococcus faecium		PR01996-12					GCF_018219325.1-RS_2024_04_20	Complete Genome	2021-04-30		8
+GCA_012933055.2	ASM1293305v2	Enterococcus faecium		BP3378					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-10		13
+GCF_012933055.2	ASM1293305v2	Enterococcus faecium		BP3378					GCF_012933055.2-RS_2024_09_19	Complete Genome	2020-08-10		13
+GCA_014874615.1	ASM1487461v1	Enterococcus faecium		VB3338					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-10-10		13
+GCF_014874615.1	ASM1487461v1	Enterococcus faecium		VB3338					GCF_014874615.1-RS_2024_11_30	Complete Genome	2020-10-10		13
+GCA_017898025.1	ASM1789802v1	Enterococcus faecium		VB3378					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-11		13
+GCF_017898025.1	ASM1789802v1	Enterococcus faecium		VB3378					GCF_017898025.1-RS_2024_05_14	Complete Genome	2021-04-11		13
+GCA_900639515.1	E7654_hybrid_assembly	Enterococcus faecium					E7654			Complete Genome	2019-01-02		7
+GCF_900639515.1	E7654_hybrid_assembly	Enterococcus faecium					E7654		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		7
+GCA_001635875.1	ASM163587v1	Enterococcus faecium		E39					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-05-02		6
+GCF_001635875.1	ASM163587v1	Enterococcus faecium		E39					GCF_001635875.1-RS_2025_01_27	Complete Genome	2016-05-02		6
+GCA_046119195.1	ASM4611919v1	Enterococcus faecium		CCP466						Complete Genome	2024-12-17		5
+GCF_046119195.1	ASM4611919v1	Enterococcus faecium		CCP466					GCF_046119195.1-RS_2024_12_18	Complete Genome	2024-12-18		5
+GCA_012933265.2	ASM1293326v2	Enterococcus faecium		A3895					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-09		12
+GCF_012933265.2	ASM1293326v2	Enterococcus faecium		A3895					GCF_012933265.2-RS_2024_11_19	Complete Genome	2020-08-09		12
+GCA_017815675.1	ASM1781567v1	Enterococcus faecium		VB3895					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-07		12
+GCF_017815675.1	ASM1781567v1	Enterococcus faecium		VB3895					GCF_017815675.1-RS_2024_04_29	Complete Genome	2021-04-07		12
+GCA_045277925.1	ASM4527792v1	Enterococcus faecium		E4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		5
+GCF_045277925.1	ASM4527792v1	Enterococcus faecium		E4					GCF_045277925.1-RS_2024_11_26	Complete Genome	2024-11-26		5
+GCA_012933345.2	ASM1293334v2	Enterococcus faecium		A10290					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-10		9
+GCF_012933345.2	ASM1293334v2	Enterococcus faecium		A10290					GCF_012933345.2-RS_2024_09_19	Complete Genome	2020-08-10		9
+GCA_002848385.1	ASM284838v1	Enterococcus faecium		SC4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-12-28		3
+GCF_002848385.1	ASM284838v1	Enterococcus faecium		SC4					GCF_002848385.1-RS_2024_11_29	Complete Genome	2017-12-28		3
+GCA_023204975.1	ASM2320497v1	Enterococcus faecium		UCH5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-02		8
+GCF_023204975.1	ASM2320497v1	Enterococcus faecium		UCH5					GCF_023204975.1-RS_2024_05_14	Complete Genome	2022-05-02		8
+GCA_023375425.1	ASM2337542v1	Enterococcus faecium		642					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-16		3
+GCF_023375425.1	ASM2337542v1	Enterococcus faecium		642					GCF_023375425.1-RS_2024_05_21	Complete Genome	2022-05-16		3
+GCA_900044005.1	ASM90004400v1	Enterococcus faecium					EFE11651		Annotation submitted by Institute of Biotechnology, Univerity of Helsinki	Complete Genome	2016-08-03		4
+GCF_900044005.1	ASM90004400v1	Enterococcus faecium					EFE11651		GCF_900044005.1-RS_2025_02_12	Complete Genome	2016-08-03		4
+GCA_006575625.1	ASM657562v1	Enterococcus faecium		515						Complete Genome	2019-07-04		5
+GCF_006575625.1	ASM657562v1	Enterococcus faecium		515					GCF_006575625.1-RS_2024_09_11	Complete Genome	2019-07-04		5
+GCA_001750885.1	ASM175088v1	Enterococcus faecium		E745					Annotation submitted by UMC Utrecht	Complete Genome	2016-10-03		7
+GCF_001750885.1	ASM175088v1	Enterococcus faecium		E745					GCF_001750885.1-RS_2025_01_30	Complete Genome	2016-10-03		7
+GCA_016406485.1	ASM1640648v1	Enterococcus faecium		Dallas 16_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-27		8
+GCF_016406485.1	ASM1640648v1	Enterococcus faecium		Dallas 16_1					GCF_016406485.1-RS_2025_02_19	Complete Genome	2020-12-27		8
+GCA_037013415.1	ASM3701341v1	Enterococcus faecium		SRR12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-05		2
+GCF_037013415.1	ASM3701341v1	Enterococcus faecium		SRR12					GCF_037013415.1-RS_2024_04_05	Complete Genome	2024-04-05		2
+GCA_023658035.1	ASM2365803v1	Enterococcus faecium		ef332					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-07		5
+GCF_023658035.1	ASM2365803v1	Enterococcus faecium		ef332					GCF_023658035.1-RS_2024_06_11	Complete Genome	2022-06-07		5
+GCA_046119245.1	ASM4611924v1	Enterococcus faecium		CCP461						Complete Genome	2024-12-17		6
+GCF_046119245.1	ASM4611924v1	Enterococcus faecium		CCP461					GCF_046119245.1-RS_2024_12_18	Complete Genome	2024-12-18		6
+GCA_040367385.1	ASM4036738v1	Enterococcus faecium		JARB-OU2402					Annotation submitted by Contact:Takaya Segawa National Institute of Infectious Diseases, Antimicrobial Resistance Research Center; 4-2-1, Higashimurayama, Tokyo 189-0002, Japan	Complete Genome	2024-03-14		6
+GCF_040367385.1	ASM4036738v1	Enterococcus faecium		JARB-OU2402					GCF_040367385.1-RS_2024_06_28	Complete Genome	2024-06-28		6
+GCA_040372185.1	ASM4037218v1	Enterococcus faecium		JARB-OU2352					Annotation submitted by Contact:Takaya Segawa National Institute of Infectious Diseases, Antimicrobial Resistance Research Center; 4-2-1, Higashimurayama, Tokyo 189-0002, Japan	Complete Genome	2024-03-14		6
+GCF_040372185.1	ASM4037218v1	Enterococcus faecium		JARB-OU2352					GCF_040372185.1-RS_2024_06_28	Complete Genome	2024-06-28		6
+GCA_045923915.1	C1151	Enterococcus faecium		C1151						Complete Genome	2024-12-10		6
+GCF_045923915.1	C1151	Enterococcus faecium		C1151					GCF_045923915.1-RS_2024_12_11	Complete Genome	2024-12-12		6
+GCA_900639525.1	E7663_hybrid_assembly	Enterococcus faecium					E7663			Complete Genome	2019-01-02		7
+GCF_900639525.1	E7663_hybrid_assembly	Enterococcus faecium					E7663		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		7
+GCA_040369085.1	ASM4036908v1	Enterococcus faecium		JARB-OU2377					Annotation submitted by Contact:Takaya Segawa National Institute of Infectious Diseases, Antimicrobial Resistance Research Center; 4-2-1, Higashimurayama, Tokyo 189-0002, Japan	Complete Genome	2024-03-14		6
+GCF_040369085.1	ASM4036908v1	Enterococcus faecium		JARB-OU2377					GCF_040369085.1-RS_2024_06_28	Complete Genome	2024-06-28		6
+GCA_900638825.1	E4438_hybrid_assembly	Enterococcus faecium					E4438			Complete Genome	2018-12-21		6
+GCF_900638825.1	E4438_hybrid_assembly	Enterococcus faecium					E4438		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-21		6
+GCA_002442955.1	ASM244295v1	Enterococcus faecium		A_020709_82						Complete Genome	2017-10-04		5
+GCF_002442955.1	ASM244295v1	Enterococcus faecium		A_020709_82					GCF_002442955.1-RS_2025_03_07	Complete Genome	2017-10-04		5
+GCA_002334625.1	ASM233462v1	Enterococcus faecium		K60-39					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-09-21		5
+GCF_002334625.1	ASM233462v1	Enterococcus faecium		K60-39					GCF_002334625.1-RS_2025_02_16	Complete Genome	2017-09-21		5
+GCA_010120755.1	ASM1012075v1	Enterococcus faecium		ZY2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-02-03		2
+GCF_010120755.1	ASM1012075v1	Enterococcus faecium		ZY2					GCF_010120755.1-RS_2024_04_20	Complete Genome	2020-02-03		2
+GCA_009938075.1	ASM993807v1	Enterococcus faecium		ZY11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-01-28		1
+GCF_009938075.1	ASM993807v1	Enterococcus faecium		ZY11					GCF_009938075.1-RS_2024_06_30	Complete Genome	2020-01-28		1
+GCA_003020705.1	ASM302070v1	Enterococcus faecium		AUSMDU00004055						Complete Genome	2018-03-27		6
+GCF_003020705.1	ASM302070v1	Enterococcus faecium		AUSMDU00004055					GCF_003020705.1-RS_2024_11_30	Complete Genome	2018-03-27		6
+GCA_012933245.2	ASM1293324v2	Enterococcus faecium		A4694					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-09		8
+GCF_012933245.2	ASM1293324v2	Enterococcus faecium		A4694					GCF_012933245.2-RS_2024_10_13	Complete Genome	2020-08-09		8
+GCA_900638805.1	E4402_hybrid_assembly	Enterococcus faecium					E4402			Complete Genome	2018-12-21		5
+GCF_900638805.1	E4402_hybrid_assembly	Enterococcus faecium					E4402		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-21		5
+GCA_021172105.3	ASM2117210v3	Enterococcus faecium		V13-21-E11-012-001					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-07		7
+GCF_021172105.3	ASM2117210v3	Enterococcus faecium		V13-21-E11-012-001					GCF_021172105.3-RS_2024_04_08	Complete Genome	2022-03-07		7
+GCA_020221735.2	ASM2022173v2	Enterococcus faecium		4995/20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-10-04		7
+GCF_020221735.2	ASM2022173v2	Enterococcus faecium		4995/20					GCF_020221735.2-RS_2024_08_19	Complete Genome	2021-10-04		7
+GCA_900639415.1	E6988_hybrid_assembly	Enterococcus faecium					E6988			Complete Genome	2019-01-02		11
+GCF_900639415.1	E6988_hybrid_assembly	Enterococcus faecium					E6988		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		11
+GCA_045782695.1	ASM4578269v1	Enterococcus faecium		EF					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-12-06		2
+GCF_045782695.1	ASM4578269v1	Enterococcus faecium		EF					GCF_045782695.1-RS_2024_12_07	Complete Genome	2024-12-07		2
+GCA_015377765.1	ASM1537776v1	Enterococcus faecium		TK-P5D					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-11-12		2
+GCF_015377765.1	ASM1537776v1	Enterococcus faecium		TK-P5D					GCF_015377765.1-RS_2025_01_06	Complete Genome	2020-11-12		2
+GCA_020162155.1	ASM2016215v1	Enterococcus faecium					V1225		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-09-28		8
+GCF_020162155.1	ASM2016215v1	Enterococcus faecium					V1225		GCF_020162155.1-RS_2024_11_19	Complete Genome	2021-09-28		8
+GCA_018517045.1	ASM1851704v1	Enterococcus faecium		17-508					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-26		3
+GCF_018517045.1	ASM1851704v1	Enterococcus faecium		17-508					GCF_018517045.1-RS_2024_08_17	Complete Genome	2021-05-26		3
+GCA_028335585.1	ASM2833558v1	Enterococcus faecium		K70-1a					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		3
+GCF_028335585.1	ASM2833558v1	Enterococcus faecium		K70-1a					GCF_028335585.1-RS_2025_03_01	Complete Genome	2023-01-31		3
+GCA_018517105.1	ASM1851710v1	Enterococcus faecium		16-021					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-26		7
+GCF_018517105.1	ASM1851710v1	Enterococcus faecium		16-021					GCF_018517105.1-RS_2024_08_17	Complete Genome	2021-05-26		7
+GCA_006007925.1	ASM600792v1	Enterococcus faecium		VRE1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-06-05		5
+GCF_006007925.1	ASM600792v1	Enterococcus faecium		VRE1					GCF_006007925.1-RS_2024_07_24	Complete Genome	2019-06-05		5
+GCA_020162175.1	ASM2016217v1	Enterococcus faecium					V1164		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-09-28		10
+GCF_020162175.1	ASM2016217v1	Enterococcus faecium					V1164		GCF_020162175.1-RS_2024_11_19	Complete Genome	2021-09-28		10
+GCA_012932975.2	ASM1293297v2	Enterococcus faecium		BA17124					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-10		9
+GCF_012932975.2	ASM1293297v2	Enterococcus faecium		BA17124					GCF_012932975.2-RS_2024_09_19	Complete Genome	2020-08-10		9
+GCA_900639335.1	E7067_hybrid_assembly	Enterococcus faecium					E7067			Complete Genome	2019-01-02		8
+GCF_900639335.1	E7067_hybrid_assembly	Enterococcus faecium					E7067		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		8
+GCA_012932985.2	ASM1293298v2	Enterococcus faecium		BP5067					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-10		10
+GCF_012932985.2	ASM1293298v2	Enterococcus faecium		BP5067					GCF_012932985.2-RS_2024_09_19	Complete Genome	2020-08-10		10
+GCA_037019775.1	ASM3701977v1	Enterococcus faecium		SRR12-v1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-05		2
+GCF_037019775.1	ASM3701977v1	Enterococcus faecium		SRR12-v1					GCF_037019775.1-RS_2024_04_05	Complete Genome	2024-04-05		2
+GCA_021899455.1	ASM2189945v1	Enterococcus faecium		UK040					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-02-03		5
+GCF_021899455.1	ASM2189945v1	Enterococcus faecium		UK040					GCF_021899455.1-RS_2025_03_17	Complete Genome	2022-02-03		5
+GCA_017603725.1	ASM1760372v1	Enterococcus faecium		VB13828					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-03-29		12
+GCF_017603725.1	ASM1760372v1	Enterococcus faecium		VB13828					GCF_017603725.1-RS_2024_04_22	Complete Genome	2021-03-29		12
+GCA_900639345.1	E6055_hybrid_assembly	Enterococcus faecium					E6055			Complete Genome	2019-01-02		6
+GCF_900639345.1	E6055_hybrid_assembly	Enterococcus faecium					E6055		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		6
+GCA_042134665.1	ASM4213466v1	Enterococcus faecium		F11.1G					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-09-21		3
+GCF_042134665.1	ASM4213466v1	Enterococcus faecium		F11.1G					GCF_042134665.1-RS_2024_09_22	Complete Genome	2024-09-22		3
+GCA_012933285.2	ASM1293328v2	Enterococcus faecium		A11051					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-08-10		8
+GCF_012933285.2	ASM1293328v2	Enterococcus faecium		A11051					GCF_012933285.2-RS_2024_09_19	Complete Genome	2020-08-10		8
+GCA_005952885.1	ASM595288v1	Enterococcus faecium		HOU503					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-06-04		6
+GCF_005952885.1	ASM595288v1	Enterococcus faecium		HOU503					GCF_005952885.1-RS_2024_07_24	Complete Genome	2019-06-04		6
+GCA_023299725.1	ASM2329972v1	Enterococcus faecium		AT45b					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-10		5
+GCF_023299725.1	ASM2329972v1	Enterococcus faecium		AT45b					GCF_023299725.1-RS_2024_05_19	Complete Genome	2022-05-10		5
+GCA_900639455.1	E7237_hybrid_assembly	Enterococcus faecium					E7237			Complete Genome	2019-01-02		4
+GCF_900639455.1	E7237_hybrid_assembly	Enterococcus faecium					E7237		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		4
+GCA_900639405.1	E4457_hybrid_assembly	Enterococcus faecium					E4457			Complete Genome	2019-01-02		12
+GCF_900639405.1	E4457_hybrid_assembly	Enterococcus faecium					E4457		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		12
+GCA_900639725.1	E8423_hybrid_assembly	Enterococcus faecium					E8423			Complete Genome	2019-01-02		3
+GCF_900639725.1	E8423_hybrid_assembly	Enterococcus faecium					E8423		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		3
+GCA_028891525.1	ASM2889152v1	Enterococcus faecium		W6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-03-01		4
+GCF_028891525.1	ASM2889152v1	Enterococcus faecium		W6					GCF_028891525.1-RS_2024_04_03	Complete Genome	2023-03-01		4
+GCA_004103475.1	ASM410347v1	Enterococcus faecium		SRCM103470					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-23		3
+GCF_004103475.1	ASM410347v1	Enterococcus faecium		SRCM103470					GCF_004103475.1-RS_2024_04_03	Complete Genome	2019-01-23		3
+GCA_046119215.1	ASM4611921v1	Enterococcus faecium		CCP464						Complete Genome	2024-12-17		6
+GCF_046119215.1	ASM4611921v1	Enterococcus faecium		CCP464					GCF_046119215.1-RS_2024_12_18	Complete Genome	2024-12-18		6
+GCA_030406065.1	ASM3040606v1	Enterococcus faecium		AK_C_05					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-04		2
+GCF_030406065.1	ASM3040606v1	Enterococcus faecium		AK_C_05					GCF_030406065.1-RS_2024_07_05	Complete Genome	2023-07-04		2
+GCA_046119225.1	ASM4611922v1	Enterococcus faecium		CCP463						Complete Genome	2024-12-17		7
+GCF_046119225.1	ASM4611922v1	Enterococcus faecium		CCP463					GCF_046119225.1-RS_2024_12_18	Complete Genome	2024-12-18		7
+GCA_900635415.1	E6043_hybrid_assembly	Enterococcus faecium					E6043			Complete Genome	2018-12-19		9
+GCF_900635415.1	E6043_hybrid_assembly	Enterococcus faecium					E6043		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-19		9
+GCA_046119235.1	ASM4611923v1	Enterococcus faecium		CCP462						Complete Genome	2024-12-17		6
+GCF_046119235.1	ASM4611923v1	Enterococcus faecium		CCP462					GCF_046119235.1-RS_2024_12_18	Complete Genome	2024-12-18		6
+GCA_001412695.1	ASM141269v1	Enterococcus faecium		UW7606x64/3 TC1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-10-26		2
+GCF_001412695.1	ASM141269v1	Enterococcus faecium		UW7606x64/3 TC1					GCF_001412695.1-RS_2024_04_20	Complete Genome	2015-10-26		2
+GCA_042606975.1	NPLwgs_01	Enterococcus faecium		NPLps07					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-15		2
+GCF_042606975.1	NPLwgs_01	Enterococcus faecium		NPLps07					GCF_042606975.1-RS_2024_10_04	Complete Genome	2024-10-11		2
+GCA_013201055.1	ASM1320105v1	Enterococcus faecium		FS 86					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-05-31		1
+GCF_013201055.1	ASM1320105v1	Enterococcus faecium		FS 86					GCF_013201055.1-RS_2025_02_08	Complete Genome	2020-05-31		1
+GCA_024665675.1	ASM2466567v1	Enterococcus faecium		ENCfa-68					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-15		2
+GCF_024665675.1	ASM2466567v1	Enterococcus faecium		ENCfa-68					GCF_024665675.1-RS_2024_08_31	Complete Genome	2022-08-15		2
+GCA_028335525.1	ASM2833552v1	Enterococcus faecium		K162-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		4
+GCF_028335525.1	ASM2833552v1	Enterococcus faecium		K162-1					GCF_028335525.1-RS_2025_03_03	Complete Genome	2023-01-31		4
+GCA_046119205.1	ASM4611920v1	Enterococcus faecium		CCP465						Complete Genome	2024-12-17		6
+GCF_046119205.1	ASM4611920v1	Enterococcus faecium		CCP465					GCF_046119205.1-RS_2024_12_18	Complete Genome	2024-12-18		6
+GCA_011745645.1	ASM1174564v1	Enterococcus faecium		DT1-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-25		1
+GCF_011745645.1	ASM1174564v1	Enterococcus faecium		DT1-1					GCF_011745645.1-RS_2024_07_23	Complete Genome	2020-03-25		1
+GCA_003269465.1	ASM326946v1	Enterococcus faecium		BM4105-RF					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-06-28		1
+GCF_003269465.1	ASM326946v1	Enterococcus faecium		BM4105-RF					GCF_003269465.1-RS_2024_04_21	Complete Genome	2018-06-28		1
+GCA_900639555.1	E8172_hybrid_assembly	Enterococcus faecium					E8172			Complete Genome	2019-01-02		12
+GCF_900639555.1	E8172_hybrid_assembly	Enterococcus faecium					E8172		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		12
+GCA_900639425.1	E7098_hybrid_assembly	Enterococcus faecium					E7098			Complete Genome	2019-01-02		4
+GCF_900639425.1	E7098_hybrid_assembly	Enterococcus faecium					E7098		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		4
+GCA_900638785.1	E1774_hybrid_assembly	Enterococcus faecium					E1774			Complete Genome	2018-12-21		4
+GCF_900638785.1	E1774_hybrid_assembly	Enterococcus faecium					E1774		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-21		4
+GCA_900639385.1	E7040_hybrid_assembly	Enterococcus faecium					E7040			Complete Genome	2019-01-02		7
+GCF_900639385.1	E7040_hybrid_assembly	Enterococcus faecium					E7040		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		7
+GCA_007923965.2	ASM792396v2	Enterococcus faecium		SDGJQ5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-05-23		2
+GCF_007923965.2	ASM792396v2	Enterococcus faecium		SDGJQ5					GCF_007923965.2-RS_2024_05_23	Complete Genome	2023-05-23		2
+GCA_003408995.2	KresVRE0005	Enterococcus faecium		KRESVRE0005					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-03-05		14
+GCF_003408995.2	KresVRE0005	Enterococcus faecium		KRESVRE0005					GCF_003408995.2-RS_2025_03_06	Complete Genome	2025-03-07		14
+GCA_019356355.1	ASM1935635v1	Enterococcus faecium		7150					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-07-27		3
+GCF_019356355.1	ASM1935635v1	Enterococcus faecium		7150					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-07-27		3
+GCA_028335265.1	ASM2833526v1	Enterococcus faecium		R186-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		3
+GCF_028335265.1	ASM2833526v1	Enterococcus faecium		R186-2					GCF_028335265.1-RS_2025_03_01	Complete Genome	2023-01-31		3
+GCA_006337045.1	ASM633704v1	Enterococcus faecium		DB-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-06-13		4
+GCF_006337045.1	ASM633704v1	Enterococcus faecium		DB-1					GCF_006337045.1-RS_2024_08_26	Complete Genome	2019-06-13		4
+GCA_006280355.1	ASM628035v1	Enterococcus faecium		F17E0263					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-06-12		3
+GCF_006280355.1	ASM628035v1	Enterococcus faecium		F17E0263					GCF_006280355.1-RS_2024_08_26	Complete Genome	2019-06-12		3
+GCA_028335625.1	ASM2833562v1	Enterococcus faecium		K80-15b					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		4
+GCF_028335625.1	ASM2833562v1	Enterococcus faecium		K80-15b					GCF_028335625.1-RS_2025_03_01	Complete Genome	2023-01-31		4
+GCA_018517185.1	ASM1851718v1	Enterococcus faecium		18-042					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-26		3
+GCF_018517185.1	ASM1851718v1	Enterococcus faecium		18-042					GCF_018517185.1-RS_2024_08_17	Complete Genome	2021-05-26		3
+GCA_018516925.1	ASM1851692v1	Enterococcus faecium		18-276					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-26		10
+GCF_018516925.1	ASM1851692v1	Enterococcus faecium		18-276					GCF_018516925.1-RS_2024_08_17	Complete Genome	2021-05-26		10
+GCA_006351785.1	ASM635178v1	Enterococcus faecium		FB-1						Complete Genome	2019-06-16		2
+GCF_006351785.1	ASM635178v1	Enterococcus faecium		FB-1					GCF_006351785.1-RS_2024_08_30	Complete Genome	2019-06-16		2
+GCA_900639585.1	E7948_hybrid_assembly	Enterococcus faecium					E7948			Complete Genome	2019-01-02		7
+GCF_900639585.1	E7948_hybrid_assembly	Enterococcus faecium					E7948		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		7
+GCA_023299745.1	ASM2329974v1	Enterococcus faecium		AT44					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-10		3
+GCF_023299745.1	ASM2329974v1	Enterococcus faecium		AT44					GCF_023299745.1-RS_2024_05_19	Complete Genome	2022-05-10		3
+GCA_900639745.1	E4456_hybrid_assembly	Enterococcus faecium					E4456			Complete Genome	2019-01-02		6
+GCF_900639745.1	E4456_hybrid_assembly	Enterococcus faecium					E4456		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		6
+GCA_900639655.1	E8691_hybrid_assembly	Enterococcus faecium					E8691			Complete Genome	2019-01-02		8
+GCF_900639655.1	E8691_hybrid_assembly	Enterococcus faecium					E8691		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		8
+GCA_028335565.1	ASM2833556v1	Enterococcus faecium		K75-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		3
+GCF_028335565.1	ASM2833556v1	Enterococcus faecium		K75-1					GCF_028335565.1-RS_2025_03_03	Complete Genome	2023-01-31		3
+GCA_007923945.2	ASM792394v2	Enterococcus faecium		GZ8					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-05-23		2
+GCF_007923945.2	ASM792394v2	Enterococcus faecium		GZ8					GCF_007923945.2-RS_2024_05_23	Complete Genome	2023-05-23		2
+GCA_028335605.1	ASM2833560v1	Enterococcus faecium		K189-3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		3
+GCF_028335605.1	ASM2833560v1	Enterococcus faecium		K189-3					GCF_028335605.1-RS_2025_03_03	Complete Genome	2023-01-31		3
+GCA_025913595.1	ASM2591359v1	Enterococcus faecium		TF51-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-10-31		3
+GCF_025913595.1	ASM2591359v1	Enterococcus faecium		TF51-2					GCF_025913595.1-RS_2024_12_02	Complete Genome	2022-10-31		3
+GCA_012045365.1	ASM1204536v1	Enterococcus faecium		BIOPOP-3 ALE					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-04-06		2
+GCF_012045365.1	ASM1204536v1	Enterococcus faecium		BIOPOP-3 ALE					GCF_012045365.1-RS_2024_04_29	Complete Genome	2020-04-06		2
+GCA_012045505.1	ASM1204550v1	Enterococcus faecium		BIOPOP-3 WT					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-04-06		2
+GCF_012045505.1	ASM1204550v1	Enterococcus faecium		BIOPOP-3 WT					GCF_012045505.1-RS_2024_04_29	Complete Genome	2020-04-06		2
+GCA_018517065.1	ASM1851706v1	Enterococcus faecium		17-318					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-26		3
+GCF_018517065.1	ASM1851706v1	Enterococcus faecium		17-318					GCF_018517065.1-RS_2024_08_17	Complete Genome	2021-05-26		3
+GCA_002831505.1	ASM283150v1	Enterococcus faecium		LS170308					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-12-10		2
+GCF_002831505.1	ASM283150v1	Enterococcus faecium		LS170308					GCF_002831505.1-RS_2025_02_18	Complete Genome	2017-12-10		2
+GCA_004015145.1	ASM401514v1	Enterococcus faecium		CBA7134					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-14		3
+GCF_004015145.1	ASM401514v1	Enterococcus faecium		CBA7134					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-14		3
+GCA_028335465.1	ASM2833546v1	Enterococcus faecium		K69-1a					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		5
+GCF_028335465.1	ASM2833546v1	Enterococcus faecium		K69-1a					GCF_028335465.1-RS_2025_03_01	Complete Genome	2023-01-31		5
+GCA_023375445.1	ASM2337544v1	Enterococcus faecium		237					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-16		3
+GCF_023375445.1	ASM2337544v1	Enterococcus faecium		237					GCF_023375445.1-RS_2024_05_21	Complete Genome	2022-05-16		3
+GCA_009036045.1	ASM903604v1	Enterococcus faecium		LAC7.2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-10-16		3
+GCF_009036045.1	ASM903604v1	Enterococcus faecium		LAC7.2					GCF_009036045.1-RS_2024_04_29	Complete Genome	2019-10-16		3
+GCA_023375225.1	ASM2337522v1	Enterococcus faecium		S39-7a					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-16		3
+GCF_023375225.1	ASM2337522v1	Enterococcus faecium		S39-7a					GCF_023375225.1-RS_2024_05_21	Complete Genome	2022-05-16		3
+GCA_034644175.1	ASM3464417v1	Enterococcus faecium		HRH41					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-12-26		2
+GCF_034644175.1	ASM3464417v1	Enterococcus faecium		HRH41					GCF_034644175.1-RS_2025_01_03	Complete Genome	2023-12-26		2
+GCA_006337145.1	ASM633714v1	Enterococcus faecium		HB-1						Complete Genome	2019-06-13		2
+GCF_006337145.1	ASM633714v1	Enterococcus faecium		HB-1					GCF_006337145.1-RS_2024_08_26	Complete Genome	2019-06-13		2
+GCA_028335485.1	ASM2833548v1	Enterococcus faecium		K188-5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		4
+GCF_028335485.1	ASM2833548v1	Enterococcus faecium		K188-5					GCF_028335485.1-RS_2025_03_03	Complete Genome	2023-01-31		4
+GCA_028335225.1	ASM2833522v1	Enterococcus faecium		K191-3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		4
+GCF_028335225.1	ASM2833522v1	Enterococcus faecium		K191-3					GCF_028335225.1-RS_2025_03_03	Complete Genome	2023-01-31		4
+GCA_018219285.1	ASM1821928v1	Enterococcus faecium		PR05720-3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-30		11
+GCF_018219285.1	ASM1821928v1	Enterococcus faecium		PR05720-3					GCF_018219285.1-RS_2024_04_22	Complete Genome	2021-04-30		11
+GCA_030064735.1	ASM3006473v1	Enterococcus faecium		XJ78NG					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-05-23		3
+GCF_030064735.1	ASM3006473v1	Enterococcus faecium		XJ78NG					GCF_030064735.1-RS_2024_05_23	Complete Genome	2023-05-23		3
+GCA_019175425.1	ASM1917542v1	Enterococcus faecium		F88					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-07-08		3
+GCF_019175425.1	ASM1917542v1	Enterococcus faecium		F88					GCF_019175425.1-RS_2024_08_09	Complete Genome	2021-07-08		3
+GCA_025800645.1	ASM2580064v1	Enterococcus faecium		IC25					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-10-23	JAOXXZ01	3
+GCF_025800645.1	ASM2580064v1	Enterococcus faecium		IC25					GCF_025800645.1-RS_2024_07_18	Complete Genome	2022-10-23	JAOXXZ01	3
+GCA_028335205.1	ASM2833520v1	Enterococcus faecium		K195-6b					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		3
+GCF_028335205.1	ASM2833520v1	Enterococcus faecium		K195-6b					GCF_028335205.1-RS_2025_03_03	Complete Genome	2023-01-31		3
+GCA_023299325.1	ASM2329932v1	Enterococcus faecium		AT47b					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-10		3
+GCF_023299325.1	ASM2329932v1	Enterococcus faecium		AT47b					GCF_023299325.1-RS_2024_05_19	Complete Genome	2022-05-10		3
+GCA_019175465.1	ASM1917546v1	Enterococcus faecium		F179					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-07-08		4
+GCF_019175465.1	ASM1917546v1	Enterococcus faecium		F179					GCF_019175465.1-RS_2024_08_10	Complete Genome	2021-07-08		4
+GCA_019175525.1	ASM1917552v1	Enterococcus faecium		AVS0243					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-07-08		3
+GCF_019175525.1	ASM1917552v1	Enterococcus faecium		AVS0243					GCF_019175525.1-RS_2024_08_10	Complete Genome	2021-07-08		3
+GCA_001587115.1	ASM158711v1	Enterococcus faecium		UW8175					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-03-11		4
+GCF_001587115.1	ASM158711v1	Enterococcus faecium		UW8175					GCF_001587115.1-RS_2024_12_17	Complete Genome	2016-03-11		4
+GCA_005166365.1	ASM516636v1	Enterococcus faecium		NM213					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-06		6
+GCF_005166365.1	ASM516636v1	Enterococcus faecium		NM213					GCF_005166365.1-RS_2024_07_24	Complete Genome	2019-05-06		6
+GCA_023299805.1	ASM2329980v1	Enterococcus faecium		AT02					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-10		5
+GCF_023299805.1	ASM2329980v1	Enterococcus faecium		AT02					GCF_023299805.1-RS_2024_05_19	Complete Genome	2022-05-10		5
+GCA_004332055.1	ASM433205v1	Enterococcus faecium		FSIS1608820						Complete Genome	2019-03-07		2
+GCF_004332055.1	ASM433205v1	Enterococcus faecium		FSIS1608820					GCF_004332055.1-RS_2024_11_19	Complete Genome	2019-03-07		2
+GCA_003574925.1	ASM357492v1	Enterococcus faecium		HY07					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-09-19		3
+GCF_003574925.1	ASM357492v1	Enterococcus faecium		HY07					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-09-19		3
+GCA_900639635.1	E8927_hybrid_assembly	Enterococcus faecium					E8927			Complete Genome	2019-01-02		7
+GCF_900639635.1	E8927_hybrid_assembly	Enterococcus faecium					E8927		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		7
+GCA_004101385.1	ASM410138v1	Enterococcus faecium		SRCM103341					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-22		3
+GCF_004101385.1	ASM410138v1	Enterococcus faecium		SRCM103341					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-22		3
+GCA_025916235.1	ASM2591623v1	Enterococcus faecium		T17-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-10-31		5
+GCF_025916235.1	ASM2591623v1	Enterococcus faecium		T17-1					GCF_025916235.1-RS_2024_11_26	Complete Genome	2022-10-31		5
+GCA_008330605.1	ASM833060v1	Enterococcus faecium		DMEA02					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-09-09		2
+GCF_008330605.1	ASM833060v1	Enterococcus faecium		DMEA02					GCF_008330605.1-RS_2024_12_02	Complete Genome	2019-09-09		2
+GCA_001298485.1	ASM129848v1	Enterococcus faecium		64/3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-09-24		1
+GCF_001298485.1	ASM129848v1	Enterococcus faecium		64/3			human patient		GCF_001298485.1-RS_2024_12_11	Complete Genome	2015-09-24		1
+GCA_030719015.1	ASM3071901v1	Enterococcus faecium		TC64_3x4995_20_TV8					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-08-14		3
+GCF_030719015.1	ASM3071901v1	Enterococcus faecium		TC64_3x4995_20_TV8					GCF_030719015.1-RS_2024_08_13	Complete Genome	2023-08-14		3
+GCA_041199415.1	ASM4119941v1	Enterococcus faecium		ww_sludge_ent_V1_zoecandies_230529					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-08-10		3
+GCF_041199415.1	ASM4119941v1	Enterococcus faecium		ww_sludge_ent_V1_zoecandies_230529					GCF_041199415.1-RS_2024_08_10	Complete Genome	2024-08-11		3
+GCA_016743855.1	ASM1674385v1	Enterococcus faecium		fac90					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-01-22		3
+GCF_016743855.1	ASM1674385v1	Enterococcus faecium		fac90					GCF_016743855.1-RS_2024_12_16	Complete Genome	2021-01-22		3
+GCA_025800625.1	ASM2580062v1	Enterococcus faecium		BTF71-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-10-23	JAOXXY01	4
+GCF_025800625.1	ASM2580062v1	Enterococcus faecium		BTF71-1					GCF_025800625.1-RS_2024_07_18	Complete Genome	2022-10-23	JAOXXY01	4
+GCA_046101795.1	ASM4610179v1	Enterococcus faecium		ES					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-12-16		3
+GCF_046101795.1	ASM4610179v1	Enterococcus faecium		ES					GCF_046101795.1-RS_2024_12_17	Complete Genome	2024-12-17		3
+GCA_021560195.1	ASM2156019v1	Enterococcus faecium		P47					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-24		4
+GCF_021560195.1	ASM2156019v1	Enterococcus faecium		P47					GCF_021560195.1-RS_2024_12_16	Complete Genome	2022-01-24		4
+GCA_007923665.2	ASM792366v2	Enterococcus faecium		SCBC1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-05-23		2
+GCF_007923665.2	ASM792366v2	Enterococcus faecium		SCBC1					GCF_007923665.2-RS_2024_12_02	Complete Genome	2023-05-23		2
+GCA_030643745.1	ASM3064374v1	Enterococcus faecium		CX2-6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-08-04		1
+GCF_030643745.1	ASM3064374v1	Enterococcus faecium		CX2-6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-08-04		1
+GCA_023375385.1	ASM2337538v1	Enterococcus faecium		264a					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-16		4
+GCF_023375385.1	ASM2337538v1	Enterococcus faecium		264a					GCF_023375385.1-RS_2024_05_21	Complete Genome	2022-05-16		4
+GCA_018516845.1	ASM1851684v1	Enterococcus faecium		18-465					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-26		2
+GCF_018516845.1	ASM1851684v1	Enterococcus faecium		18-465					GCF_018516845.1-RS_2024_08_17	Complete Genome	2021-05-26		2
+GCA_025800545.1	ASM2580054v1	Enterococcus faecium		ATF64					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-10-23	JAOXXX01	4
+GCF_025800545.1	ASM2580054v1	Enterococcus faecium		ATF64					GCF_025800545.1-RS_2024_07_18	Complete Genome	2022-10-23	JAOXXX01	4
+GCA_030295785.1	ASM3029578v1	Enterococcus faecium		K6D					Annotation submitted by Rakuno Gakuen University	Complete Genome	2023-02-21		3
+GCF_030295785.1	ASM3029578v1	Enterococcus faecium		K6D					GCF_030295785.1-RS_2024_06_21	Complete Genome	2023-02-21		3
+GCA_002983785.1	ASM298378v1	Enterococcus faecium		FDAARGOS_323					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-03-09		2
+GCF_002983785.1	ASM298378v1	Enterococcus faecium		FDAARGOS_323					GCF_002983785.1-RS_2024_12_01	Complete Genome	2018-03-09		2
+GCA_035928225.1	ASM3592822v1	Enterococcus faecium		BN83					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-01-22		3
+GCF_035928225.1	ASM3592822v1	Enterococcus faecium		BN83					GCF_035928225.1-RS_2025_01_21	Complete Genome	2024-01-22		3
+GCA_027915235.1	ASM2791523v1	Enterococcus faecium		DMEA09					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-18		1
+GCF_027915235.1	ASM2791523v1	Enterococcus faecium		DMEA09					GCF_027915235.1-RS_2025_02_24	Complete Genome	2023-01-18		1
+GCA_900683475.1	42042_G02	Enterococcus faecium		3012STDY6244127					Annotation submitted by SC	Complete Genome	2019-02-19		1
+GCF_900683475.1	42042_G02	Enterococcus faecium		3012STDY6244127					GCF_900683475.1-RS_2025_02_12	Complete Genome	2019-02-19		1
+GCA_007923925.2	ASM792392v2	Enterococcus faecium		HB2-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-14		2
+GCF_007923925.2	ASM792392v2	Enterococcus faecium		HB2-2					GCF_007923925.2-RS_2025_02_16	Complete Genome	2022-11-14		2
+GCA_006741355.1	ASM674135v1	Enterococcus faecium		QU 50					Annotation submitted by NODAI Genome Research Center, Tokyo University of Agriculture	Complete Genome	2019-03-28		3
+GCF_006741355.1	ASM674135v1	Enterococcus faecium		QU 50					GCF_006741355.1-RS_2025_02_17	Complete Genome	2019-03-28		3
+GCA_028335245.1	ASM2833524v1	Enterococcus faecium		R39-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		3
+GCF_028335245.1	ASM2833524v1	Enterococcus faecium		R39-1					GCF_028335245.1-RS_2025_03_03	Complete Genome	2023-01-31		3
+GCA_045924105.1	C1299	Enterococcus faecium		C1299						Complete Genome	2024-12-10		4
+GCF_045924105.1	C1299	Enterococcus faecium		C1299					GCF_045924105.1-RS_2024_12_11	Complete Genome	2024-12-12		4
+GCA_045924155.1	C1293	Enterococcus faecium		C1293						Complete Genome	2024-12-10		5
+GCF_045924155.1	C1293	Enterococcus faecium		C1293					GCF_045924155.1-RS_2024_12_11	Complete Genome	2024-12-12		5
+GCA_023375205.1	ASM2337520v1	Enterococcus faecium		S2-6b					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-16		4
+GCF_023375205.1	ASM2337520v1	Enterococcus faecium		S2-6b					GCF_023375205.1-RS_2024_05_21	Complete Genome	2022-05-16		4
+GCA_021398505.1	ASM2139850v1	Enterococcus faecium		H7						Complete Genome	2022-01-10		2
+GCF_021398505.1	ASM2139850v1	Enterococcus faecium		H7					GCF_021398505.1-RS_2024_12_02	Complete Genome	2022-01-10		2
+GCA_015767695.1	ASM1576769v1	Enterococcus faecium		KCCM 12118					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-06		1
+GCF_015767695.1	ASM1576769v1	Enterococcus faecium		KCCM 12118					GCF_015767695.1-RS_2025_02_08	Complete Genome	2020-12-06		1
+GCA_900638765.1	E2079_hybrid_assembly	Enterococcus faecium					E2079			Complete Genome	2018-12-21		1
+GCF_900638765.1	E2079_hybrid_assembly	Enterococcus faecium					E2079		GCF_900638765.1-RS_2025_02_12	Complete Genome	2018-12-21		1
+GCA_900635365.1	E1334_hybrid_assembly	Enterococcus faecium					E1334			Complete Genome	2018-12-19		3
+GCF_900635365.1	E1334_hybrid_assembly	Enterococcus faecium					E1334		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-19		3
+GCA_007923785.2	ASM792378v2	Enterococcus faecium		YN2-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-05-23		2
+GCF_007923785.2	ASM792378v2	Enterococcus faecium		YN2-1					GCF_007923785.2-RS_2024_05_23	Complete Genome	2023-05-23		2
+GCA_026427575.1	ASM2642757v1	Enterococcus faecium		WN-18					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-28		2
+GCF_026427575.1	ASM2642757v1	Enterococcus faecium		WN-18					GCF_026427575.1-RS_2025_01_07	Complete Genome	2022-11-28		2
+GCA_023375405.1	ASM2337540v1	Enterococcus faecium		1525					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-16		4
+GCF_023375405.1	ASM2337540v1	Enterococcus faecium		1525					GCF_023375405.1-RS_2024_05_21	Complete Genome	2022-05-16		4
+GCA_027944535.1	ASM2794453v1	Enterococcus faecium		CQFYH22-006					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-24		3
+GCF_027944535.1	ASM2794453v1	Enterococcus faecium		CQFYH22-006					GCF_027944535.1-RS_2024_04_21	Complete Genome	2023-01-24		3
+GCA_033249005.1	ASM3324900v1	Enterococcus faecium		C20-2A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-02		4
+GCF_033249005.1	ASM3324900v1	Enterococcus faecium		C20-2A					GCF_033249005.1-RS_2024_12_02	Complete Genome	2023-11-02		4
+GCA_018517085.1	ASM1851708v1	Enterococcus faecium		16-164					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-26		4
+GCF_018517085.1	ASM1851708v1	Enterococcus faecium		16-164					GCF_018517085.1-RS_2024_08_17	Complete Genome	2021-05-26		4
+GCA_002850515.1	ASM285051v1	Enterococcus faecium		WEFA23					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-01-03		1
+GCF_002850515.1	ASM285051v1	Enterococcus faecium		WEFA23					GCF_002850515.1-RS_2024_12_02	Complete Genome	2018-01-03		1
+GCA_006351845.1	ASM635184v1	Enterococcus faecium		N56454					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-06-16		2
+GCF_006351845.1	ASM635184v1	Enterococcus faecium		N56454					GCF_006351845.1-RS_2024_08_30	Complete Genome	2019-06-16		2
+GCA_023375365.1	ASM2337536v1	Enterococcus faecium		211b					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-16		3
+GCF_023375365.1	ASM2337536v1	Enterococcus faecium		211b					GCF_023375365.1-RS_2024_05_21	Complete Genome	2022-05-16		3
+GCA_007923865.2	ASM792386v2	Enterococcus faecium		SC3-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-05-23		2
+GCF_007923865.2	ASM792386v2	Enterococcus faecium		SC3-1					GCF_007923865.2-RS_2024_05_23	Complete Genome	2023-05-23		2
+GCA_018279145.1	ASM1827914v1	Enterococcus faecium		116					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-05		4
+GCF_018279145.1	ASM1827914v1	Enterococcus faecium		116					GCF_018279145.1-RS_2024_05_18	Complete Genome	2021-05-05		4
+GCA_023375345.1	ASM2337534v1	Enterococcus faecium		1818					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-16		4
+GCF_023375345.1	ASM2337534v1	Enterococcus faecium		1818					GCF_023375345.1-RS_2024_05_21	Complete Genome	2022-05-16		4
+GCA_033249725.1	ASM3324972v1	Enterococcus faecium		C4-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-02		3
+GCF_033249725.1	ASM3324972v1	Enterococcus faecium		C4-1					GCF_033249725.1-RS_2024_11_30	Complete Genome	2023-11-02		3
+GCA_007923885.2	ASM792388v2	Enterococcus faecium		SDGJP3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-05-23		2
+GCF_007923885.2	ASM792388v2	Enterococcus faecium		SDGJP3					GCF_007923885.2-RS_2024_05_23	Complete Genome	2023-05-23		2
+GCA_900634805.1	E0139_hybrid_assembly	Enterococcus faecium					E0139			Complete Genome	2018-12-19		2
+GCF_900634805.1	E0139_hybrid_assembly	Enterococcus faecium					E0139		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-19		2
+GCA_033246985.1	ASM3324698v1	Enterococcus faecium		C10-7					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-02		4
+GCF_033246985.1	ASM3324698v1	Enterococcus faecium		C10-7					GCF_033246985.1-RS_2024_12_02	Complete Genome	2023-11-02		4
+GCA_900637035.1	46582_D01	Enterococcus faecium		NCTC7174					Annotation submitted by SC	Complete Genome	2018-12-20		1
+GCF_900637035.1	46582_D01	Enterococcus faecium		NCTC7174					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-20		1
+GCA_019175445.1	ASM1917544v1	Enterococcus faecium		F39					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-07-08		3
+GCF_019175445.1	ASM1917544v1	Enterococcus faecium		F39					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-07-08		3
+GCA_900638815.1	E0595_hybrid_assembly	Enterococcus faecium					E0595			Complete Genome	2018-12-21		2
+GCF_900638815.1	E0595_hybrid_assembly	Enterococcus faecium					E0595		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-21		2
+GCA_033260105.1	ASM3326010v1	Enterococcus faecium		HMC8C-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-02		3
+GCF_033260105.1	ASM3326010v1	Enterococcus faecium		HMC8C-1					GCF_033260105.1-RS_2024_12_02	Complete Genome	2023-11-02		3
+GCA_900639705.1	E9101_hybrid_assembly	Enterococcus faecium					E9101			Complete Genome	2019-01-02		1
+GCF_900639705.1	E9101_hybrid_assembly	Enterococcus faecium					E9101		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-02		1
+GCA_019456555.1	ASM1945655v1	Enterococcus faecium		VBO96					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-08-06		2
+GCF_019456555.1	ASM1945655v1	Enterococcus faecium		VBO96					GCF_019456555.1-RS_2024_09_10	Complete Genome	2021-08-06		2
+GCA_019456595.1	ASM1945659v1	Enterococcus faecium		VBR48					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-08-06		2
+GCF_019456595.1	ASM1945659v1	Enterococcus faecium		VBR48					GCF_019456595.1-RS_2024_09_10	Complete Genome	2021-08-06		2
+GCA_019456575.1	ASM1945657v1	Enterococcus faecium		VBO39					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-08-06		2
+GCF_019456575.1	ASM1945657v1	Enterococcus faecium		VBO39					GCF_019456575.1-RS_2024_09_10	Complete Genome	2021-08-06		2
+GCA_007923905.2	ASM792390v2	Enterococcus faecium		HN11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-14		2
+GCF_007923905.2	ASM792390v2	Enterococcus faecium		HN11					GCF_007923905.2-RS_2024_12_21	Complete Genome	2022-11-14		2
+GCA_900638775.1	E4227_hybrid_assembly	Enterococcus faecium					E4227			Complete Genome	2018-12-21		4
+GCF_900638775.1	E4227_hybrid_assembly	Enterococcus faecium					E4227		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-21		4
+GCA_033247905.1	ASM3324790v1	Enterococcus faecium		AD21B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-02		3
+GCF_033247905.1	ASM3324790v1	Enterococcus faecium		AD21B					GCF_033247905.1-RS_2024_12_02	Complete Genome	2023-11-02		3
+GCA_900640265.1	E4239_hybrid_assembly	Enterococcus faecium					E4239			Complete Genome	2019-01-03		4
+GCF_900640265.1	E4239_hybrid_assembly	Enterococcus faecium					E4239		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-03		4
+GCA_000174395.2	ASM17439v2	Enterococcus faecium DO		DO					Annotation submitted by Baylor College of Medicine	Complete Genome	2012-05-25		4
+GCF_000174395.2	ASM17439v2	Enterococcus faecium DO		DO					GCF_000174395.2-RS_2024_03_20	Complete Genome	2012-05-25		4
+GCA_000336405.1	ASM33640v1	Enterococcus faecium ATCC 8459 = NRRL B-2354		NRRL B-2354					Annotation submitted by University of California, Davis	Complete Genome	2013-02-04		2
+GCF_000336405.1	ASM33640v1	Enterococcus faecium ATCC 8459 = NRRL B-2354		NRRL B-2354					GCF_000336405.1-RS_2024_03_27	Complete Genome	2013-02-04		2
+GCA_000737555.1	ASM73755v1	Enterococcus faecium T110		T110					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2014-08-04		2
+GCF_000737555.1	ASM73755v1	Enterococcus faecium T110		T110					GCF_000737555.1-RS_2025_01_14	Complete Genome	2014-08-04		2
+GCA_017301355.1	ASM1730135v1	Enterococcus faecium		AUSMDU00011555					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-03-08		5
+GCA_900094185.1	Ef_DMG1500501	Enterococcus faecium					Ef_DMG1500501			Complete Genome	2016-07-28		5
+GCF_900094185.1	Ef_DMG1500501	Enterococcus faecium					Ef_DMG1500501		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-07-28		5
+GCA_026073495.1	ASM2607349v1	Enterococcus faecium		AA242					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		4
+GCA_005886735.1	ASM588673v1	Enterococcus faecium		UAMSEF_20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-29		6
+GCF_005886735.1	ASM588673v1	Enterococcus faecium		UAMSEF_20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-29		6
+GCA_026073395.1	ASM2607339v1	Enterococcus faecium		JHP38					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		8
+GCA_026073375.1	ASM2607337v1	Enterococcus faecium		JHP36					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		7
+GCA_015356095.1	ASM1535609v1	Enterococcus faecium		Cairo						Complete Genome	2020-11-12		13
+GCA_001594345.1	ASM159434v1	Enterococcus faecium		ATCC 700221					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-03-21		4
+GCF_001594345.1	ASM159434v1	Enterococcus faecium		ATCC 700221					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-03-21		4
+GCA_005517315.1	ASM551731v1	Enterococcus faecium		VB3025					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-20		3
+GCF_005517315.1	ASM551731v1	Enterococcus faecium		VB3025					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-20		3
+GCA_026073435.1	ASM2607343v1	Enterococcus faecium		AA55					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		8
+GCF_026073435.1	ASM2607343v1	Enterococcus faecium		AA55					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-10		8
+GCA_026073255.1	ASM2607325v1	Enterococcus faecium		JHP10					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		6
+GCA_026073555.1	ASM2607355v1	Enterococcus faecium		AA818					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		5
+GCA_026073535.1	ASM2607353v1	Enterococcus faecium		AA610					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		9
+GCA_026073355.1	ASM2607335v1	Enterococcus faecium		JHP35					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		7
+GCA_026073515.1	ASM2607351v1	Enterococcus faecium		AA290					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		9
+GCA_018517165.1	ASM1851716v1	Enterococcus faecium		18-201					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-26		3
+GCA_026073475.1	ASM2607347v1	Enterococcus faecium		AA96					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		11
+GCA_026073455.1	ASM2607345v1	Enterococcus faecium		AA94					Annotation submitted by Bacteriology, Graduate School of Medicine, Gunma University	Complete Genome	2022-08-10		5
+GCF_026073455.1	ASM2607345v1	Enterococcus faecium		AA94					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-10		5
+GCA_002761555.1	ASM276155v1	Enterococcus faecium		16-346					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-07		1
+GCF_002761555.1	ASM276155v1	Enterococcus faecium		16-346					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-07		1
+GCA_003667965.1	ASM366796v1	Enterococcus faecium		JE1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-10-21		2
+GCF_003667965.1	ASM366796v1	Enterococcus faecium		Enterococcus faecium JE1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-10-21		2
+GCA_018517025.1	ASM1851702v1	Enterococcus faecium		18-133					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-26		3
+GCA_018517145.1	ASM1851714v1	Enterococcus faecium		18-204					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-26		7
+GCA_023182835.2	ASM2318283v2	Enterococcus faecium		AKSZ-142					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-14		3
+GCF_023182835.2	ASM2318283v2	Enterococcus faecium		AKSZ-142					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-14		3
+GCA_023182815.2	ASM2318281v2	Enterococcus faecium		AKSZ-47					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-14		3
+GCF_023182815.2	ASM2318281v2	Enterococcus faecium		AKSZ-47					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-14		3
+GCA_033802685.1	ASM3380268v1	Enterococcus faecium		AJ_C_05					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-19		3
+GCA_900066025.1	Enterococcus faecium E1002 isolate	Enterococcus faecium					EFE10021		Annotation submitted by Institute of Biotechnology, Univerity of Helsinki	Complete Genome	2016-02-02		1
+GCF_900066025.1	Enterococcus faecium E1002 isolate	Enterococcus faecium					EFE10021		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-02-02		1
+GCA_008000855.1	ASM800085v1	Enterococcus faecium		FA3						Complete Genome	2019-08-18		3
+GCF_008000855.1	ASM800085v1	Enterococcus faecium		FA3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-08-18		3
+GCA_003711605.1	ASM371160v1	Enterococcus faecium		Gr17					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-11-05		2
+GCF_003711605.1	ASM371160v1	Enterococcus faecium		Gr17					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-11-05		2
+GCA_036287295.1	ASM3628729v1	Enterococcus faecium		GB_C_05					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-01-28		2
+GCA_040084615.1	ASM4008461v1	Enterococcus faecium		PS03099					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-06-06		1
+GCA_045347895.1	ASM4534789v1	Enterococcus faecium		MS6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-11-26		2
+GCA_900638795.1	E4413_hybrid_assembly	Enterococcus faecium					E4413			Complete Genome	2018-12-21		6
+GCF_900638795.1	E4413_hybrid_assembly	Enterococcus faecium					E4413		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-21		6
+GCA_019774555.1	ASM1977455v1	Enterococcus faecium		E843xGE-1-TC1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-08-26		2
+GCA_037325695.1	ASM3732569v1	Enterococcus faecium		ND2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-19		3
+GCA_000250945.1	ASM25094v1	Enterococcus faecium Aus0004		Aus0004					Annotation submitted by University of Melbourne, Australia	Complete Genome	2012-03-01		4
+GCF_000250945.1	ASM25094v1	Enterococcus faecium Aus0004		Aus0004					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2012-03-01		4
+GCA_000444405.1	ASM44440v1	Enterococcus faecium Aus0085		AUS0085					Annotation submitted by University Of Melbourne	Complete Genome	2013-08-06		7
+GCF_000444405.1	ASM44440v1	Enterococcus faecium Aus0085		AUS0085					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-08-06		7

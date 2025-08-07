@@ -1,0 +1,14 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000208925.2	JCVI-ESG2-1.0	Entamoeba histolytica HM-1:IMSS		HM-1:IMSS					Annotation submitted by J. Craig Venter Institute (TIGR)	Scaffold	2008-03-12	AAFB02	1529
+GCF_000208925.1	JCVI-ESG2-1.0	Entamoeba histolytica HM-1:IMSS		HM-1:IMSS					Annotation submitted by J. Craig Venter Institute (TIGR)	Scaffold	2008-03-12	AAFB02	1529
+GCA_001662325.1	Ehistolytica_2016	Entamoeba histolytica		HM1:IMSS clone 6					Annotation submitted by National Institute of Infectious Diseases	Contig	2016-05-31	BDEQ01	
+GCA_917563895.1	Assembly 1	Entamoeba histolytica HM-1:IMSS		Rahman						Scaffold	2021-10-15	CAKJTH01	18523
+GCA_018466815.1	ASM1846681v1	Entamoeba histolytica DS4-868		DS4-868						Contig	2021-05-24	JAHDTM01	
+GCA_020283505.1	ASM2028350v1	Entamoeba histolytica MS96-3382		MS96-3382						Contig	2021-10-05	JAHQXH01	
+GCA_019059535.1	ASM1905953v1	Entamoeba histolytica KU48		KU48						Contig	2021-06-29	JAHFVR01	
+GCA_020283535.1	ASM2028353v1	Entamoeba histolytica KU50		KU50						Contig	2021-10-05	JAHQXG01	
+GCA_000365475.1	EHA_CA v1	Entamoeba histolytica HM-1:IMSS-A		HM-1:IMSS-A					Annotation submitted by J. Craig Venter Institute	Scaffold	2013-04-18	APBR01	1685
+GCA_000338855.1	EHA_ku27 v1	Entamoeba histolytica KU27		KU27					Annotation submitted by J. Craig Venter Institute	Scaffold	2013-02-12	AOSC01	1796
+GCA_000344925.1	EHA_CB v1	Entamoeba histolytica HM-1:IMSS-B		HM-1:IMSS-B					Annotation submitted by J. Craig Venter Institute	Scaffold	2013-03-08	APGH01	1938
+GCA_000346345.1	EHA.strHM3 v1	Entamoeba histolytica HM-3:IMSS		HM-3:IMSS					Annotation submitted by J. Craig Venter Institute	Scaffold	2013-04-01	APGI01	1880
+GCA_015099795.1	ASM1509979v1	Entamoeba histolytica		HM-1:IMSS Clone 6 2001					Annotation submitted by Graduate School of Medicine, The University of Tokyo, Bunkyo, Tokyo, Japan,	Chromosome	2020-10-16		39

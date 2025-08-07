@@ -1,0 +1,672 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000007025.1	ASM702v1	Rickettsia conorii str. Malish 7		Malish 7					Annotation submitted by CNRS	Complete Genome	2002-11-25		1
+GCF_000007025.1	ASM702v1	Rickettsia conorii str. Malish 7		Malish 7					GCF_000007025.1-RS_2025_01_08	Complete Genome	2002-11-25		1
+GCA_000283595.1	ASM28359v1	Rickettsia japonica YH		YH					Annotation submitted by Yamaguchi University	Complete Genome	2011-09-30		1
+GCF_000283595.1	ASM28359v1	Rickettsia japonica YH		YH					GCF_000283595.1-RS_2025_01_08	Complete Genome	2011-09-30		1
+GCA_000284075.1	ASM28407v1	Rickettsia rhipicephali str. 3-7-female6-CWPP		3-7-female6-CWPP					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-01		2
+GCF_000284075.1	ASM28407v1	Rickettsia rhipicephali str. 3-7-female6-CWPP		3-7-female6-CWPP					GCF_000284075.1-RS_2025_01_08	Complete Genome	2012-03-01		2
+GCA_000012385.1	ASM1238v1	Rickettsia bellii RML369-C		RML369-C					Annotation submitted by CNRS	Complete Genome	2006-04-05		1
+GCF_000012385.1	ASM1238v1	Rickettsia bellii RML369-C		RML369-C					GCF_000012385.1-RS_2025_01_08	Complete Genome	2006-04-05		1
+GCA_000166935.1	ASM16693v1	Rickettsia sibirica 246		246					Annotation submitted by Univ. of Maryland	Complete Genome	2003-02-06	AABW01	1
+GCF_000166935.1	ASM16693v1	Rickettsia sibirica 246		246					GCF_000166935.1-RS_2025_01_08	Complete Genome	2003-02-06	AABW01	1
+GCA_000499665.2	RMONA_1	Rickettsia monacensis		IrR/Munich					Annotation submitted by UMENT	Complete Genome	2015-01-22		1
+GCF_000499665.2	RMONA_1	Rickettsia monacensis		IrR/Munich					GCF_000499665.2-RS_2025_01_08	Complete Genome	2015-01-22		1
+GCA_000237845.1	ASM23784v1	Rickettsia slovaca 13-B		13-B					Annotation submitted by CNRS	Complete Genome	2011-12-13		1
+GCF_000237845.1	ASM23784v1	Rickettsia slovaca 13-B		13-B					GCF_000237845.1-RS_2025_01_08	Complete Genome	2011-12-13		1
+GCA_000008045.1	ASM804v1	Rickettsia typhi str. Wilmington		Wilmington					Annotation submitted by Human Genome Sequencing Center, Baylor College of Medicine	Complete Genome	2004-08-19		1
+GCF_000008045.1	ASM804v1	Rickettsia typhi str. Wilmington		Wilmington					GCF_000008045.1-RS_2025_01_08	Complete Genome	2004-08-19		1
+GCA_016743795.2	ASM1674379v2	Rickettsia tillamookensis		Tillamook 23					Annotation submitted by Old Dominion University	Complete Genome	2022-11-21		1
+GCF_016743795.2	ASM1674379v2	Rickettsia tillamookensis		Tillamook 23					GCF_016743795.2-RS_2025_01_08	Complete Genome	2022-11-21		1
+GCA_000018225.1	ASM1822v1	Rickettsia rickettsii str. 'Sheila Smith'		Sheila Smith					Annotation submitted by Institute for Systems Biology	Complete Genome	2007-10-02		1
+GCF_000018225.1	ASM1822v1	Rickettsia rickettsii str. 'Sheila Smith'		Sheila Smith					GCF_000018225.1-RS_2025_01_08	Complete Genome	2007-10-02		1
+GCA_000277165.1	ASM27716v1	Rickettsia prowazekii str. Chernikova		Chernikova					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-21		1
+GCF_000277165.1	ASM27716v1	Rickettsia prowazekii str. Chernikova		Chernikova					GCF_000277165.1-RS_2025_01_08	Complete Genome	2012-03-21		1
+GCA_000284155.1	ASM28415v1	Rickettsia australis str. Cutlack		Cutlack					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-01		2
+GCF_000284155.1	ASM28415v1	Rickettsia australis str. Cutlack		Cutlack					GCF_000284155.1-RS_2025_01_08	Complete Genome	2012-03-01		2
+GCA_000283915.1	ASM28391v1	Rickettsia canadensis str. CA410		CA410					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-02-17		1
+GCF_000283915.1	ASM28391v1	Rickettsia canadensis str. CA410		CA410					GCF_000283915.1-RS_2025_01_08	Complete Genome	2012-02-17		1
+GCA_963970025.1	OB144_Rh	Rickettsia helvetica					OB144		Annotation submitted by National Institute of Public Health and Environment (RIVM), Laboratory for Zoonoses and Environmental Microbiology (Z&O), Mailbox 63, room V353, Antonie van Leeuwenhoeklaan 9, P.O. Box 1 3720 MA Bilthoven, The Netherlands, Netherlands	Complete Genome	2024-07-10		2
+GCF_963970025.1	OB144_Rh	Rickettsia helvetica					OB144		GCF_963970025.1-RS_2025_01_08	Complete Genome	2024-07-12		2
+GCA_000018205.1	ASM1820v1	Rickettsia akari str. Hartford		Hartford					Annotation submitted by Univ. Iowa	Complete Genome	2007-10-02		1
+GCF_000018205.1	ASM1820v1	Rickettsia akari str. Hartford		Hartford					GCF_000018205.1-RS_2025_01_08	Complete Genome	2007-10-02		1
+GCA_936269705.1	RiOegib_v1.0	Rickettsia endosymbiont of Oedothorax gibbosus		Oegibbosus-W744x776						Complete Genome	2022-05-24		1
+GCF_936269705.1	RiOegib_v1.0	Rickettsia endosymbiont of Oedothorax gibbosus		Oegibbosus-W744x776					GCF_936269705.1-RS_2025_01_08	Complete Genome	2022-05-24		1
+GCA_964026385.1	icPolTere1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Polydrusus tereticollis					54719			Complete Genome	2024-04-15		1
+GCF_964026385.1	icPolTere1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Polydrusus tereticollis					54719		GCF_964026385.1-RS_2025_01_08	Complete Genome	2024-04-20		1
+GCA_964026435.1	ihGonAcut1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Gonocerus acuteangulatus					54736			Complete Genome	2024-04-15		1
+GCF_964026435.1	ihGonAcut1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Gonocerus acuteangulatus					54736		GCF_964026435.1-RS_2025_01_08	Complete Genome	2024-04-20		1
+GCA_964026565.1	icCeuObst1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Ceutorhynchus obstrictus					54717			Complete Genome	2024-04-15		1
+GCF_964026565.1	icCeuObst1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Ceutorhynchus obstrictus					54717		GCF_964026565.1-RS_2025_01_08	Complete Genome	2024-04-20		1
+GCA_964291875.1	ihPanTuni1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Pantilius tunicatus					54737			Complete Genome	2024-10-28		1
+GCF_964291875.1	ihPanTuni1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Pantilius tunicatus					54737		GCF_964291875.1-RS_2025_01_08	Complete Genome	2024-10-31		1
+GCA_964026465.1	icRhiConi1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Rhinocyllus conicus					54720			Complete Genome	2024-04-15		1
+GCF_964026465.1	icRhiConi1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Rhinocyllus conicus					54720		GCF_964026465.1-RS_2025_01_08	Complete Genome	2024-04-20		1
+GCA_964030775.1	icAspAene1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Aspidapion aeneum					54715			Complete Genome	2024-04-20		1
+GCF_964030775.1	icAspAene1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Aspidapion aeneum					54715		GCF_964030775.1-RS_2025_01_08	Complete Genome	2024-04-25		1
+GCA_964026455.1	iyLasVill1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Lasioglossum villosulum					54739			Complete Genome	2024-04-15		1
+GCF_964026455.1	iyLasVill1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Lasioglossum villosulum					54739		GCF_964026455.1-RS_2025_01_08	Complete Genome	2024-04-20		1
+GCA_964030815.1	iySelTumu1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Seladonia tumulorum					54740			Complete Genome	2024-04-20		1
+GCF_964030815.1	iySelTumu1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Seladonia tumulorum					54740		GCF_964030815.1-RS_2025_01_08	Complete Genome	2024-04-25		1
+GCA_964026445.1	icCanRufa1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Cantharis rufa					54716			Complete Genome	2024-04-15		1
+GCF_964026445.1	icCanRufa1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Cantharis rufa					54716		GCF_964026445.1-RS_2025_01_08	Complete Genome	2024-04-20		1
+GCA_007989425.1	ASM798942v1	Rickettsia asiatica		Maytaro1284					Annotation submitted by Laboratory of Parasitology, Faculty of Veterinary Medicine Graduate, School of Infectious Diseases, Hokkaido University	Complete Genome	2019-07-19		2
+GCF_007989425.1	ASM798942v1	Rickettsia asiatica		Maytaro1284					GCF_007989425.1-RS_2025_01_08	Complete Genome	2019-07-19		2
+GCA_918308855.1	Rickettsia_endosymbiont_of_Ceutorhynchus_assimilis	Rickettsia endosymbiont of Ceutorhynchus assimilis					Rickettsia_endosymbiont_Ceutorhynchus_assimilis			Chromosome	2022-06-24		1
+GCF_918308855.1	Rickettsia_endosymbiont_of_Ceutorhynchus_assimilis	Rickettsia endosymbiont of Ceutorhynchus assimilis					Rickettsia_endosymbiont_Ceutorhynchus_assimilis		GCF_918308855.1-RS_2025_01_08	Chromosome	2022-06-24		1
+GCA_000825685.1	Rickettsia hoogstraalii Croatica	Rickettsia hoogstraalii		Croatica						Contig	2014-09-23	CCXM01	
+GCF_000825685.1	Rickettsia hoogstraalii Croatica	Rickettsia hoogstraalii		Croatica					GCF_000825685.1-RS_2025_01_08	Contig	2014-09-23	CCXM01	
+GCA_000751075.1	Rickettsia tamurae AT-1	Rickettsia tamurae		AT-1						Contig	2014-08-06	CCMG01	
+GCF_000751075.1	Rickettsia tamurae AT-1	Rickettsia tamurae		AT-1					GCF_000751075.1-RS_2025_01_08	Contig	2014-08-06	CCMG01	
+GCA_000263055.1	Rho1.0	Rickettsia honei RB		RB						Contig	2012-05-16	AJTT01	
+GCF_000263055.1	Rho1.0	Rickettsia honei RB		RB					GCF_000263055.1-RS_2025_01_08	Contig	2012-05-16	AJTT01	
+GCA_900243065.1	PRJEB23962	Rickettsia fournieri		AUS118						Scaffold	2018-01-27	OFAL01	5
+GCF_900243065.1	PRJEB23962	Rickettsia fournieri		AUS118					GCF_900243065.1-RS_2025_01_08	Scaffold	2018-01-27	OFAL01	5
+GCA_000485845.1	RicGra1.0	Rickettsia gravesii BWI-1		BWI-1						Contig	2013-10-29	AWXL01	
+GCF_000485845.1	RicGra1.0	Rickettsia gravesii BWI-1		BWI-1					GCF_000485845.1-RS_2025_01_08	Contig	2013-10-29	AWXL01	
+GCA_045865205.1	ASM4586520v1	Candidatus Rickettsia kedanie		KNCP2-13					Annotation submitted by National Institure of Infectious Diseases	Contig	2024-08-07	BAABMM01	
+GCF_045865205.1	ASM4586520v1	Candidatus Rickettsia kedanie		KNCP2-13					GCF_045865205.1-RS_2024_12_11	Contig	2024-08-07	BAABMM01	
+GCA_000828125.2	ASM82812v2	Rickettsia asembonensis		NMRCii					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2016-03-25	JWSW01	
+GCF_000828125.2	ASM82812v2	Rickettsia asembonensis		NMRCii					GCF_000828125.2-RS_2025_01_08	Contig	2016-03-25	JWSW01	
+GCA_000804505.1	ASM80450v1	Rickettsia felis		LSU-Lb					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2014-12-18	JSEL01	
+GCF_000804505.1	ASM80450v1	Rickettsia felis		LSU-Lb					GCF_000804505.1-RS_2025_01_08	Contig	2014-12-18	JSEL01	
+GCA_964030945.1	icOrcRusc1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Orchestes rusci					54718			Contig	2024-04-21	CAXIQG01	
+GCF_964030945.1	icOrcRusc1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Orchestes rusci					54718		GCF_964030945.1-RS_2025_01_08	Contig	2024-04-21	CAXIQG01	
+GCA_964030725.1	idUroCard1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Urophora cardui					54735			Contig	2024-04-20	CAXIPY01	
+GCF_964030725.1	idUroCard1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Urophora cardui					54735		GCF_964030725.1-RS_2025_01_08	Contig	2024-04-20	CAXIPY01	
+GCA_015476335.1	ASM1547633v1	Rickettsia endosymbiont of Cardiosporidium cionae		ESH_2018B					Annotation submitted by University of Rhode Island	Contig	2020-11-15	JADAQY01	
+GCF_015476335.1	ASM1547633v1	Rickettsia endosymbiont of Cardiosporidium cionae		ESH_2018B					GCF_015476335.1-RS_2025_01_08	Contig	2020-11-15	JADAQY01	
+GCA_003664375.1	ASM366437v1	Candidatus Rickettsia colombianensi		Adcor 2						Contig	2018-10-16	RAQN01	
+GCF_003664375.1	ASM366437v1	Candidatus Rickettsia colombianensi		Adcor 2					GCF_003664375.1-RS_2025_01_08	Contig	2018-10-16	RAQN01	
+GCA_002259525.1	ASM225952v1	Rickettsia endosymbiont of Culicoides newsteadi		RiCNE					Annotation submitted by University of Liverpool	Scaffold	2017-08-18	MWZE01	193
+GCF_002259525.1	ASM225952v1	Rickettsia endosymbiont of Culicoides newsteadi		RiCNE					GCF_002259525.1-RS_2025_01_08	Scaffold	2017-08-18	MWZE01	193
+GCA_000221205.1	ASM22120v1	Rickettsia conorii subsp. heilongjiangensis 054		054					Annotation submitted by Academy of Military Medical Sciences, The Institute of Microbiology and Epidemiology, China	Complete Genome	2011-07-22		1
+GCF_000221205.1	ASM22120v1	Rickettsia conorii subsp. heilongjiangensis 054		054					GCF_000221205.1-RS_2025_01_08	Complete Genome	2011-07-22		1
+GCA_001951015.1	ASM195101v1	Rickettsia rickettsii		Iowa			Small Clone		Annotation submitted by NIAID	Complete Genome	2017-01-12		1
+GCF_001951015.1	ASM195101v1	Rickettsia rickettsii		Iowa			Small Clone		GCF_001951015.1-RS_2025_01_08	Complete Genome	2017-01-12		1
+GCA_001950995.1	ASM195099v1	Rickettsia rickettsii		Iowa			Large Clone		Annotation submitted by NIAID	Complete Genome	2017-01-12		1
+GCF_001950995.1	ASM195099v1	Rickettsia rickettsii		Iowa			Large Clone		GCF_001950995.1-RS_2025_01_08	Complete Genome	2017-01-12		1
+GCA_000017445.3	ASM1744v3	Rickettsia rickettsii str. Iowa		Iowa					Annotation submitted by Rocky Mountain Laboratories	Complete Genome	2015-02-03		1
+GCF_000017445.4	ASM1744v3	Rickettsia rickettsii str. Iowa		Iowa					GCF_000017445.4-RS_2025_01_08	Complete Genome	2015-02-03		1
+GCA_000367405.1	ASM36740v1	Rickettsia prowazekii str. Breinl		Breinl					Annotation submitted by Naval Medical Research Center	Complete Genome	2013-04-11		1
+GCF_000367405.1	ASM36740v1	Rickettsia prowazekii str. Breinl		Breinl					GCF_000367405.1-RS_2025_01_08	Complete Genome	2013-04-11		1
+GCA_023674445.1	ASM2367444v1	Rickettsia conorii subsp. raoultii		BIME					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-08		1
+GCF_023674445.1	ASM2367444v1	Rickettsia conorii subsp. raoultii		BIME					GCF_023674445.1-RS_2025_01_08	Complete Genome	2022-06-08		1
+GCA_009731545.1	ASM973154v1	Rickettsia conorii subsp. heilongjiangensis		CH8-1					Annotation submitted by Department of Bacteriology, Faculty of Medical Scineces, Kyushu University	Complete Genome	2019-11-25		1
+GCF_009731545.1	ASM973154v1	Rickettsia conorii subsp. heilongjiangensis		CH8-1					GCF_009731545.1-RS_2025_01_08	Complete Genome	2019-11-25		1
+GCA_009731485.1	ASM973148v1	Rickettsia conorii subsp. heilongjiangensis		Sendai-29					Annotation submitted by Department of Bacteriology, Faculty of Medical Scineces, Kyushu University	Complete Genome	2019-11-25		1
+GCF_009731485.1	ASM973148v1	Rickettsia conorii subsp. heilongjiangensis		Sendai-29					GCF_009731485.1-RS_2025_01_08	Complete Genome	2019-11-25		1
+GCA_009731505.1	ASM973150v1	Rickettsia conorii subsp. heilongjiangensis		Sendai-58					Annotation submitted by Department of Bacteriology, Faculty of Medical Scineces, Kyushu University	Complete Genome	2019-11-25		1
+GCF_009731505.1	ASM973150v1	Rickettsia conorii subsp. heilongjiangensis		Sendai-58					GCF_009731505.1-RS_2025_01_08	Complete Genome	2019-11-25		1
+GCA_009731525.1	ASM973152v1	Rickettsia conorii subsp. heilongjiangensis		HCN-13					Annotation submitted by Department of Bacteriology, Faculty of Medical Scineces, Kyushu University	Complete Genome	2019-11-25		1
+GCF_009731525.1	ASM973152v1	Rickettsia conorii subsp. heilongjiangensis		HCN-13					GCF_009731525.1-RS_2025_01_08	Complete Genome	2019-11-25		1
+GCA_026410905.1	ASM2641090v1	Rickettsia conorii subsp. heilongjiangensis		B8					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-27		1
+GCF_026410905.1	ASM2641090v1	Rickettsia conorii subsp. heilongjiangensis		B8					GCF_026410905.1-RS_2025_01_08	Complete Genome	2022-11-27		1
+GCA_044058815.1	ASM4405881v1	Rickettsia rickettsii		Mt. Konocti					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-29		1
+GCF_044058815.1	ASM4405881v1	Rickettsia rickettsii		Mt. Konocti					GCF_044058815.1-RS_2025_01_08	Complete Genome	2024-10-31		1
+GCA_044058185.1	ASM4405818v1	Rickettsia rickettsii		Orange					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-29		1
+GCF_044058185.1	ASM4405818v1	Rickettsia rickettsii		Orange					GCF_044058185.1-RS_2025_01_08	Complete Genome	2024-10-31		1
+GCA_044059125.1	ASM4405912v1	Rickettsia rickettsii		Crystal Cove					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-29		1
+GCF_044059125.1	ASM4405912v1	Rickettsia rickettsii		Crystal Cove					GCF_044059125.1-RS_2025_01_08	Complete Genome	2024-10-31		1
+GCA_044058835.1	ASM4405883v1	Rickettsia rickettsii		El Moro Canyon					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-29		1
+GCF_044058835.1	ASM4405883v1	Rickettsia rickettsii		El Moro Canyon					GCF_044058835.1-RS_2025_01_08	Complete Genome	2024-10-31		1
+GCA_044058165.1	ASM4405816v1	Rickettsia rickettsii		Highland Creek					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-29		1
+GCF_044058165.1	ASM4405816v1	Rickettsia rickettsii		Highland Creek					GCF_044058165.1-RS_2025_01_08	Complete Genome	2024-10-31		1
+GCA_043929135.1	ASM4392913v1	Rickettsia rickettsii		Cache Creek					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-26		1
+GCF_043929135.1	ASM4392913v1	Rickettsia rickettsii		Cache Creek					GCF_043929135.1-RS_2025_01_08	Complete Genome	2024-10-28		1
+GCA_044038705.1	ASM4403870v1	Rickettsia rickettsii		Pierce Canyon					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-29		1
+GCF_044038705.1	ASM4403870v1	Rickettsia rickettsii		Pierce Canyon					GCF_044038705.1-RS_2025_01_08	Complete Genome	2024-10-30		1
+GCA_044058175.1	ASM4405817v1	Rickettsia rickettsii		Pine Mountain					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-29		1
+GCF_044058175.1	ASM4405817v1	Rickettsia rickettsii		Pine Mountain					GCF_044058175.1-RS_2025_01_08	Complete Genome	2024-10-31		1
+GCA_044058825.1	ASM4405882v1	Rickettsia rickettsii		Lake					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-29		1
+GCF_044058825.1	ASM4405882v1	Rickettsia rickettsii		Lake					GCF_044058825.1-RS_2025_01_08	Complete Genome	2024-10-31		1
+GCA_044038695.1	ASM4403869v1	Rickettsia rickettsii		Wright Peak					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-29		1
+GCF_044038695.1	ASM4403869v1	Rickettsia rickettsii		Wright Peak					GCF_044038695.1-RS_2025_01_08	Complete Genome	2024-10-30		1
+GCA_023716745.1	ASM2371674v1	Rickettsia rickettsii		AZ-5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-14		1
+GCF_023716745.1	ASM2371674v1	Rickettsia rickettsii		AZ-5					GCF_023716745.1-RS_2025_01_08	Complete Genome	2022-06-14		1
+GCA_023716785.1	ASM2371678v1	Rickettsia rickettsii		Taiacu					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-14		1
+GCF_023716785.1	ASM2371678v1	Rickettsia rickettsii		Taiacu					GCF_023716785.1-RS_2025_01_08	Complete Genome	2022-06-14		1
+GCA_023716765.1	ASM2371676v1	Rickettsia rickettsii		Sao Paulo					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-14		1
+GCF_023716765.1	ASM2371676v1	Rickettsia rickettsii		Sao Paulo					GCF_023716765.1-RS_2025_01_08	Complete Genome	2022-06-14		1
+GCA_027252975.2	ASM2725297v2	Rickettsia rickettsii		RMSFvaccine						Complete Genome	2023-03-23		1
+GCF_027252975.2	ASM2725297v2	Rickettsia rickettsii		RMSFvaccine					GCF_027252975.2-RS_2025_01_08	Complete Genome	2023-03-23		1
+GCA_029909735.1	ASM2990973v1	Rickettsia rickettsii str. 'Sheila Smith'		Sheila Smith					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-05-01		1
+GCF_029909735.1	ASM2990973v1	Rickettsia rickettsii str. 'Sheila Smith'		Sheila Smith					GCF_029909735.1-RS_2025_01_08	Complete Genome	2023-05-01		1
+GCA_000283935.1	ASM28393v1	Rickettsia rickettsii str. Hlp#2		Hlp#2					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-02-17		1
+GCF_000283935.1	ASM28393v1	Rickettsia rickettsii str. Hlp#2		Hlp#2					GCF_000283935.1-RS_2025_01_08	Complete Genome	2012-02-17		1
+GCA_000283775.1	ASM28377v1	Rickettsia rickettsii str. Colombia		Colombia					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-02-17		1
+GCF_000283775.1	ASM28377v1	Rickettsia rickettsii str. Colombia		Colombia					GCF_000283775.1-RS_2025_01_08	Complete Genome	2012-02-17		1
+GCA_000283815.1	ASM28381v1	Rickettsia rickettsii str. Hino		Hino					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-02-17		1
+GCF_000283815.1	ASM28381v1	Rickettsia rickettsii str. Hino		Hino					GCF_000283815.1-RS_2025_01_08	Complete Genome	2012-02-17		1
+GCA_000831545.1	ASM83154v1	Rickettsia rickettsii str. Morgan		Morgan					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-02-03		1
+GCF_000831545.1	ASM83154v1	Rickettsia rickettsii str. Morgan		Morgan					GCF_000831545.1-RS_2025_01_08	Complete Genome	2015-02-03		1
+GCA_000283795.1	ASM28379v1	Rickettsia rickettsii str. Arizona		Arizona					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-02-17		1
+GCF_000283795.1	ASM28379v1	Rickettsia rickettsii str. Arizona		Arizona					GCF_000283795.1-RS_2025_01_08	Complete Genome	2012-02-17		1
+GCA_000831525.1	ASM83152v1	Rickettsia rickettsii str. R		R					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-02-03		1
+GCF_000831525.1	ASM83152v1	Rickettsia rickettsii str. R		R					GCF_000831525.1-RS_2025_01_08	Complete Genome	2015-02-03		1
+GCA_000283955.1	ASM28395v1	Rickettsia rickettsii str. Brazil		Brazil					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-02-17		1
+GCF_000283955.1	ASM28395v1	Rickettsia rickettsii str. Brazil		Brazil					GCF_000283955.1-RS_2025_01_08	Complete Genome	2012-02-17		1
+GCA_000195735.1	ASM19573v1	Rickettsia prowazekii str. Madrid E		Madrid E					Annotation submitted by Uppsala Univ.	Complete Genome	2003-05-06		1
+GCF_000195735.1	ASM19573v1	Rickettsia prowazekii str. Madrid E		Madrid E					GCF_000195735.1-RS_2025_01_08	Complete Genome	2003-05-06		1
+GCA_001602215.1	ASM160221v1	Rickettsia prowazekii		Naples-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-03-30		1
+GCF_001602215.1	ASM160221v1	Rickettsia prowazekii		Naples-1					GCF_001602215.1-RS_2025_01_08	Complete Genome	2016-03-30		1
+GCA_000277265.1	ASM27726v1	Rickettsia prowazekii str. RpGvF24		RpGvF24					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-21		1
+GCF_000277265.1	ASM27726v1	Rickettsia prowazekii str. RpGvF24		RpGvF24					GCF_000277265.1-RS_2025_01_08	Complete Genome	2012-03-21		1
+GCA_000277245.1	ASM27724v1	Rickettsia prowazekii str. GvV257		GvV257					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-21		1
+GCF_000277245.1	ASM27724v1	Rickettsia prowazekii str. GvV257		GvV257					GCF_000277245.1-RS_2025_01_08	Complete Genome	2012-03-21		1
+GCA_000022785.1	ASM2278v1	Rickettsia prowazekii str. Rp22		Rp22					Annotation submitted by Unite des Rickettsies, CNRS, Marseille	Complete Genome	2010-03-30		1
+GCF_000022785.1	ASM2278v1	Rickettsia prowazekii str. Rp22		Rp22					GCF_000022785.1-RS_2024_03_27	Complete Genome	2010-03-30		1
+GCA_000363905.1	ASM36390v1	Rickettsia prowazekii str. NMRC Madrid E		NMRC Madrid E					Annotation submitted by Naval Medical Research Center	Complete Genome	2013-04-11		1
+GCF_000363905.1	ASM36390v1	Rickettsia prowazekii str. NMRC Madrid E		NMRC Madrid E					GCF_000363905.1-RS_2025_01_08	Complete Genome	2013-04-11		1
+GCA_000277185.1	ASM27718v1	Rickettsia prowazekii str. Katsinyian		Katsinyian					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-21		1
+GCF_000277185.1	ASM27718v1	Rickettsia prowazekii str. Katsinyian		Katsinyian					GCF_000277185.1-RS_2025_01_08	Complete Genome	2012-03-21		1
+GCA_000277205.1	ASM27720v1	Rickettsia prowazekii str. BuV67-CWPP		BuV67-CWPP					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-21		1
+GCF_000277205.1	ASM27720v1	Rickettsia prowazekii str. BuV67-CWPP		BuV67-CWPP					GCF_000277205.1-RS_2025_01_08	Complete Genome	2012-03-21		1
+GCA_002357195.1	ASM235719v1	Rickettsia japonica		MZ08014						Complete Genome	2017-01-23		1
+GCF_002357195.1	ASM235719v1	Rickettsia japonica		MZ08014					GCF_002357195.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_002356695.1	ASM235669v1	Rickettsia japonica		YH_M					Annotation submitted by Department of Microbiology, Graduate School of Medical and Dental Sciences, Kagoshima University	Complete Genome	2017-01-23		1
+GCF_002356695.1	ASM235669v1	Rickettsia japonica		YH_M					GCF_002356695.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_002357115.1	ASM235711v1	Rickettsia japonica		Tsuneishi						Complete Genome	2017-01-23		1
+GCF_002357115.1	ASM235711v1	Rickettsia japonica		Tsuneishi					GCF_002357115.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_002357175.1	ASM235717v1	Rickettsia japonica		Nakase						Complete Genome	2017-01-23		1
+GCF_002357175.1	ASM235717v1	Rickettsia japonica		Nakase					GCF_002357175.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_002357215.1	ASM235721v1	Rickettsia japonica		HH07167						Complete Genome	2017-01-23		1
+GCF_002357215.1	ASM235721v1	Rickettsia japonica		HH07167					GCF_002357215.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_002357295.1	ASM235729v1	Rickettsia japonica		DT-1						Complete Genome	2017-01-23		1
+GCF_002357295.1	ASM235729v1	Rickettsia japonica		DT-1					GCF_002357295.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_002357255.1	ASM235725v1	Rickettsia japonica		HH06154						Complete Genome	2017-01-23		1
+GCF_002357255.1	ASM235725v1	Rickettsia japonica		HH06154					GCF_002357255.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_002357235.1	ASM235723v1	Rickettsia japonica		HH07124						Complete Genome	2017-01-23		1
+GCF_002357235.1	ASM235723v1	Rickettsia japonica		HH07124					GCF_002357235.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_002357135.1	ASM235713v1	Rickettsia japonica		PO-1						Complete Genome	2017-01-23		1
+GCF_002357135.1	ASM235713v1	Rickettsia japonica		PO-1					GCF_002357135.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_002357275.1	ASM235727v1	Rickettsia japonica		HH-1						Complete Genome	2017-01-23		1
+GCF_002357275.1	ASM235727v1	Rickettsia japonica		HH-1					GCF_002357275.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_009857995.1	ASM985799v1	Rickettsia japonica		LA16/2015					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-01-13		1
+GCF_009857995.1	ASM985799v1	Rickettsia japonica		LA16/2015					GCF_009857995.1-RS_2025_01_08	Complete Genome	2020-01-13		1
+GCA_003454715.1	ASM345471v1	Rickettsia japonica		LA4/2015					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-09-05		1
+GCF_003454715.1	ASM345471v1	Rickettsia japonica		LA4/2015					GCF_003454715.1-RS_2025_01_08	Complete Genome	2018-09-05		1
+GCA_002357155.1	ASM235715v1	Rickettsia japonica		OHH-1						Complete Genome	2017-01-23		1
+GCF_002357155.1	ASM235715v1	Rickettsia japonica		OHH-1					GCF_002357155.1-RS_2025_01_08	Complete Genome	2017-01-23		1
+GCA_005549115.1	ASM554911v1	Rickettsia parkeri		Atlantic Rainforest					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-21		1
+GCF_005549115.1	ASM554911v1	Rickettsia parkeri		Atlantic Rainforest					GCF_005549115.1-RS_2025_01_08	Complete Genome	2019-05-21		1
+GCA_001273795.1	ASM127379v1	Rickettsia amblyommatis		Ac37					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-08-25		3
+GCF_001273795.1	ASM127379v1	Rickettsia amblyommatis		Ac37					GCF_001273795.1-RS_2025_01_08	Complete Genome	2015-08-25		3
+GCA_002078335.1	ASM207833v1	Rickettsia amblyommatis					An13		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-04-04		4
+GCF_002078335.1	ASM207833v1	Rickettsia amblyommatis					An13		GCF_002078335.1-RS_2025_01_08	Complete Genome	2017-04-04		4
+GCA_000284055.1	ASM28405v1	Rickettsia amblyommatis str. GAT-30V		GAT-30V					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-01		4
+GCF_000284055.1	ASM28405v1	Rickettsia amblyommatis str. GAT-30V		GAT-30V					GCF_000284055.1-RS_2025_01_08	Complete Genome	2012-03-01		4
+GCA_000284195.1	ASM28419v1	Rickettsia parkeri str. Portsmouth		Portsmouth					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-01		1
+GCF_000284195.1	ASM28419v1	Rickettsia parkeri str. Portsmouth		Portsmouth					GCF_000284195.1-RS_2025_01_08	Complete Genome	2012-03-01		1
+GCA_001442475.1	ASM144247v1	Rickettsia rhipicephali		HJ#5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-11-10		3
+GCF_001442475.1	ASM144247v1	Rickettsia rhipicephali		HJ#5					GCF_001442475.1-RS_2025_01_08	Complete Genome	2015-11-10		3
+GCA_002078315.1	ASM207831v1	Rickettsia bellii					An04		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-04-04		2
+GCF_002078315.1	ASM207831v1	Rickettsia bellii					An04		GCF_002078315.1-RS_2025_01_08	Complete Genome	2017-04-04		2
+GCA_000018245.1	ASM1824v1	Rickettsia bellii OSU 85-389		OSU 85-389					Annotation submitted by University of Iowa	Complete Genome	2007-10-02		1
+GCF_000018245.1	ASM1824v1	Rickettsia bellii OSU 85-389		OSU 85-389					GCF_000018245.1-RS_2025_01_08	Complete Genome	2007-10-02		1
+GCA_042758515.1	ASM4275851v1	Rickettsia sibirica		O53					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		1
+GCF_042758515.1	ASM4275851v1	Rickettsia sibirica		O53					GCF_042758515.1-RS_2025_01_08	Complete Genome	2024-10-10		1
+GCA_042761265.1	ASM4276126v1	Rickettsia sibirica		JHT					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		1
+GCF_042761265.1	ASM4276126v1	Rickettsia sibirica		JHT					GCF_042761265.1-RS_2025_01_08	Complete Genome	2024-10-10		1
+GCA_042760205.1	ASM4276020v1	Rickettsia sibirica subsp. sibirica BJ-90		BJ-90					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		1
+GCF_042760205.1	ASM4276020v1	Rickettsia sibirica subsp. sibirica BJ-90		BJ-90					GCF_042760205.1-RS_2025_01_08	Complete Genome	2024-10-10		1
+GCA_042757375.1	ASM4275737v1	Rickettsia sibirica		FK58					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		1
+GCF_042757375.1	ASM4275737v1	Rickettsia sibirica		FK58					GCF_042757375.1-RS_2025_01_08	Complete Genome	2024-10-10		1
+GCA_042761595.1	ASM4276159v1	Rickettsia sibirica		MT84					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		1
+GCF_042761595.1	ASM4276159v1	Rickettsia sibirica		MT84					GCF_042761595.1-RS_2025_01_08	Complete Genome	2024-10-10		1
+GCA_042759655.1	ASM4275965v1	Rickettsia sibirica		AN					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		1
+GCF_042759655.1	ASM4275965v1	Rickettsia sibirica		AN					GCF_042759655.1-RS_2025_01_08	Complete Genome	2024-10-10		1
+GCA_045348815.1	ASM4534881v1	Rickettsia sibirica		SFGW					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		1
+GCF_045348815.1	ASM4534881v1	Rickettsia sibirica		SFGW					GCF_045348815.1-RS_2025_01_08	Complete Genome	2024-11-27		1
+GCA_042760475.1	ASM4276047v1	Rickettsia sibirica		Se					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		1
+GCF_042760475.1	ASM4276047v1	Rickettsia sibirica		Se					GCF_042760475.1-RS_2025_01_08	Complete Genome	2024-10-10		1
+GCA_042759065.1	ASM4275906v1	Rickettsia sibirica		TO85					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		1
+GCF_042759065.1	ASM4275906v1	Rickettsia sibirica		TO85					GCF_042759065.1-RS_2025_01_08	Complete Genome	2024-10-10		1
+GCA_002285905.1	ASM228590v1	Rickettsia sp. MEAM1 (Bemisia tabaci)		MEAM1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-09-05		1
+GCF_002285905.1	ASM228590v1	Rickettsia sp. MEAM1 (Bemisia tabaci)		MEAM1					GCF_002285905.1-RS_2025_01_08	Complete Genome	2017-09-05		1
+GCA_000016625.1	ASM1662v1	Rickettsia massiliae MTU5		MTU5					Annotation submitted by CNRS	Complete Genome	2007-10-04		2
+GCF_000016625.1	ASM1662v1	Rickettsia massiliae MTU5		MTU5					GCF_000016625.1-RS_2025_01_08	Complete Genome	2007-10-04		2
+GCA_000284175.1	ASM28417v1	Rickettsia montanensis str. OSU 85-930		OSU 85-930					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-01		1
+GCF_000284175.1	ASM28417v1	Rickettsia montanensis str. OSU 85-930		OSU 85-930					GCF_000284175.1-RS_2025_01_08	Complete Genome	2012-03-01		1
+GCA_000023005.1	ASM2300v1	Rickettsia africae ESF-5		ESF-5					Annotation submitted by CNRS	Complete Genome	2009-04-29		2
+GCF_000023005.1	ASM2300v1	Rickettsia africae ESF-5		ESF-5					GCF_000023005.1-RS_2025_01_08	Complete Genome	2009-04-29		2
+GCA_000252365.1	ASM25236v1	Rickettsia slovaca str. D-CWPP		D-CWPP					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-03-09		1
+GCF_000252365.1	ASM25236v1	Rickettsia slovaca str. D-CWPP		D-CWPP					GCF_000252365.1-RS_2025_01_08	Complete Genome	2012-03-09		1
+GCA_000014345.1	ASM1434v1	Rickettsia canadensis str. McKiel		McKiel					Annotation submitted by Univ. Iowa	Complete Genome	2007-10-01		1
+GCF_000014345.1	ASM1434v1	Rickettsia canadensis str. McKiel		McKiel					GCF_000014345.1-RS_2025_01_08	Complete Genome	2007-10-01		1
+GCA_000277305.1	ASM27730v1	Rickettsia typhi str. B9991CWPP		B9991CWPP					Annotation submitted by Los Alamos National Lab	Complete Genome	2012-03-21		1
+GCF_000277305.1	ASM27730v1	Rickettsia typhi str. B9991CWPP		B9991CWPP					GCF_000277305.1-RS_2025_01_08	Complete Genome	2012-03-21		1
+GCA_000277285.1	ASM27728v1	Rickettsia typhi str. TH1527		TH1527					Annotation submitted by Los Alamos National Lab	Complete Genome	2012-03-21		1
+GCF_000277285.1	ASM27728v1	Rickettsia typhi str. TH1527		TH1527					GCF_000277285.1-RS_2025_01_08	Complete Genome	2012-03-21		1
+GCA_900536895.1	TM2540	Rickettsia typhi					TM2540			Complete Genome	2018-10-22		1
+GCF_900536895.1	TM2540	Rickettsia typhi					TM2540		GCF_900536895.1-RS_2025_01_08	Complete Genome	2018-10-22		1
+GCA_963854155.1	DK2_Rh	Rickettsia helvetica					CC_DK		Annotation submitted by National Institute of Public Health and Environment (RIVM), Laboratory for Zoonoses and Environmental Microbiology (Z&O), Mailbox 63, room V353, Antonie van Leeuwenhoeklaan 9, P.O. Box 1 3720 MA Bilthoven, The Netherlands, Netherlands	Complete Genome	2024-07-10		2
+GCF_963854155.1	DK2_Rh	Rickettsia helvetica					CC_DK		GCF_963854155.1-RS_2025_01_08	Complete Genome	2024-07-12		2
+GCA_000021525.1	ASM2152v1	Rickettsia peacockii str. Rustic		Rustic					Annotation submitted by U of MN Entomology	Complete Genome	2009-05-29		2
+GCF_000021525.1	ASM2152v1	Rickettsia peacockii str. Rustic		Rustic					GCF_000021525.1-RS_2025_01_08	Complete Genome	2009-05-29		2
+GCA_000283995.1	ASM28399v1	Rickettsia philipii str. 364D		364D					Annotation submitted by Los Alamos National Laboratory	Complete Genome	2012-02-17		1
+GCF_000283995.1	ASM28399v1	Rickettsia philipii str. 364D		364D					GCF_000283995.1-RS_2025_01_08	Complete Genome	2012-02-17		1
+GCA_965196655.1	ihNabLimb1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Nabis limbatus					54738			Complete Genome	2025-03-10		1
+GCF_965196655.1	ihNabLimb1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Nabis limbatus					54738		GCF_965196655.1-RS_2025_03_11	Complete Genome	2025-03-12		1
+GCA_043099335.1	NCSU_Rfin	Rickettsia sp. 2024-CO-Wats		2024-CO-Wats					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-14		1
+GCF_043099335.1	NCSU_Rfin	Rickettsia sp. 2024-CO-Wats		2024-CO-Wats					GCF_043099335.1-RS_2025_01_08	Complete Genome	2024-10-17		1
+GCA_039954865.1	NCSU_Roklah_1	Rickettsia sp. Oklahoma-10		Oklahoma-10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-30		1
+GCF_039954865.1	NCSU_Roklah_1	Rickettsia sp. Oklahoma-10		Oklahoma-10					GCF_039954865.1-RS_2025_01_08	Complete Genome	2024-05-31		1
+GCA_000940955.1	ASM94095v1	Rickettsia conorii subsp. raoultii		Khabarovsk					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2015-03-04		4
+GCF_000940955.1	ASM94095v1	Rickettsia conorii subsp. raoultii		Khabarovsk					GCF_000940955.1-RS_2025_01_08	Chromosome	2015-03-04		4
+GCA_001975185.1	ASM197518v1	Rickettsia conorii subsp. raoultii		IM16					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-01-30		1
+GCF_001975185.1	ASM197518v1	Rickettsia conorii subsp. raoultii		IM16					GCF_001975185.1-RS_2025_01_08	Chromosome	2017-01-30		1
+GCA_000283835.1	ASM28383v1	Rickettsia rickettsii str. Hauke		Hauke					Annotation submitted by Los Alamos National Laboratory	Chromosome	2012-02-17		1
+GCF_000283835.1	ASM28383v1	Rickettsia rickettsii str. Hauke		Hauke					GCF_000283835.1-RS_2025_01_08	Chromosome	2012-02-17		1
+GCA_000277225.1	ASM27722v1	Rickettsia prowazekii str. Dachau		Dachau					Annotation submitted by Los Alamos National Laboratory	Chromosome	2012-03-21		1
+GCF_000277225.1	ASM27722v1	Rickettsia prowazekii str. Dachau		Dachau					GCF_000277225.1-RS_2025_01_08	Chromosome	2012-03-21		1
+GCA_002356815.1	ASM235681v1	Rickettsia japonica		M14012						Chromosome	2017-01-23		1
+GCF_002356815.1	ASM235681v1	Rickettsia japonica		M14012					GCF_002356815.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356775.1	ASM235677v1	Rickettsia japonica		M99015						Chromosome	2017-01-23		1
+GCF_002356775.1	ASM235677v1	Rickettsia japonica		M99015					GCF_002356775.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356875.1	ASM235687v1	Rickettsia japonica		M08024						Chromosome	2017-01-23		1
+GCF_002356875.1	ASM235687v1	Rickettsia japonica		M08024					GCF_002356875.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356935.1	ASM235693v1	Rickettsia japonica		HH06125						Chromosome	2017-01-23		1
+GCF_002356935.1	ASM235693v1	Rickettsia japonica		HH06125					GCF_002356935.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356955.1	ASM235695v1	Rickettsia japonica		HH06116						Chromosome	2017-01-23		1
+GCF_002356955.1	ASM235695v1	Rickettsia japonica		HH06116					GCF_002356955.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356755.1	ASM235675v1	Rickettsia japonica		M99023						Chromosome	2017-01-23		1
+GCF_002356755.1	ASM235675v1	Rickettsia japonica		M99023					GCF_002356755.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356715.1	ASM235671v1	Rickettsia japonica		SR1567						Chromosome	2017-01-23		1
+GCF_002356715.1	ASM235671v1	Rickettsia japonica		SR1567					GCF_002356715.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356855.1	ASM235685v1	Rickettsia japonica		M11012						Chromosome	2017-01-23		1
+GCF_002356855.1	ASM235685v1	Rickettsia japonica		M11012					GCF_002356855.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356915.1	ASM235691v1	Rickettsia japonica		LON-151						Chromosome	2017-01-23		1
+GCF_002356915.1	ASM235691v1	Rickettsia japonica		LON-151					GCF_002356915.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356995.1	ASM235699v1	Rickettsia japonica		HH-17						Chromosome	2017-01-23		1
+GCF_002356995.1	ASM235699v1	Rickettsia japonica		HH-17					GCF_002356995.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002357015.1	ASM235701v1	Rickettsia japonica		HH-16						Chromosome	2017-01-23		1
+GCF_002357015.1	ASM235701v1	Rickettsia japonica		HH-16					GCF_002357015.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356735.1	ASM235673v1	Rickettsia japonica		M99123						Chromosome	2017-01-23		1
+GCF_002356735.1	ASM235673v1	Rickettsia japonica		M99123					GCF_002356735.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356835.1	ASM235683v1	Rickettsia japonica		M13010						Chromosome	2017-01-23		1
+GCF_002356835.1	ASM235683v1	Rickettsia japonica		M13010					GCF_002356835.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356975.1	ASM235697v1	Rickettsia japonica		HH-18						Chromosome	2017-01-23		1
+GCF_002356975.1	ASM235697v1	Rickettsia japonica		HH-18					GCF_002356975.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356895.1	ASM235689v1	Rickettsia japonica		M00021						Chromosome	2017-01-23		1
+GCF_002356895.1	ASM235689v1	Rickettsia japonica		M00021					GCF_002356895.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002357035.1	ASM235703v1	Rickettsia japonica		HH-13						Chromosome	2017-01-23		1
+GCF_002357035.1	ASM235703v1	Rickettsia japonica		HH-13					GCF_002357035.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002357055.1	ASM235705v1	Rickettsia japonica		HH-12						Chromosome	2017-01-23		1
+GCF_002357055.1	ASM235705v1	Rickettsia japonica		HH-12					GCF_002357055.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002357075.1	ASM235707v1	Rickettsia japonica		3416						Chromosome	2017-01-23		1
+GCF_002357075.1	ASM235707v1	Rickettsia japonica		3416					GCF_002357075.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002357095.1	ASM235709v1	Rickettsia japonica		2763						Chromosome	2017-01-23		1
+GCF_002357095.1	ASM235709v1	Rickettsia japonica		2763					GCF_002357095.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_002356795.1	ASM235679v1	Rickettsia japonica		M14024						Chromosome	2017-01-23		1
+GCF_002356795.1	ASM235679v1	Rickettsia japonica		M14024					GCF_002356795.1-RS_2025_01_08	Chromosome	2017-01-23		1
+GCA_000283855.1	ASM28385v1	Rickettsia massiliae str. AZT80		AZT80					Annotation submitted by Los Alamos National Laboratory	Chromosome	2012-02-17		2
+GCF_000283855.1	ASM28385v1	Rickettsia massiliae str. AZT80		AZT80					GCF_000283855.1-RS_2025_01_08	Chromosome	2012-02-17		2
+GCA_000160735.1	ASM16073v1	Rickettsia endosymbiont of Ixodes scapularis					REIS		Annotation submitted by JCVI	Chromosome	2009-06-15	ACLC01	20
+GCF_000160735.1	ASM16073v1	Rickettsia endosymbiont of Ixodes scapularis					REIS		GCF_000160735.1-RS_2025_01_08	Chromosome	2009-06-15	ACLC01	20
+GCA_000255355.1	ASM25535v1	Rickettsia helvetica C9P9		C9P9						Chromosome	2012-04-05	AICO01	2
+GCF_000255355.1	ASM25535v1	Rickettsia helvetica C9P9		C9P9					GCF_000255355.1-RS_2025_01_08	Chromosome	2012-04-05	AICO01	2
+GCA_000261325.1	RcoCa1.0	Rickettsia conorii subsp. caspia A-167		A-167						Contig	2012-05-04	AJUR01	
+GCF_000261325.1	RcoCa1.0	Rickettsia conorii subsp. caspia A-167		A-167					GCF_000261325.1-RS_2025_01_08	Contig	2012-05-04	AJUR01	
+GCA_000302635.2	ASM30263v2	Rickettsia japonica YH		YH						Contig	2013-12-02	AMRT02	
+GCF_000302635.2	ASM30263v2	Rickettsia japonica YH		YH					GCF_000302635.2-RS_2025_01_08	Contig	2013-12-02	AMRT02	
+GCA_000247625.2	ASM24762v2	Rickettsia sibirica subsp. mongolitimonae HA-91		HA-91						Contig	2012-02-14	AHZB01	
+GCF_000247625.1	ASM24762v2	Rickettsia sibirica subsp. mongolitimonae HA-91		HA-91					GCF_000247625.1-RS_2025_01_08	Contig	2012-02-14	AHZB01	
+GCA_000273745.1	Rau1.0	Rickettsia australis str. Phillips		Phillips						Contig	2012-06-27	AKVZ01	
+GCF_000273745.1	Rau1.0	Rickettsia australis str. Phillips		Phillips					GCF_000273745.1-RS_2025_01_08	Contig	2012-06-27	AKVZ01	
+GCA_000696365.2	REISMNv1	Rickettsia tamurae subsp. buchneri		ISO7					Annotation submitted by University of Minnesota	Contig	2014-05-29	JFKF01	
+GCF_000696365.2	REISMNv1	Rickettsia tamurae subsp. buchneri		ISO7					GCF_000696365.2-RS_2025_01_08	Contig	2014-05-29	JFKF01	
+GCA_046720955.1	ASM4672095v1	Rickettsia conorii subsp. raoultii		TIGMIC					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-01-15	JBBMWD01	
+GCF_046720955.1	ASM4672095v1	Rickettsia conorii subsp. raoultii		TIGMIC					GCF_046720955.1-RS_2025_01_16	Contig	2025-01-15	JBBMWD01	
+GCA_035117685.1	ASM3511768v1	Rickettsia conorii subsp. heilongjiangensis		TIGMIC						Scaffold	2024-01-05	JAXOFY01	8
+GCF_035117685.1	ASM3511768v1	Rickettsia conorii subsp. heilongjiangensis		TIGMIC					GCF_035117685.1-RS_2025_01_07	Scaffold	2024-01-05	JAXOFY01	8
+GCA_000257435.1	RcoIn1.0	Rickettsia conorii subsp. indica ITTR		ITTR						Contig	2012-04-02	AJHC01	
+GCF_000257435.1	RcoIn1.0	Rickettsia conorii subsp. indica ITTR		ITTR					GCF_000257435.1-RS_2025_01_08	Contig	2012-04-02	AJHC01	
+GCA_000385495.1	P_2008_03_27_11_29_25_runAssembly	Rickettsia prowazekii str. Cairo 3		Cairo 3					Annotation submitted by Naval Medical Research Center	Contig	2013-04-29	APMO01	
+GCF_000385495.1	P_2008_03_27_11_29_25_runAssembly	Rickettsia prowazekii str. Cairo 3		Cairo 3					GCF_000385495.1-RS_2025_01_08	Contig	2013-04-29	APMO01	
+GCA_000804525.1	ASM80452v1	Rickettsia felis str. LSU		LSU					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2014-12-18	JSEM01	
+GCF_000804525.1	ASM80452v1	Rickettsia felis str. LSU		LSU					GCF_000804525.1-RS_2025_01_08	Contig	2014-12-18	JSEM01	
+GCA_000964665.1	ASM96466v1	Rickettsia felis str. Pedreira		Pedreira					Annotation submitted by IGS	Contig	2015-03-27	LANQ01	
+GCF_000964665.1	ASM96466v1	Rickettsia felis str. Pedreira		Pedreira					GCF_000964665.1-RS_2025_01_08	Contig	2015-03-27	LANQ01	
+GCA_000964675.1	ASM96467v1	Rickettsia amblyommatis str. Ac/Pa		Ac/Pa					Annotation submitted by IGS	Contig	2015-03-27	LANR01	
+GCF_000964675.1	ASM96467v1	Rickettsia amblyommatis str. Ac/Pa		Ac/Pa					GCF_000964675.1-RS_2025_01_08	Contig	2015-03-27	LANR01	
+GCA_000965085.1	ASM96508v1	Rickettsia parkeri str. Grand Bay		Grand Bay					Annotation submitted by IGS	Contig	2015-03-27	LAOK01	
+GCF_000965085.1	ASM96508v1	Rickettsia parkeri str. Grand Bay		Grand Bay					GCF_000965085.1-RS_2025_01_08	Contig	2015-03-27	LAOK01	
+GCA_000965075.1	ASM96507v1	Rickettsia parkeri str. AT#24		AT#24					Annotation submitted by IGS	Contig	2015-03-27	LAOL01	
+GCF_000965075.1	ASM96507v1	Rickettsia parkeri str. AT#24		AT#24					GCF_000965075.1-RS_2025_01_08	Contig	2015-03-27	LAOL01	
+GCA_000965145.1	ASM96514v1	Rickettsia parkeri str. Tate's Hell		Tate's Hell					Annotation submitted by IGS	Contig	2015-03-27	LAOO01	
+GCF_000965145.1	ASM96514v1	Rickettsia parkeri str. Tate's Hell		Tate's Hell					GCF_000965145.1-RS_2025_01_08	Contig	2015-03-27	LAOO01	
+GCA_000964995.1	ASM96499v1	Rickettsia amblyommatis str. Darkwater		Darkwater					Annotation submitted by IGS	Contig	2015-03-27	LAOH01	
+GCF_000964995.1	ASM96499v1	Rickettsia amblyommatis str. Darkwater		Darkwater					GCF_000964995.1-RS_2025_01_08	Contig	2015-03-27	LAOH01	
+GCA_026309315.1	ASM2630931v1	Rickettsia rhipicephali		EH					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2022-11-22	JAPJZV01	14
+GCF_026309315.1	ASM2630931v1	Rickettsia rhipicephali		EH					GCF_026309315.1-RS_2025_01_08	Scaffold	2022-11-22	JAPJZV01	14
+GCA_000964905.1	ASM96490v1	Rickettsia rhipicephali str. Ect		Ect					Annotation submitted by IGS	Contig	2015-03-27	LAOC01	
+GCF_000964905.1	ASM96490v1	Rickettsia rhipicephali str. Ect		Ect					GCF_000964905.1-RS_2025_01_08	Contig	2015-03-27	LAOC01	
+GCA_026309295.1	ASM2630929v1	Rickettsia hoogstraalii		CS					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2022-11-22	JAPJZU01	78
+GCF_026309295.1	ASM2630929v1	Rickettsia hoogstraalii		CS					GCF_026309295.1-RS_2025_01_08	Scaffold	2022-11-22	JAPJZU01	78
+GCA_000965045.1	ASM96504v1	Rickettsia bellii str. RML Mogi		RML Mogi					Annotation submitted by IGS	Contig	2015-03-27	LAOJ01	
+GCF_000965045.1	ASM96504v1	Rickettsia bellii str. RML Mogi		RML Mogi					GCF_000965045.1-RS_2025_01_08	Contig	2015-03-27	LAOJ01	
+GCA_000965005.1	ASM96500v1	Rickettsia bellii str. RML An4		RML An4					Annotation submitted by IGS	Contig	2015-03-27	LAOI01	
+GCF_000965005.1	ASM96500v1	Rickettsia bellii str. RML An4		RML An4					GCF_000965005.1-RS_2025_01_08	Contig	2015-03-27	LAOI01	
+GCA_000246715.2	ASM24671v2	Rickettsia sibirica subsp. sibirica BJ-90		BJ-90						Contig	2012-02-03	AHIZ01	
+GCF_000246715.1	ASM24671v2	Rickettsia sibirica subsp. sibirica BJ-90		BJ-90					GCF_000246715.1-RS_2025_01_08	Contig	2012-02-03	AHIZ01	
+GCA_000265225.2	ASM26522v2	Rickettsia sp. MEAM1 (Bemisia tabaci)		MEAM1 (Bemisia tabaci)						Contig	2016-03-28	AJWD02	
+GCF_000265225.2	ASM26522v2	Rickettsia sp. MEAM1 (Bemisia tabaci)		MEAM1 (Bemisia tabaci)					GCF_000265225.2-RS_2025_01_08	Contig	2016-03-28	AJWD02	
+GCA_000965155.1	ASM96515v1	Rickettsia endosymbiont of Ixodes pacificus		Humboldt					Annotation submitted by IGS	Contig	2015-03-27	LAOP01	
+GCF_000965155.1	ASM96515v1	Rickettsia endosymbiont of Ixodes pacificus		Humboldt					GCF_000965155.1-RS_2025_01_08	Contig	2015-03-27	LAOP01	
+GCA_046532895.1	ASM4653289v1	Rickettsia sp. R2		R2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-01-07	WHLZ01	
+GCF_046532895.1	ASM4653289v1	Rickettsia sp. R2		R2					GCF_046532895.1-RS_2025_01_10	Contig	2025-01-07	WHLZ01	
+GCA_000965185.1	ASM96518v1	Rickettsia argasii T170-B		T170-B					Annotation submitted by IGS	Contig	2015-03-27	LAOQ01	
+GCF_000965185.1	ASM96518v1	Rickettsia argasii T170-B		T170-B					GCF_000965185.1-RS_2025_01_08	Contig	2015-03-27	LAOQ01	
+GCA_001602635.1	ASM160263v1	Rickettsia endosymbiont of Proechinophthirus fluctus		SPI-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2016-03-30	LECS01	5
+GCF_001602635.1	ASM160263v1	Rickettsia endosymbiont of Proechinophthirus fluctus		SPI-2					GCF_001602635.1-RS_2025_01_08	Scaffold	2016-03-30	LECS01	5
+GCA_001653015.1	ASM165301v1	Rickettsia sp. Tenjiku01		Tenjiku01						Contig	2016-02-25	BCMR01	
+GCF_001653015.1	ASM165301v1	Rickettsia sp. Tenjiku01		Tenjiku01					GCF_001653015.1-RS_2025_01_08	Contig	2016-02-25	BCMR01	
+GCA_001707925.1	ASM170792v1	Rickettsia sp. wb		wb					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2016-08-18	LYMV01	
+GCF_001707925.1	ASM170792v1	Rickettsia sp. wb		wb					GCF_001707925.1-RS_2025_01_08	Contig	2016-08-18	LYMV01	
+GCA_019249195.1	ASM1924919v1	Rickettsia sp. TH2014		TH2014						Scaffold	2021-07-15	MXAX01	308
+GCF_019249195.1	ASM1924919v1	Rickettsia sp. TH2014		TH2014					GCF_019249195.1-RS_2025_01_08	Scaffold	2021-07-15	MXAX01	308
+GCA_001707805.1	ASM170780v1	Rickettsia sp. wq		wq					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2016-08-18	LYMW01	
+GCF_001707805.1	ASM170780v1	Rickettsia sp. wq		wq					GCF_001707805.1-RS_2025_01_08	Contig	2016-08-18	LYMW01	
+GCA_018610945.1	ASM1861094v1	Rickettsia parkeri		Black Gap					Annotation submitted by Old Dominion University	Complete Genome	2021-06-01		1
+GCA_000012145.1	ASM1214v1	Rickettsia felis URRWXCal2		URRWXCal2; California 2					Annotation submitted by CNRS	Complete Genome	2005-06-07		3
+GCF_000012145.1	ASM1214v1	Rickettsia felis URRWXCal2		URRWXCal2; California 2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2005-06-07		3
+GCA_042757945.1	ASM4275794v1	Rickettsia sibirica		BJ93					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-08		1
+GCF_042757945.1	ASM4275794v1	Rickettsia sibirica		BJ93					GCF_042757945.1-RS_2024_10_09	Complete Genome	2024-10-10		1
+GCA_046055715.1	R_africae_AM14	Rickettsia africae					Senegal-AM14		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-12-13		2
+GCA_026723685.1	ASM2672368v1	Rickettsia tamurae subsp. buchneri					PalLab			Complete Genome	2022-12-07		1
+GCF_026723685.1	ASM2672368v1	Rickettsia tamurae subsp. buchneri					PalLab		GCF_026723685.1-RS_2025_01_08	Complete Genome	2022-12-07		1
+GCA_963853715.1	Ir_f16_Rh-1	Rickettsia helvetica					Ir_f16_Rh		Annotation submitted by National Institute of Public Health and Environment (RIVM), Laboratory for Zoonoses and Environmental Microbiology (Z&O), Mailbox 63, room V353, Antonie van Leeuwenhoeklaan 9, P.O. Box 1 3720 MA Bilthoven, The Netherlands, Netherlands	Complete Genome	2024-07-10		2
+GCA_963853685.1	Ir_d9_Rh-1	Rickettsia helvetica					Ir_d9_Rh		Annotation submitted by National Institute of Public Health and Environment (RIVM), Laboratory for Zoonoses and Environmental Microbiology (Z&O), Mailbox 63, room V353, Antonie van Leeuwenhoeklaan 9, P.O. Box 1 3720 MA Bilthoven, The Netherlands, Netherlands	Complete Genome	2024-07-10		2
+GCA_963853725.1	Ir_d5_Rh-1	Rickettsia helvetica					Ir_d5_Rh		Annotation submitted by National Institute of Public Health and Environment (RIVM), Laboratory for Zoonoses and Environmental Microbiology (Z&O), Mailbox 63, room V353, Antonie van Leeuwenhoeklaan 9, P.O. Box 1 3720 MA Bilthoven, The Netherlands, Netherlands	Complete Genome	2024-07-10		2
+GCA_963853695.1	Ir_f1_Rh-1	Rickettsia helvetica					Ir_f1_Rh		Annotation submitted by National Institute of Public Health and Environment (RIVM), Laboratory for Zoonoses and Environmental Microbiology (Z&O), Mailbox 63, room V353, Antonie van Leeuwenhoeklaan 9, P.O. Box 1 3720 MA Bilthoven, The Netherlands, Netherlands	Complete Genome	2024-07-10		2
+GCA_963853745.1	Ir_f11_Rh-1	Rickettsia helvetica					Ir_f11_Rh		Annotation submitted by National Institute of Public Health and Environment (RIVM), Laboratory for Zoonoses and Environmental Microbiology (Z&O), Mailbox 63, room V353, Antonie van Leeuwenhoeklaan 9, P.O. Box 1 3720 MA Bilthoven, The Netherlands, Netherlands	Complete Genome	2024-07-10		2
+GCA_963853705.1	Ir_d4_Rh-1	Rickettsia helvetica					Ir_d4_Rh		Annotation submitted by National Institute of Public Health and Environment (RIVM), Laboratory for Zoonoses and Environmental Microbiology (Z&O), Mailbox 63, room V353, Antonie van Leeuwenhoeklaan 9, P.O. Box 1 3720 MA Bilthoven, The Netherlands, Netherlands	Complete Genome	2024-07-10		2
+GCA_963853735.1	Ir_f12_Rh-1	Rickettsia helvetica					Ir_f12_Rh		Annotation submitted by National Institute of Public Health and Environment (RIVM), Laboratory for Zoonoses and Environmental Microbiology (Z&O), Mailbox 63, room V353, Antonie van Leeuwenhoeklaan 9, P.O. Box 1 3720 MA Bilthoven, The Netherlands, Netherlands	Complete Genome	2024-07-10		2
+GCA_042848025.1	ASM4284802v1	Rickettsia endosymbiont of Sergentomyia squamirostris					RiSSQ		Annotation submitted by Contact:Kentaro Itokawa National Institute of Infectious Diseases, Department of Medical Entomology; Toyama 1-23-1, Shinjuku, Tokyo 162-8640, Japan	Complete Genome	2024-07-04		2
+GCA_020410805.1	ASM2041080v1	Rickettsia endosymbiont of Cimex lectularius					RiClec		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-10-11		1
+GCA_020410785.1	ASM2041078v1	Rickettsia endosymbiont of Culicoides impunctatus					RiCimp		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-10-11		3
+GCA_964263195.1	idTheAcut1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Thecocarcelia acutangulata					54734			Complete Genome	2024-09-13		1
+GCA_964028255.1	iyHedRose1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Hedychridium roseum					7e41b685-e200-4a5a-9853-fc85aaab8db7			Complete Genome	2024-04-19		1
+GCA_964026485.1	idVilMode1.Rickettsia_sp_1.1	Rickettsia endosymbiont of Villa modesta					54725			Complete Genome	2024-04-15		1
+GCA_028571405.1	ASM2857140v1	Rickettsia asembonensis					Perak		Annotation submitted by University of Liverpool	Complete Genome	2023-02-09		2
+GCF_028571405.1	ASM2857140v1	Rickettsia asembonensis					Perak		GCF_028571405.1-RS_2025_01_08	Complete Genome	2023-02-09		2
+GCA_030295345.1	ASM3029534v1	Candidatus Rickettsia kotlanii		FLA-4					Annotation submitted by Department of Bacteriology, Faculty of Medical Sciences, Kyushu University	Complete Genome	2023-01-30		1
+GCA_030295365.1	ASM3029536v1	Candidatus Rickettsia kotlanii		HM-2					Annotation submitted by Department of Bacteriology, Faculty of Medical Sciences, Kyushu University	Complete Genome	2023-01-30		1
+GCA_024396835.1	ASM2439683v1	Rickettsia parkeri					Sandhill Crane			Chromosome	2022-07-25		1
+GCA_048493495.1	ASM4849349v1	Rickettsia conorii subsp. raoultii					NX073_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGDDK01	
+GCF_048493495.1	ASM4849349v1	Rickettsia conorii subsp. raoultii					NX073_1		GCF_048493495.1-RS_2025_03_09	Contig	2025-03-07	JBGDDK01	
+GCA_048494155.1	ASM4849415v1	Rickettsia conorii subsp. raoultii					NX049_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGDCE01	
+GCF_048494155.1	ASM4849415v1	Rickettsia conorii subsp. raoultii					NX049_1		GCF_048494155.1-RS_2025_03_09	Contig	2025-03-07	JBGDCE01	
+GCA_048496675.1	ASM4849667v1	Rickettsia conorii subsp. raoultii					NX035		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXH01	
+GCF_048496675.1	ASM4849667v1	Rickettsia conorii subsp. raoultii					NX035		GCF_048496675.1-RS_2025_03_09	Contig	2025-03-07	JBGCXH01	
+GCA_048494275.1	ASM4849427v1	Rickettsia conorii subsp. raoultii					NX044_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGDBX01	
+GCF_048494275.1	ASM4849427v1	Rickettsia conorii subsp. raoultii					NX044_1		GCF_048494275.1-RS_2025_03_09	Contig	2025-03-07	JBGDBX01	
+GCA_048496555.1	ASM4849655v1	Rickettsia conorii subsp. raoultii					NX041		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXN01	
+GCF_048496555.1	ASM4849655v1	Rickettsia conorii subsp. raoultii					NX041		GCF_048496555.1-RS_2025_03_09	Contig	2025-03-07	JBGCXN01	
+GCA_048495515.1	ASM4849551v1	Rickettsia conorii subsp. raoultii					NX117		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZN01	
+GCF_048495515.1	ASM4849551v1	Rickettsia conorii subsp. raoultii					NX117		GCF_048495515.1-RS_2025_03_09	Contig	2025-03-07	JBGCZN01	
+GCA_048495835.1	ASM4849583v1	Rickettsia conorii subsp. raoultii					NX088		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYX01	
+GCF_048495835.1	ASM4849583v1	Rickettsia conorii subsp. raoultii					NX088		GCF_048495835.1-RS_2025_03_09	Contig	2025-03-07	JBGCYX01	
+GCA_048496595.1	ASM4849659v1	Rickettsia conorii subsp. raoultii					NX039		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXL01	
+GCF_048496595.1	ASM4849659v1	Rickettsia conorii subsp. raoultii					NX039		GCF_048496595.1-RS_2025_03_09	Contig	2025-03-07	JBGCXL01	
+GCA_048496095.1	ASM4849609v1	Rickettsia conorii subsp. raoultii					NX074		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYK01	
+GCF_048496095.1	ASM4849609v1	Rickettsia conorii subsp. raoultii					NX074		GCF_048496095.1-RS_2025_03_09	Contig	2025-03-07	JBGCYK01	
+GCA_048495975.1	ASM4849597v1	Rickettsia conorii subsp. raoultii					NX081		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYQ01	
+GCF_048495975.1	ASM4849597v1	Rickettsia conorii subsp. raoultii					NX081		GCF_048495975.1-RS_2025_03_09	Contig	2025-03-07	JBGCYQ01	
+GCA_048496215.1	ASM4849621v1	Rickettsia conorii subsp. raoultii					NX065		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYE01	
+GCF_048496215.1	ASM4849621v1	Rickettsia conorii subsp. raoultii					NX065		GCF_048496215.1-RS_2025_03_09	Contig	2025-03-07	JBGCYE01	
+GCA_048495635.1	ASM4849563v1	Rickettsia conorii subsp. raoultii					NX107		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZH01	
+GCF_048495635.1	ASM4849563v1	Rickettsia conorii subsp. raoultii					NX107		GCF_048495635.1-RS_2025_03_09	Contig	2025-03-07	JBGCZH01	
+GCA_048495735.1	ASM4849573v1	Rickettsia conorii subsp. raoultii					NX091		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZA01	
+GCF_048495735.1	ASM4849573v1	Rickettsia conorii subsp. raoultii					NX091		GCF_048495735.1-RS_2025_03_09	Contig	2025-03-07	JBGCZA01	
+GCA_048494135.1	ASM4849413v1	Rickettsia conorii subsp. raoultii					NX048_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGDCC01	
+GCF_048494135.1	ASM4849413v1	Rickettsia conorii subsp. raoultii					NX048_1		GCF_048494135.1-RS_2025_03_09	Contig	2025-03-07	JBGDCC01	
+GCA_048495435.1	ASM4849543v1	Rickettsia conorii subsp. raoultii					NX123		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZS01	
+GCF_048495435.1	ASM4849543v1	Rickettsia conorii subsp. raoultii					NX123		GCF_048495435.1-RS_2025_03_09	Contig	2025-03-07	JBGCZS01	
+GCA_048496015.1	ASM4849601v1	Rickettsia conorii subsp. raoultii					NX078		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYO01	
+GCF_048496015.1	ASM4849601v1	Rickettsia conorii subsp. raoultii					NX078		GCF_048496015.1-RS_2025_03_09	Contig	2025-03-07	JBGCYO01	
+GCA_048495935.1	ASM4849593v1	Rickettsia conorii subsp. raoultii					NX083		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYS01	
+GCF_048495935.1	ASM4849593v1	Rickettsia conorii subsp. raoultii					NX083		GCF_048495935.1-RS_2025_03_09	Contig	2025-03-07	JBGCYS01	
+GCA_048496035.1	ASM4849603v1	Rickettsia conorii subsp. raoultii					NX077		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYN01	
+GCF_048496035.1	ASM4849603v1	Rickettsia conorii subsp. raoultii					NX077		GCF_048496035.1-RS_2025_03_09	Contig	2025-03-07	JBGCYN01	
+GCA_048495855.1	ASM4849585v1	Rickettsia conorii subsp. raoultii					NX086		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYV01	
+GCF_048495855.1	ASM4849585v1	Rickettsia conorii subsp. raoultii					NX086		GCF_048495855.1-RS_2025_03_09	Contig	2025-03-07	JBGCYV01	
+GCA_048495895.1	ASM4849589v1	Rickettsia conorii subsp. raoultii					NX085		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYU01	
+GCF_048495895.1	ASM4849589v1	Rickettsia conorii subsp. raoultii					NX085		GCF_048495895.1-RS_2025_03_09	Contig	2025-03-07	JBGCYU01	
+GCA_048495915.1	ASM4849591v1	Rickettsia conorii subsp. raoultii					NX084		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYT01	
+GCF_048495915.1	ASM4849591v1	Rickettsia conorii subsp. raoultii					NX084		GCF_048495915.1-RS_2025_03_09	Contig	2025-03-07	JBGCYT01	
+GCA_048496395.1	ASM4849639v1	Rickettsia conorii subsp. raoultii					NX053		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXV01	
+GCF_048496395.1	ASM4849639v1	Rickettsia conorii subsp. raoultii					NX053		GCF_048496395.1-RS_2025_03_09	Contig	2025-03-07	JBGCXV01	
+GCA_048495775.1	ASM4849577v1	Rickettsia conorii subsp. raoultii					NX096		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZB01	
+GCF_048495775.1	ASM4849577v1	Rickettsia conorii subsp. raoultii					NX096		GCF_048495775.1-RS_2025_03_09	Contig	2025-03-07	JBGCZB01	
+GCA_048495995.1	ASM4849599v1	Rickettsia conorii subsp. raoultii					NX080		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYP01	
+GCF_048495995.1	ASM4849599v1	Rickettsia conorii subsp. raoultii					NX080		GCF_048495995.1-RS_2025_03_09	Contig	2025-03-07	JBGCYP01	
+GCA_048495475.1	ASM4849547v1	Rickettsia conorii subsp. raoultii					NX120		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZQ01	
+GCF_048495475.1	ASM4849547v1	Rickettsia conorii subsp. raoultii					NX120		GCF_048495475.1-RS_2025_03_09	Contig	2025-03-07	JBGCZQ01	
+GCA_048493675.1	ASM4849367v1	Rickettsia conorii subsp. raoultii					NX067_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGDDB01	
+GCF_048493675.1	ASM4849367v1	Rickettsia conorii subsp. raoultii					NX067_1		GCF_048493675.1-RS_2025_03_09	Contig	2025-03-07	JBGDDB01	
+GCA_048496235.1	ASM4849623v1	Rickettsia conorii subsp. raoultii					NX063		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYD01	
+GCF_048496235.1	ASM4849623v1	Rickettsia conorii subsp. raoultii					NX063		GCF_048496235.1-RS_2025_03_09	Contig	2025-03-07	JBGCYD01	
+GCA_048495555.1	ASM4849555v1	Rickettsia conorii subsp. raoultii					NX116		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZM01	
+GCF_048495555.1	ASM4849555v1	Rickettsia conorii subsp. raoultii					NX116		GCF_048495555.1-RS_2025_03_09	Contig	2025-03-07	JBGCZM01	
+GCA_048495415.1	ASM4849541v1	Rickettsia conorii subsp. raoultii					NX119		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZP01	
+GCF_048495415.1	ASM4849541v1	Rickettsia conorii subsp. raoultii					NX119		GCF_048495415.1-RS_2025_03_09	Contig	2025-03-07	JBGCZP01	
+GCA_048493915.1	ASM4849391v1	Rickettsia conorii subsp. raoultii					NX057_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGDCP01	
+GCF_048493915.1	ASM4849391v1	Rickettsia conorii subsp. raoultii					NX057_1		GCF_048493915.1-RS_2025_03_09	Contig	2025-03-07	JBGDCP01	
+GCA_048495535.1	ASM4849553v1	Rickettsia conorii subsp. raoultii					NX115		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZL01	
+GCF_048495535.1	ASM4849553v1	Rickettsia conorii subsp. raoultii					NX115		GCF_048495535.1-RS_2025_03_09	Contig	2025-03-07	JBGCZL01	
+GCA_048496295.1	ASM4849629v1	Rickettsia conorii subsp. raoultii					NX059		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYA01	
+GCF_048496295.1	ASM4849629v1	Rickettsia conorii subsp. raoultii					NX059		GCF_048496295.1-RS_2025_03_09	Contig	2025-03-07	JBGCYA01	
+GCA_048495495.1	ASM4849549v1	Rickettsia conorii subsp. raoultii					NX118		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZO01	
+GCF_048495495.1	ASM4849549v1	Rickettsia conorii subsp. raoultii					NX118		GCF_048495495.1-RS_2025_03_09	Contig	2025-03-07	JBGCZO01	
+GCA_048496055.1	ASM4849605v1	Rickettsia conorii subsp. raoultii					NX076		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYM01	
+GCF_048496055.1	ASM4849605v1	Rickettsia conorii subsp. raoultii					NX076		GCF_048496055.1-RS_2025_03_09	Contig	2025-03-07	JBGCYM01	
+GCA_048495715.1	ASM4849571v1	Rickettsia conorii subsp. raoultii					NX098		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZC01	
+GCF_048495715.1	ASM4849571v1	Rickettsia conorii subsp. raoultii					NX098		GCF_048495715.1-RS_2025_03_09	Contig	2025-03-07	JBGCZC01	
+GCA_048496655.1	ASM4849665v1	Rickettsia conorii subsp. raoultii					NX036		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXI01	
+GCF_048496655.1	ASM4849665v1	Rickettsia conorii subsp. raoultii					NX036		GCF_048496655.1-RS_2025_03_09	Contig	2025-03-07	JBGCXI01	
+GCA_048495795.1	ASM4849579v1	Rickettsia conorii subsp. raoultii					NX090		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYZ01	
+GCF_048495795.1	ASM4849579v1	Rickettsia conorii subsp. raoultii					NX090		GCF_048495795.1-RS_2025_03_09	Contig	2025-03-07	JBGCYZ01	
+GCA_048495815.1	ASM4849581v1	Rickettsia conorii subsp. raoultii					NX089		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYY01	
+GCF_048495815.1	ASM4849581v1	Rickettsia conorii subsp. raoultii					NX089		GCF_048495815.1-RS_2025_03_09	Contig	2025-03-07	JBGCYY01	
+GCA_048496495.1	ASM4849649v1	Rickettsia conorii subsp. raoultii					NX046		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXQ01	
+GCF_048496495.1	ASM4849649v1	Rickettsia conorii subsp. raoultii					NX046		GCF_048496495.1-RS_2025_03_09	Contig	2025-03-07	JBGCXQ01	
+GCA_048496255.1	ASM4849625v1	Rickettsia conorii subsp. raoultii					NX062		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYC01	
+GCF_048496255.1	ASM4849625v1	Rickettsia conorii subsp. raoultii					NX062		GCF_048496255.1-RS_2025_03_09	Contig	2025-03-07	JBGCYC01	
+GCA_048493535.1	ASM4849353v1	Rickettsia conorii subsp. raoultii					NX072_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGDDI01	
+GCF_048493535.1	ASM4849353v1	Rickettsia conorii subsp. raoultii					NX072_1		GCF_048493535.1-RS_2025_03_09	Contig	2025-03-07	JBGDDI01	
+GCA_048495615.1	ASM4849561v1	Rickettsia conorii subsp. raoultii					NX106		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZG01	
+GCF_048495615.1	ASM4849561v1	Rickettsia conorii subsp. raoultii					NX106		GCF_048495615.1-RS_2025_03_09	Contig	2025-03-07	JBGCZG01	
+GCA_033854575.1	ASM3385457v1	Rickettsia conorii subsp. raoultii					XinjiangF3			Contig	2023-11-21	JAWONP01	
+GCF_033854575.1	ASM3385457v1	Rickettsia conorii subsp. raoultii					XinjiangF3		GCF_033854575.1-RS_2025_01_08	Contig	2023-11-21	JAWONP01	
+GCA_033854555.1	ASM3385455v1	Rickettsia conorii subsp. raoultii					XinjiangF2			Contig	2023-11-21	JAWONO01	
+GCF_033854555.1	ASM3385455v1	Rickettsia conorii subsp. raoultii					XinjiangF2		GCF_033854555.1-RS_2025_01_08	Contig	2023-11-21	JAWONO01	
+GCA_048494415.1	ASM4849441v1	Rickettsia conorii subsp. raoultii					NX040_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGDBQ01	
+GCA_048494015.1	ASM4849401v1	Rickettsia conorii subsp. raoultii					NX054_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGDCL01	
+GCA_048495675.1	ASM4849567v1	Rickettsia conorii subsp. raoultii					NX105		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZF01	
+GCF_048495675.1	ASM4849567v1	Rickettsia conorii subsp. raoultii					NX105		GCF_048495675.1-RS_2025_03_09	Contig	2025-03-07	JBGCZF01	
+GCA_033854535.1	ASM3385453v1	Rickettsia conorii subsp. raoultii					XinjiangF1			Contig	2023-11-21	JAWONN01	
+GCF_033854535.1	ASM3385453v1	Rickettsia conorii subsp. raoultii					XinjiangF1		GCF_033854535.1-RS_2025_01_08	Contig	2023-11-21	JAWONN01	
+GCA_033854595.1	ASM3385459v1	Rickettsia conorii subsp. raoultii					XinjiangM1			Contig	2023-11-21	JAWONQ01	
+GCF_033854595.1	ASM3385459v1	Rickettsia conorii subsp. raoultii					XinjiangM1		GCF_033854595.1-RS_2025_01_08	Contig	2023-11-21	JAWONQ01	
+GCA_048495575.1	ASM4849557v1	Rickettsia conorii subsp. raoultii					NX113		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZK01	
+GCF_048495575.1	ASM4849557v1	Rickettsia conorii subsp. raoultii					NX113		GCF_048495575.1-RS_2025_03_09	Contig	2025-03-07	JBGCZK01	
+GCA_048495755.1	ASM4849575v1	Rickettsia conorii subsp. raoultii					NX100		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZD01	
+GCF_048495755.1	ASM4849575v1	Rickettsia conorii subsp. raoultii					NX100		GCF_048495755.1-RS_2025_03_09	Contig	2025-03-07	JBGCZD01	
+GCA_048495875.1	ASM4849587v1	Rickettsia conorii subsp. raoultii					NX087		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYW01	
+GCF_048495875.1	ASM4849587v1	Rickettsia conorii subsp. raoultii					NX087		GCF_048495875.1-RS_2025_03_09	Contig	2025-03-07	JBGCYW01	
+GCA_048496695.1	ASM4849669v1	Rickettsia conorii subsp. raoultii					NX034		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXG01	
+GCF_048496695.1	ASM4849669v1	Rickettsia conorii subsp. raoultii					NX034		GCF_048496695.1-RS_2025_03_09	Contig	2025-03-07	JBGCXG01	
+GCA_048496415.1	ASM4849641v1	Rickettsia conorii subsp. raoultii					NX052		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXU01	
+GCF_048496415.1	ASM4849641v1	Rickettsia conorii subsp. raoultii					NX052		GCF_048496415.1-RS_2025_03_09	Contig	2025-03-07	JBGCXU01	
+GCA_048496275.1	ASM4849627v1	Rickettsia conorii subsp. raoultii					NX060		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYB01	
+GCF_048496275.1	ASM4849627v1	Rickettsia conorii subsp. raoultii					NX060		GCF_048496275.1-RS_2025_03_09	Contig	2025-03-07	JBGCYB01	
+GCA_048496355.1	ASM4849635v1	Rickettsia conorii subsp. raoultii					NX055		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXX01	
+GCF_048496355.1	ASM4849635v1	Rickettsia conorii subsp. raoultii					NX055		GCF_048496355.1-RS_2025_03_09	Contig	2025-03-07	JBGCXX01	
+GCA_048495595.1	ASM4849559v1	Rickettsia conorii subsp. raoultii					NX110		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZJ01	
+GCF_048495595.1	ASM4849559v1	Rickettsia conorii subsp. raoultii					NX110		GCF_048495595.1-RS_2025_03_09	Contig	2025-03-07	JBGCZJ01	
+GCA_048496195.1	ASM4849619v1	Rickettsia conorii subsp. raoultii					NX066		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYF01	
+GCF_048496195.1	ASM4849619v1	Rickettsia conorii subsp. raoultii					NX066		GCF_048496195.1-RS_2025_03_09	Contig	2025-03-07	JBGCYF01	
+GCA_048495655.1	ASM4849565v1	Rickettsia conorii subsp. raoultii					NX108		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZI01	
+GCF_048495655.1	ASM4849565v1	Rickettsia conorii subsp. raoultii					NX108		GCF_048495655.1-RS_2025_03_09	Contig	2025-03-07	JBGCZI01	
+GCA_020726135.1	ASM2072613v1	Rickettsia conorii					SulCav_PC08_3_26_21			Scaffold	2021-11-02	DYTE01	30
+GCA_000263815.1	RcoIs1.0	Rickettsia conorii subsp. israelensis ISTT CDC1		ISTT CDC1						Contig	2012-05-22	AJVP01	
+GCF_000263815.1	RcoIs1.0	Rickettsia conorii subsp. israelensis ISTT CDC1		ISTT CDC1					GCF_000263815.1-RS_2025_01_15	Contig	2012-05-22	AJVP01	
+GCA_000385475.1	P_2008_04_01_09_56_31_runAssembly	Rickettsia prowazekii str. GvF12		GvF12					Annotation submitted by Naval Medical Research Center	Contig	2013-04-29	APMN01	
+GCF_000385475.1	P_2008_04_01_09_56_31_runAssembly	Rickettsia prowazekii str. GvF12		GvF12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2013-04-29	APMN01	
+GCA_029077355.1	ASM2907735v1	Rickettsia felis		BBayA_MAG					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-03-09	JAQQRK01	
+GCA_000964845.1	ASM96484v1	Rickettsia hoogstraalii str. RCCE3		RCCE3					Annotation submitted by IGS	Contig	2015-03-27	LAOB01	
+GCF_000964845.1	ASM96484v1	Rickettsia hoogstraalii str. RCCE3		RCCE3						Contig	2015-03-27	LAOB01	
+GCA_048496635.1	ASM4849663v1	Rickettsia sibirica					NX037		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXJ01	
+GCF_048496635.1	ASM4849663v1	Rickettsia sibirica					NX037		GCF_048496635.1-RS_2025_03_09	Contig	2025-03-07	JBGCXJ01	
+GCA_048493295.1	ASM4849329v1	Rickettsia sibirica					NX082_1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGDDU01	
+GCF_048493295.1	ASM4849329v1	Rickettsia sibirica					NX082_1		GCF_048493295.1-RS_2025_03_09	Contig	2025-03-07	JBGDDU01	
+GCA_048496715.1	ASM4849671v1	Rickettsia sibirica					NX033		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXF01	
+GCF_048496715.1	ASM4849671v1	Rickettsia sibirica					NX033		GCF_048496715.1-RS_2025_03_09	Contig	2025-03-07	JBGCXF01	
+GCA_048496075.1	ASM4849607v1	Rickettsia sibirica					NX075		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCYL01	
+GCF_048496075.1	ASM4849607v1	Rickettsia sibirica					NX075		GCF_048496075.1-RS_2025_03_09	Contig	2025-03-07	JBGCYL01	
+GCA_048496515.1	ASM4849651v1	Rickettsia slovaca					NX045		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXP01	
+GCF_048496515.1	ASM4849651v1	Rickettsia slovaca					NX045		GCF_048496515.1-RS_2025_03_09	Contig	2025-03-07	JBGCXP01	
+GCA_945865485.1	MH-21oct19-264	Rickettsia typhi					MH-21oct19-264			Contig	2022-09-09	CAMBEC01	
+GCA_945861725.1	ME-08apr19-190	Rickettsia typhi					ME-08apr19-190			Contig	2022-09-09	CAMAVJ01	
+GCA_945881985.1	ME-21oct19-56	Rickettsia typhi					ME-21oct19-56			Contig	2022-09-10	CAMCVL01	
+GCA_945865905.1	MsH-30jul19-137	Rickettsia typhi					MsH-30jul19-137			Contig	2022-09-09	CAMBFC01	
+GCA_048495455.1	ASM4849545v1	Rickettsia slovaca					NX121		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZR01	
+GCF_048495455.1	ASM4849545v1	Rickettsia slovaca					NX121		GCF_048495455.1-RS_2025_03_09	Contig	2025-03-07	JBGCZR01	
+GCA_945898725.1	MsE-30apr19-280	Rickettsia typhi					MsE-30apr19-280			Contig	2022-09-10	CAMDIK01	
+GCA_945875975.1	ZH-03apr19-31	Rickettsia typhi					ZH-03apr19-31			Contig	2022-09-10	CAMCMD01	
+GCA_945862535.1	ME-21oct19-15	Rickettsia typhi					ME-21oct19-15			Contig	2022-09-09	CAMAYG01	
+GCA_945888065.1	ME-09jul19-25	Rickettsia typhi					ME-09jul19-25			Contig	2022-09-10	CAMCZU01	
+GCA_945862455.1	ME-21oct19-9	Rickettsia typhi					ME-21oct19-9			Contig	2022-09-09	CAMAXU01	
+GCA_945869925.1	AH-24oct19-196	Rickettsia typhi					AH-24oct19-196			Contig	2022-09-09	CAMBQJ01	
+GCA_945901265.1	MsH-30apr19-130	Rickettsia typhi					MsH-30apr19-130			Contig	2022-09-10	CAMDJZ01	
+GCA_945876965.1	MaE-09apr19-268	Rickettsia typhi					MaE-09apr19-268			Contig	2022-09-10	CAMCQG01	
+GCA_945872855.1	ZE-13nov19-301	Rickettsia typhi					ZE-13nov19-301			Contig	2022-09-10	CAMCAW01	
+GCA_945889175.1	MH-21oct19-275	Rickettsia typhi					MH-21oct19-275			Contig	2022-09-10	CAMDBF01	
+GCA_945905715.1	ZH-03apr19-290	Rickettsia typhi					ZH-03apr19-290			Contig	2022-09-10	CAMDPW01	
+GCA_945907105.1	ZE-03apr19-87	Rickettsia typhi					ZE-03apr19-87			Contig	2022-09-10	CAMDSB01	
+GCA_945875925.1	MsE-30apr19-74	Rickettsia typhi					MsE-30apr19-74			Contig	2022-09-10	CAMCME01	
+GCA_945888945.1	MH-21oct19-271	Rickettsia typhi					MH-21oct19-271			Scaffold	2022-09-10	CAMDAV01	62
+GCA_945885385.1	MH-21oct19-8	Rickettsia typhi					MH-21oct19-8			Contig	2022-09-15	CAMCYQ01	
+GCA_048495695.1	ASM4849569v1	Rickettsia slovaca					NX102		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZE01	
+GCF_048495695.1	ASM4849569v1	Rickettsia slovaca					NX102		GCF_048495695.1-RS_2025_03_09	Contig	2025-03-07	JBGCZE01	
+GCA_945862075.1	ME-09jul19-104	Rickettsia typhi					ME-09jul19-104			Contig	2022-09-09	CAMAWV01	
+GCA_945911205.1	AE-24oct19-168	Rickettsia typhi					AE-24oct19-168			Contig	2022-09-10	CAMEAO01	
+GCA_945897205.1	TE-11nov19-180	Rickettsia typhi					TE-11nov19-180			Contig	2022-09-10	CAMDFG01	
+GCA_945900795.1	MsH-30jul19-198	Rickettsia typhi					MsH-30jul19-198			Contig	2022-09-10	CAMDJN01	
+GCA_945883665.1	MiE-16apr19-85	Rickettsia typhi					MiE-16apr19-85			Contig	2022-09-10	CAMCXV01	
+GCA_945877265.1	MiE-22jul19-38	Rickettsia typhi					MiE-22jul19-38			Contig	2022-09-10	CAMCRO01	
+GCA_945949725.1	AE-24oct19-269	Rickettsia typhi					AE-24oct19-269			Contig	2022-09-10	CAMFFN01	
+GCA_945874115.1	MiH-22jul19-124	Rickettsia typhi					MiH-22jul19-124			Contig	2022-09-10	CAMCFD01	
+GCA_945877755.1	LH-02apr19-40	Rickettsia typhi					LH-02apr19-40			Contig	2022-09-10	CAMCSP01	
+GCA_945890035.1	MiE-14oct19-158	Rickettsia typhi					MiE-14oct19-158			Contig	2022-09-10	CAMDCJ01	
+GCA_945861455.1	AH-24oct19-262	Rickettsia typhi					AH-24oct19-262			Contig	2022-09-09	CAMAUP01	
+GCA_945878495.1	GH-07nov19-238	Rickettsia typhi					GH-07nov19-238			Contig	2022-09-10	CAMCTP01	
+GCA_945878005.1	LH-05nov19-296	Rickettsia typhi					LH-05nov19-296			Contig	2022-09-10	CAMCSJ01	
+GCA_945902255.1	MoE-23oct19-109	Rickettsia typhi					MoE-23oct19-109			Contig	2022-09-10	CAMDMO01	
+GCA_945903615.1	TrE-25oct19-174	Rickettsia typhi					TrE-25oct19-174			Contig	2022-09-15	CAMDOL01	
+GCA_945861605.1	LE-02apr19-142	Rickettsia typhi					LE-02apr19-142			Contig	2022-09-09	CAMAVG01	
+GCA_945878545.1	TE-08apr19-99	Rickettsia typhi					TE-08apr19-99			Contig	2022-09-10	CAMCTQ01	
+GCA_945872005.1	MiH-22jul19-381	Rickettsia typhi					MiH-22jul19-381			Contig	2022-09-10	CAMBYD01	
+GCA_945906835.1	TrE-03may19-48	Rickettsia typhi					TrE-03may19-48			Contig	2022-09-10	CAMDRL01	
+GCA_945889285.1	MH-09jul19-98	Rickettsia typhi					MH-09jul19-98			Contig	2022-09-10	CAMDBG01	
+GCA_945888585.1	ME-21oct19-62	Rickettsia typhi					ME-21oct19-62			Contig	2022-09-10	CAMDAI01	
+GCA_943325945.2	HRS-ES6-bin-141	Rickettsia typhi					HRS-ES13-bin-184			Contig	2023-04-19	CALPRJ02	
+GCA_945861125.1	MaE-04nov19-21	Rickettsia typhi					MaE-04nov19-21			Contig	2022-09-09	CAMASZ01	
+GCA_945898025.1	MoE-02may19-87	Rickettsia typhi					MoE-02may19-87			Contig	2022-09-10	CAMDGT01	
+GCA_945878625.1	TE-11nov19-156	Rickettsia typhi					TE-11nov19-156			Contig	2022-09-10	CAMDXF01	
+GCA_943325485.2	HRSG-E10-bin-53	Rickettsia typhi					HRS-ES1-bin-450			Contig	2023-04-20	CALPPP02	
+GCA_945903525.1	ZH-03apr19-303	Rickettsia typhi					ZH-03apr19-303			Contig	2022-09-15	CAMDOC01	
+GCA_945872725.1	ZE-03apr19-165	Rickettsia typhi					ZE-03apr19-165			Contig	2022-09-10	CAMCAP01	
+GCA_945872745.1	ZE-13nov19-109	Rickettsia typhi					ZE-13nov19-109			Contig	2022-09-10	CAMCAS01	
+GCA_963853755.1	Ir_d1_Rh	Rickettsia helvetica					Ir_d1_Rh		Annotation submitted by National Institute of Public Health and Environment (RIVM)	Contig	2024-07-09	CAWKXV01	
+GCA_946121015.1	R184	Candidatus Rickettsia senegalensis		R184						Contig	2022-09-19	CAMGYG01	
+GCA_019468145.1	ASM1946814v1	Rickettsia endosymbiont of Bradysia coprophila					Holo2-sym-1			Contig	2021-08-09	JAHXDM01	
+GCA_041477405.1	ASM4147740v1	Candidatus Rickettsia barbariae		BIME					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-08-26	JBEWYL01	
+GCA_020404545.1	ASM2040454v1	Rickettsia endosymbiont of Proechinophthirus fluctus					Pfluc4		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDW01	
+GCA_020404365.1	ASM2040436v1	Rickettsia endosymbiont of Columbicola hoogstraali					Choog2		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDR01	
+GCA_001051325.1	Rickettsia aeschlimannii	Rickettsia aeschlimannii								Contig	2014-06-25	CCER01	
+GCF_001051325.1	Rickettsia aeschlimannii	Rickettsia aeschlimannii							NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2014-06-25	CCER01	
+GCA_020404445.1	ASM2040444v1	Rickettsia endosymbiont of Degeeriella rufa					Drufa1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDU01	
+GCA_048496855.1	ASM4849685v1	Rickettsia aeschlimannii					NX019		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWY01	
+GCA_047973405.1	ASM4797340v1	Rickettsia aeschlimannii		Ning-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-02-24	JBFQGO01	
+GCA_048496935.1	ASM4849693v1	Rickettsia aeschlimannii					NX015		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWU01	
+GCA_048497115.1	ASM4849711v1	Rickettsia aeschlimannii					NX005		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWL01	
+GCA_048497015.1	ASM4849701v1	Rickettsia aeschlimannii					NX009		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWP01	
+GCA_047973485.1	ASM4797348v1	Rickettsia aeschlimannii		Ning-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-02-24	JBFQGP01	
+GCA_048496815.1	ASM4849681v1	Rickettsia aeschlimannii					NX020		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWZ01	
+GCA_048496875.1	ASM4849687v1	Rickettsia aeschlimannii					NX018		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWX01	
+GCA_048497075.1	ASM4849707v1	Rickettsia aeschlimannii					NX007		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWN01	
+GCA_048497095.1	ASM4849709v1	Rickettsia aeschlimannii					NX006		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWM01	
+GCA_048496755.1	ASM4849675v1	Rickettsia aeschlimannii					NX029		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXD01	
+GCA_048497035.1	ASM4849703v1	Rickettsia aeschlimannii					NX010		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWQ01	
+GCA_048496835.1	ASM4849683v1	Rickettsia aeschlimannii					NX022		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXA01	
+GCA_015657545.1	ASM1565754v1	Rickettsia sp.					MM_Alph2018		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2020-11-23	JADHZC01	11
+GCA_048497155.1	ASM4849715v1	Rickettsia aeschlimannii					NX001		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWJ01	
+GCA_048496995.1	ASM4849699v1	Rickettsia aeschlimannii					NX011		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWR01	
+GCA_020881245.1	Gdoso1	Rickettsia endosymbiont of Graphium doson					Gdoso1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYI01	
+GCA_048496775.1	ASM4849677v1	Rickettsia aeschlimannii					NX028		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXC01	
+GCA_964554285.1	SRP186780_co1_33	uncultured Rickettsia sp.					SRP186780_co1_33			Contig	2025-01-05	CAZKNN01	
+GCA_048496915.1	ASM4849691v1	Rickettsia aeschlimannii					NX016		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWV01	
+GCA_964505265.1	binchicken_co298_55	uncultured Rickettsia sp.					binchicken_co298_55			Scaffold	2025-01-07	CAZDGN01	30
+GCA_048495315.1	ASM4849531v1	Rickettsia endosymbiont of Haemaphysalis japonica					NX142		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZU01	
+GCA_038131245.1	139572_S173.scaffolds.fasta	Rickettsia sp.					139572_S173_metabat_bins_sens.tsv.101			Scaffold	2024-04-15	JAYPPA01	30
+GCA_048496895.1	ASM4849689v1	Rickettsia aeschlimannii					NX017		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWW01	
+GCA_036857515.1	ASM3685751v1	Candidatus Rickettsia tasmanensis		B6T					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-02-23	JAQCNX01	
+GCA_048496955.1	ASM4849695v1	Rickettsia aeschlimannii					NX014		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWT01	
+GCA_020881195.1	ASM2088119v1	Rickettsia endosymbiont of Pseudomimeciton antennatum					Pante1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYL01	
+GCA_964515755.1	SRP286056_co2_91	uncultured Rickettsia sp.					SRP286056_co2_91			Scaffold	2025-01-07	CAZEVK01	81
+GCA_023269695.1	ASM2326969v1	Rickettsia sp.					nzgw532			Scaffold	2022-05-06	JAHFPS01	101
+GCA_020404425.1	ASM2040442v1	Rickettsia endosymbiont of Pyrocoelia pectoralis					Ppec13		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDX01	
+GCA_048497135.1	ASM4849713v1	Rickettsia aeschlimannii					NX003		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWK01	
+GCA_020881375.1	ASM2088137v1	Rickettsia endosymbiont of Ecitomorpha arachnoides					Earac4		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYG01	
+GCA_048495375.1	ASM4849537v1	Rickettsia endosymbiont of Haemaphysalis japonica					NX144		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZV01	
+GCA_020404465.1	ASM2040446v1	Rickettsia endosymbiont of Omalisus fontisbellaquei					Ofont3		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDV01	
+GCA_020404555.1	ASM2040455v1	Rickettsia endosymbiont of Sericostoma sp.					Ssp2		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDY01	
+GCA_048497055.1	ASM4849705v1	Rickettsia aeschlimannii					NX008		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWO01	
+GCA_020404565.1	ASM2040456v1	Rickettsia endosymbiont of Sericostoma sp. HW-2014					Ssp4		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDZ01	
+GCA_964409695.1	SRP296810_co1_77	uncultured Rickettsia sp.					SRP296810_co1_77			Scaffold	2025-01-06	CAYPDX01	100
+GCA_020881125.1	ASM2088112v1	Rickettsia endosymbiont of Labidopullus appendiculatus					Lappe3		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYP01	
+GCA_048496975.1	ASM4849697v1	Rickettsia aeschlimannii					NX012		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCWS01	
+GCA_020881155.1	ASM2088115v1	Rickettsia endosymbiont of Sceptobius lativentris					Slati1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYO01	
+GCA_020881175.1	ASM2088117v1	Rickettsia endosymbiont of Platyusa sonomae					Psono2		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYM01	
+GCA_020881115.1	Sanch3	Rickettsia endosymbiont of Stiretrus anchorago					Sanch3		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYN01	
+GCA_020881235.1	ASM2088123v1	Rickettsia endosymbiont of Oxypoda opaca					Oopac6		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYK01	
+GCA_020881295.1	ASM2088129v1	Rickettsia endosymbiont of Glossina mortisans submortisans					RiTSETSE		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2021-11-15	JAJIYT01	172
+GCA_964448795.1	SRP329387_co2_89	uncultured Rickettsia sp.					SRP329387_co2_89			Scaffold	2025-01-05	CAYUWZ01	86
+GCA_020881075.1	ASM2088107v1	Rickettsia endosymbiont of Labidopullus appendiculatus					Lappe4		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYQ01	
+GCA_020048975.1	ASM2004897v1	Rickettsia sp.					bin_208			Scaffold	2021-09-20	JAIFLQ01	95
+GCA_020881275.1	ASM2088127v1	Rickettsia endosymbiont of Gnoriste bilineata					Gbili3		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYH01	
+GCA_020404525.1	ASM2040452v1	Rickettsia endosymbiont of Ceroptres masudai					Cmasu2		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDS01	
+GCA_048495395.1	ASM4849539v1	Rickettsia endosymbiont of Haemaphysalis japonica					NX139		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCZT01	
+GCA_027294145.1	ASM2729414v1	Rickettsia endosymbiont of Ixodes ricinus					V350045519_L01_13.3		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-12-26	JAPYLH01	
+GCA_005791235.1	ASM579123v1	Rickettsia sp.					F1-20-MAGs063			Contig	2019-05-24	SXXS01	
+GCA_027294025.1	ASM2729402v1	Rickettsia endosymbiont of Ixodes ricinus					V350045519_L01_14.1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-12-26	JAPYLI01	
+GCA_046530725.1	ASM4653072v1	Rickettsia sp.					SUIform-MAG4		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-01-07	JBHEQR01	
+GCF_046530725.1	ASM4653072v1	Rickettsia sp.					SUIform-MAG4		GCF_046530725.1-RS_2025_01_08	Contig	2025-01-07	JBHEQR01	
+GCA_020404375.1	ASM2040437v1	Rickettsia endosymbiont of Bembidion nr. Transversale					Btrans1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDQ01	
+GCA_020404495.1	ASM2040449v1	Rickettsia endosymbiont of Bembidion lapponicum					Blapp1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDP01	
+GCA_027294015.1	ASM2729401v1	Rickettsia endosymbiont of Ixodes persulcatus					ChO_S25.1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-12-26	JAPYKZ01	
+GCA_031260495.1	ASM3126049v1	Rickettsia sp.					Ast373_bin19		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-09-07	JAIRJV01	
+GCA_031254535.1	ASM3125453v1	Rickettsia sp.					Cx337_bin23		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-09-07	JAIRUG01	
+GCA_964413985.1	SRP286056_co2_541	uncultured Rickettsia sp.					SRP286056_co2_541			Scaffold	2025-01-07	CAYPUN01	250
+GCA_048496735.1	ASM4849673v1	Rickettsia aeschlimannii					NX030		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-07	JBGCXE01	
+GCA_027293795.1	ASM2729379v1	Rickettsia endosymbiont of Ixodes persulcatus					IrW_S20.002		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-12-26	JAPYLE01	
+GCA_020881085.1	moomin	Rickettsia endosymbiont of Bryobia graminum					moomin		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYR01	
+GCA_964544715.1	SRP269274_co1_1	uncultured Rickettsia sp.					SRP269274_co1_1			Scaffold	2025-01-06	CAZJDC01	243
+GCA_027293825.1	ASM2729382v1	Rickettsia endosymbiont of Ixodes persulcatus					IrO_S23.001		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-12-26	JAPYLD01	
+GCA_020404485.1	ASM2040448v1	Rickettsia endosymbiont of Diachasma alloeum					Dallo3		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-10-09	DYDT01	
+GCA_031254215.1	ASM3125421v1	Rickettsia sp.					Ehx436_bin18		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-09-07	JAIRUX01	
+GCA_027293855.1	ASM2729385v1	Rickettsia endosymbiont of Ixodes persulcatus					KhW_S21.002		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-12-26	JAPYLG01	
+GCA_027293985.1	ASM2729398v1	Rickettsia endosymbiont of Ixodes persulcatus					GAO_S22.002		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-12-26	JAPYLB01	
+GCA_020881315.1	ASM2088131v1	Rickettsia endosymbiont of Eriopis connexa					Econn1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-11-15	JAJIYS01	
+GCA_038133445.1	139590_S191.scaffolds.fasta	Rickettsia sp.					139590_S191_metabat_bins_2.tsv.073_sub			Scaffold	2024-04-15	JAYPTG01	275
+GCA_027293995.1	ASM2729399v1	Rickettsia endosymbiont of Ixodes persulcatus					ChW_S18.001		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-12-26	JAPYLA01	
+GCA_038121145.1	139570_S171.scaffolds.fasta	Rickettsia sp.					139570_S171_metabat_bins_2.tsv.179			Scaffold	2024-04-15	JAYONC01	218
+GCA_027294005.1	ASM2729400v1	Rickettsia endosymbiont of Ixodes persulcatus					GAW_S19.001		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-12-26	JAPYLC01	
+GCA_964536095.1	SRP220891_co5_83	uncultured Rickettsia sp.					SRP220891_co5_83			Scaffold	2025-01-06	CAZHVU01	333
+GCA_964562565.1	SRP286056_co2_225	uncultured Rickettsia sp.					SRP286056_co2_225			Scaffold	2025-01-08	CAZLTZ01	535
+GCA_903837685.1	freshwater MAG --- AlinenLipids_bin-4148	uncultured Rickettsia sp.					AlinenLipids_bin-4148			Contig	2020-07-17	CAILVQ01	
+GCA_013435745.1	ASM1343574v1	Candidatus Rickettsia Torix (Bemisia tabaci)		WHLR						Scaffold	2020-07-21	NVXZ01	508
+GCA_027293835.1	ASM2729383v1	Rickettsia endosymbiont of Ixodes persulcatus					KhO_S24.002		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-12-26	JAPYLF01	
+GCA_038119955.1	139572_S173.scaffolds.fasta	Rickettsia sp.					139572_S173_metabat_bins_2.tsv.019			Scaffold	2024-04-15	JAYOKT01	354

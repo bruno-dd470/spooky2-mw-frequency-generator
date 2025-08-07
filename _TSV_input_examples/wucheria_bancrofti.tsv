@@ -1,0 +1,8 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_005281725.1	ASM528172v1	Wuchereria bancrofti					17-3			Scaffold	2019-05-13	SSBO01	705
+GCA_002204235.2	ASM220423v2	Wolbachia endosymbiont of Wuchereria bancrofti		wWb					Annotation submitted by University of Maryland Baltimore	Scaffold	2017-07-07	NJBR02	100
+GCF_002204235.2	ASM220423v2	Wolbachia endosymbiont of Wuchereria bancrofti		wWb					GCF_002204235.2-RS_2025_01_08	Scaffold	2017-07-07	NJBR02	100
+GCA_001555675.1	Wb_PNG_Genome_assembly_pt22	Wuchereria bancrofti					PNG22			Scaffold	2016-02-09	LAQH01	5105
+GCA_900622535.1	W_bancrofti_Jakarta_0011_upd	Wuchereria bancrofti							Annotation submitted by WTSI	Scaffold	2018-12-05	UYWW01	13520
+GCA_000180755.1	Wuchereria_bancrofti_V1	Wuchereria bancrofti							Annotation submitted by Broad Institute	Scaffold	2010-02-03	ADBV01	25884
+GCA_000338395.1	ASM33839v1	Wolbachia endosymbiont of Wuchereria bancrofti								Contig	2013-02-07	ADHD01	

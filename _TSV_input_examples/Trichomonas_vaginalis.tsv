@@ -1,0 +1,5 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_026262505.1	NYU_TvagG3_2	Trichomonas vaginalis G3		G3					Annotation submitted by New York University	Chromosome	2022-11-21	JAOSJJ01	218
+GCF_026262505.1	NYU_TvagG3_2	Trichomonas vaginalis G3		G3					Annotation submitted by New York University	Chromosome	2022-11-21	JAOSJJ01	218
+GCA_002891335.1	ASM289133v1	Trichomonas vaginalis		ATCC 30188						Contig	2018-01-17	MJMQ01	
+GCA_000002825.3	ASM282v3	Trichomonas vaginalis G3		G3					Annotation submitted by TIGR	Scaffold	2022-12-02	AAHC03	64769

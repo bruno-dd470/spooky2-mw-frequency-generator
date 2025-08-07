@@ -1,0 +1,335 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000069965.1	ASM6996v1	Proteus mirabilis HI4320		HI4320					Annotation submitted by Sanger Institute	Complete Genome	2008-04-03		2
+GCF_000069965.1	ASM6996v1	Proteus mirabilis HI4320		HI4320					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2008-04-03		2
+GCA_002180235.1	ASM218023v1	Proteus mirabilis		AR_0155					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-06-08		2
+GCF_002180235.1	ASM218023v1	Proteus mirabilis		AR_0155					GCF_002180235.1-RS_2025_02_16	Complete Genome	2017-06-08		2
+GCA_038403595.1	ASM3840359v1	Proteus mirabilis		P3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-22		3
+GCF_038403595.1	ASM3840359v1	Proteus mirabilis		P3					GCF_038403595.1-RS_2024_04_23	Complete Genome	2024-04-24		3
+GCA_037902785.1	ASM3790278v1	Proteus mirabilis		P13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-30		2
+GCF_037902785.1	ASM3790278v1	Proteus mirabilis		P13					GCF_037902785.1-RS_2024_04_05	Complete Genome	2024-04-05		2
+GCA_022453625.1	ASM2245362v1	Proteus mirabilis		PM8762						Complete Genome	2022-03-03		1
+GCF_022453625.1	ASM2245362v1	Proteus mirabilis		PM8762					GCF_022453625.1-RS_2024_04_14	Complete Genome	2022-03-03		1
+GCA_023242175.1	ASM2324217v1	Proteus mirabilis		HURS-181823					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-05		1
+GCF_023242175.1	ASM2324217v1	Proteus mirabilis		HURS-181823					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-05		1
+GCA_023242195.1	ASM2324219v1	Proteus mirabilis		HURS-186083					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-05-05		1
+GCF_023242195.1	ASM2324219v1	Proteus mirabilis		HURS-186083					GCF_023242195.1-RS_2024_05_18	Complete Genome	2022-05-05		1
+GCA_001640985.1	ASM164098v1	Proteus mirabilis		AOUC-001					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-05-09		1
+GCF_001640985.1	ASM164098v1	Proteus mirabilis		AOUC-001					GCF_001640985.1-RS_2025_03_05	Complete Genome	2016-05-09		1
+GCA_033170425.1	ASM3317042v1	Proteus mirabilis		PM33					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		3
+GCF_033170425.1	ASM3317042v1	Proteus mirabilis		PM33					GCF_033170425.1-RS_2025_01_23	Complete Genome	2023-11-01		3
+GCA_033170525.1	ASM3317052v1	Proteus mirabilis		PM54					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		3
+GCF_033170525.1	ASM3317052v1	Proteus mirabilis		PM54					GCF_033170525.1-RS_2025_01_23	Complete Genome	2023-11-01		3
+GCA_033170595.1	ASM3317059v1	Proteus mirabilis		PM74					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		2
+GCF_033170595.1	ASM3317059v1	Proteus mirabilis		PM74					GCF_033170595.1-RS_2025_01_23	Complete Genome	2023-11-01		2
+GCA_033170575.1	ASM3317057v1	Proteus mirabilis		PM73					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		2
+GCF_033170575.1	ASM3317057v1	Proteus mirabilis		PM73					GCF_033170575.1-RS_2025_01_23	Complete Genome	2023-11-01		2
+GCA_003073935.1	ASM307393v1	Proteus mirabilis		AR379					Annotation submitted by IGS, University of Maryland, Baltimore	Complete Genome	2018-04-30		6
+GCF_003073935.1	ASM307393v1	Proteus mirabilis		AR379					GCF_003073935.1-RS_2024_04_14	Complete Genome	2018-04-30		6
+GCA_032761195.1	ASM3276119v1	Proteus mirabilis		PM1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-17		2
+GCF_032761195.1	ASM3276119v1	Proteus mirabilis		PM1					GCF_032761195.1-RS_2024_10_27	Complete Genome	2023-10-17		2
+GCA_013343255.1	ASM1334325v1	Proteus mirabilis		L90-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-15		3
+GCF_013343255.1	ASM1334325v1	Proteus mirabilis		L90-1					GCF_013343255.1-RS_2024_07_23	Complete Genome	2020-06-15		3
+GCA_018421655.2	ASM1842165v2	Proteus mirabilis		Survcare401					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-01-16		3
+GCF_018421655.2	ASM1842165v2	Proteus mirabilis		Survcare401					GCF_018421655.2-RS_2025_01_17	Complete Genome	2025-01-17		3
+GCA_016772335.1	ASM1677233v1	Proteus mirabilis		C55					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-01-29		1
+GCF_016772335.1	ASM1677233v1	Proteus mirabilis		C55					GCF_016772335.1-RS_2024_03_23	Complete Genome	2021-01-29		1
+GCA_002197405.1	ASM219740v1	Proteus mirabilis		AR_0156					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-06-16		4
+GCF_002197405.1	ASM219740v1	Proteus mirabilis		AR_0156					GCF_002197405.1-RS_2025_02_16	Complete Genome	2017-06-16		4
+GCA_019443785.1	ASM1944378v1	Proteus mirabilis		HNS2p					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-08-03		1
+GCF_019443785.1	ASM1944378v1	Proteus mirabilis		HNS2p					GCF_019443785.1-RS_2024_09_07	Complete Genome	2021-08-03		1
+GCA_038401985.1	ASM3840198v1	Proteus mirabilis		P8					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-22		4
+GCF_038401985.1	ASM3840198v1	Proteus mirabilis		P8					GCF_038401985.1-RS_2024_04_23	Complete Genome	2024-04-24		4
+GCA_013357585.1	ASM1335758v1	Proteus mirabilis		MPE0346						Complete Genome	2020-06-17		1
+GCF_013357585.1	ASM1335758v1	Proteus mirabilis		MPE0346					GCF_013357585.1-RS_2024_07_25	Complete Genome	2020-06-17		1
+GCA_021228935.1	ASM2122893v1	Proteus mirabilis		PM1162					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-19		2
+GCF_021228935.1	ASM2122893v1	Proteus mirabilis		PM1162					GCF_021228935.1-RS_2025_02_16	Complete Genome	2021-12-19		2
+GCA_009806715.1	ASM980671v1	Proteus mirabilis		SCBX1.1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-12-28		3
+GCF_009806715.1	ASM980671v1	Proteus mirabilis		SCBX1.1					GCF_009806715.1-RS_2024_04_14	Complete Genome	2019-12-28		3
+GCA_041888785.1	ASM4188878v1	Proteus mirabilis		20119					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-09-10		2
+GCF_041888785.1	ASM4188878v1	Proteus mirabilis		20119					GCF_041888785.1-RS_2024_09_11	Complete Genome	2024-09-11		2
+GCA_002055685.1	ASM205568v1	Proteus mirabilis		AR_0059					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-03-21		1
+GCF_002055685.1	ASM205568v1	Proteus mirabilis		AR_0059					GCF_002055685.1-RS_2025_03_05	Complete Genome	2017-03-21		1
+GCA_003855635.1	ASM385563v1	Proteus mirabilis		PmSC1111					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-02		1
+GCF_003855635.1	ASM385563v1	Proteus mirabilis		PmSC1111					GCF_003855635.1-RS_2024_04_08	Complete Genome	2018-12-02		1
+GCA_016772355.1	ASM1677235v1	Proteus mirabilis		C74					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-01-29		1
+GCF_016772355.1	ASM1677235v1	Proteus mirabilis		C74					GCF_016772355.1-RS_2025_03_03	Complete Genome	2021-01-29		1
+GCA_045689305.1	ASM4568930v1	Proteus mirabilis		PM11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-31		1
+GCF_045689305.1	ASM4568930v1	Proteus mirabilis		PM11					GCF_045689305.1-RS_2024_12_05	Complete Genome	2024-12-06		1
+GCA_013358795.1	ASM1335879v1	Proteus mirabilis		HN2p					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-18		1
+GCF_013358795.1	ASM1335879v1	Proteus mirabilis		HN2p					GCF_013358795.1-RS_2024_07_25	Complete Genome	2020-06-18		1
+GCA_023702575.1	ASM2370257v1	Proteus mirabilis		FZP2936					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-12		3
+GCF_023702575.1	ASM2370257v1	Proteus mirabilis		FZP2936					GCF_023702575.1-RS_2024_06_14	Complete Genome	2022-06-12		3
+GCA_023702595.1	ASM2370259v1	Proteus mirabilis		FZP3115					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-12		3
+GCF_023702595.1	ASM2370259v1	Proteus mirabilis		FZP3115					GCF_023702595.1-RS_2024_06_14	Complete Genome	2022-06-12		3
+GCA_037903545.1	ASM3790354v1	Proteus mirabilis		P12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-30		2
+GCF_037903545.1	ASM3790354v1	Proteus mirabilis		P12					GCF_037903545.1-RS_2024_04_05	Complete Genome	2024-04-05		2
+GCA_016939715.1	ASM1693971v1	Proteus mirabilis		PM52260					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-02-25		3
+GCF_016939715.1	ASM1693971v1	Proteus mirabilis		PM52260					GCF_016939715.1-RS_2024_04_29	Complete Genome	2021-02-25		3
+GCA_016939735.1	ASM1693973v1	Proteus mirabilis		PM52808					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-02-25		4
+GCF_016939735.1	ASM1693973v1	Proteus mirabilis		PM52808					GCF_016939735.1-RS_2024_04_29	Complete Genome	2021-02-25		4
+GCA_013256075.1	ASM1325607v1	Proteus mirabilis		YPM35					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-03		4
+GCF_013256075.1	ASM1325607v1	Proteus mirabilis		YPM35					GCF_013256075.1-RS_2024_08_24	Complete Genome	2020-06-03		4
+GCA_008195605.1	ASM819560v1	Proteus mirabilis		CRPM10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-09-02		2
+GCF_008195605.1	ASM819560v1	Proteus mirabilis		CRPM10					GCF_008195605.1-RS_2024_10_16	Complete Genome	2019-09-02		2
+GCA_017901195.1	ASM1790119v1	Proteus mirabilis		1035					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-12		2
+GCF_017901195.1	ASM1790119v1	Proteus mirabilis		1035					GCF_017901195.1-RS_2024_05_14	Complete Genome	2021-04-12		2
+GCA_039566985.1	ASM3956698v1	Proteus mirabilis		PM-OXA-06					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-08		1
+GCF_039566985.1	ASM3956698v1	Proteus mirabilis		PM-OXA-06					GCF_039566985.1-RS_2024_05_09	Complete Genome	2024-05-10		1
+GCA_036604195.1	ASM3660419v1	Proteus mirabilis		PM1163					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-02-14		1
+GCF_036604195.1	ASM3660419v1	Proteus mirabilis		PM1163					GCF_036604195.1-RS_2024_04_05	Complete Genome	2024-04-05		1
+GCA_046736405.1	ASM4673640v1	Proteus mirabilis		PM1163					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-01-16		1
+GCF_046736405.1	ASM4673640v1	Proteus mirabilis		PM1163					GCF_046736405.1-RS_2025_01_17	Complete Genome	2025-01-17		1
+GCA_046105005.1	ASM4610500v1	Proteus mirabilis		KUST-1312						Complete Genome	2024-12-16		2
+GCF_046105005.1	ASM4610500v1	Proteus mirabilis		KUST-1312					GCF_046105005.1-RS_2024_12_17	Complete Genome	2024-12-18		2
+GCA_026016145.1	ASM2601614v1	Proteus mirabilis		NYP6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-07		1
+GCF_026016145.1	ASM2601614v1	Proteus mirabilis		NYP6					GCF_026016145.1-RS_2024_11_27	Complete Genome	2022-11-07		1
+GCA_039566995.1	ASM3956699v1	Proteus mirabilis		PM-OXA-01					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-08		1
+GCF_039566995.1	ASM3956699v1	Proteus mirabilis		PM-OXA-01					GCF_039566995.1-RS_2024_05_09	Complete Genome	2024-05-10		1
+GCA_026016125.1	ASM2601612v1	Proteus mirabilis		NYP73					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-07		1
+GCF_026016125.1	ASM2601612v1	Proteus mirabilis		NYP73					GCF_026016125.1-RS_2024_11_27	Complete Genome	2022-11-07		1
+GCA_026016045.1	ASM2601604v1	Proteus mirabilis		CZP17					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-07		1
+GCF_026016045.1	ASM2601604v1	Proteus mirabilis		CZP17					GCF_026016045.1-RS_2024_11_27	Complete Genome	2022-11-07		1
+GCA_045287485.1	ASM4528748v1	Proteus mirabilis		PM9					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-31		2
+GCF_045287485.1	ASM4528748v1	Proteus mirabilis		PM9					GCF_045287485.1-RS_2024_11_26	Complete Genome	2024-11-26		2
+GCA_011045575.1	ASM1104557v1	Proteus mirabilis		1701092					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-02		1
+GCF_011045575.1	ASM1104557v1	Proteus mirabilis		1701092					GCF_011045575.1-RS_2024_04_15	Complete Genome	2020-03-02		1
+GCA_002310895.1	ASM231089v1	Proteus mirabilis		T18					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-09-18		2
+GCF_002310895.1	ASM231089v1	Proteus mirabilis		T18					GCF_002310895.1-RS_2025_02_16	Complete Genome	2017-09-18		2
+GCA_026016105.1	ASM2601610v1	Proteus mirabilis		NYP69					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-07		1
+GCF_026016105.1	ASM2601610v1	Proteus mirabilis		NYP69					GCF_026016105.1-RS_2024_11_27	Complete Genome	2022-11-07		1
+GCA_025264285.1	ASM2526428v1	Proteus mirabilis		XH983					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-09-19		2
+GCF_025264285.1	ASM2526428v1	Proteus mirabilis		XH983					GCF_025264285.1-RS_2024_10_12	Complete Genome	2022-09-19		2
+GCA_033170465.1	ASM3317046v1	Proteus mirabilis		PM35					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		3
+GCF_033170465.1	ASM3317046v1	Proteus mirabilis		PM35					GCF_033170465.1-RS_2025_01_23	Complete Genome	2023-11-01		3
+GCA_028768505.1	ASM2876850v1	Proteus mirabilis		CY32					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-02-22		3
+GCF_028768505.1	ASM2876850v1	Proteus mirabilis		CY32					GCF_028768505.1-RS_2024_03_27	Complete Genome	2023-02-22		3
+GCA_040893115.1	ASM4089311v1	Proteus mirabilis		SH-4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-24		1
+GCF_040893115.1	ASM4089311v1	Proteus mirabilis		SH-4					GCF_040893115.1-RS_2024_07_28	Complete Genome	2024-07-29		1
+GCA_013357505.1	ASM1335750v1	Proteus mirabilis		MPE0027						Complete Genome	2020-06-17		1
+GCF_013357505.1	ASM1335750v1	Proteus mirabilis		MPE0027					GCF_013357505.1-RS_2024_07_25	Complete Genome	2020-06-17		1
+GCA_045689315.1	ASM4568931v1	Proteus mirabilis		PM14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-31		4
+GCF_045689315.1	ASM4568931v1	Proteus mirabilis		PM14					GCF_045689315.1-RS_2024_12_05	Complete Genome	2024-12-06		4
+GCA_012516515.1	ASM1251651v1	Proteus mirabilis		STP3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-04-19		1
+GCF_012516515.1	ASM1251651v1	Proteus mirabilis		STP3					GCF_012516515.1-RS_2024_05_11	Complete Genome	2020-04-19		1
+GCA_018972025.2	ASM1897202v2	Proteus mirabilis		XH1653					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-07-29		1
+GCF_018972025.2	ASM1897202v2	Proteus mirabilis		XH1653					GCF_018972025.2-RS_2024_11_27	Complete Genome	2021-07-29		1
+GCA_038070595.1	ASM3807059v1	Proteus mirabilis		PM-OXA-02					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-11		1
+GCF_038070595.1	ASM3807059v1	Proteus mirabilis		PM-OXA-02					GCF_038070595.1-RS_2024_04_11	Complete Genome	2024-04-12		1
+GCA_000784015.2	ASM78401v2	Proteus mirabilis		FDAARGOS_60					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-01-29		1
+GCF_000784015.2	ASM78401v2	Proteus mirabilis		FDAARGOS_60					GCF_000784015.2-RS_2024_11_06	Complete Genome	2018-01-29		1
+GCA_009684665.1	ASM968466v1	Proteus mirabilis		ENT1157					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-11-20		1
+GCF_009684665.1	ASM968466v1	Proteus mirabilis		ENT1157					GCF_009684665.1-RS_2024_03_31	Complete Genome	2019-11-20		1
+GCA_013357545.1	ASM1335754v1	Proteus mirabilis		MPE5139						Complete Genome	2020-06-17		1
+GCF_013357545.1	ASM1335754v1	Proteus mirabilis		MPE5139					GCF_013357545.1-RS_2024_07_25	Complete Genome	2020-06-17		1
+GCA_017808555.1	ASM1780855v1	Proteus mirabilis		RGF134-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-06		3
+GCF_017808555.1	ASM1780855v1	Proteus mirabilis		RGF134-1					GCF_017808555.1-RS_2024_04_07	Complete Genome	2021-04-06		3
+GCA_038070585.1	ASM3807058v1	Proteus mirabilis		PM-OXA-05					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-11		1
+GCF_038070585.1	ASM3807058v1	Proteus mirabilis		PM-OXA-05					GCF_038070585.1-RS_2024_04_11	Complete Genome	2024-04-12		1
+GCA_033214275.1	ASM3321427v1	Proteus mirabilis		PM15					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-02		2
+GCF_033214275.1	ASM3321427v1	Proteus mirabilis		PM15					GCF_033214275.1-RS_2025_01_23	Complete Genome	2023-11-02		2
+GCA_033802725.1	ASM3380272v1	Proteus mirabilis		PM46					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-19		2
+GCF_033802725.1	ASM3380272v1	Proteus mirabilis		PM46					GCF_033802725.1-RS_2024_11_19	Complete Genome	2023-11-19		2
+GCA_033170485.1	ASM3317048v1	Proteus mirabilis		PM38					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		2
+GCF_033170485.1	ASM3317048v1	Proteus mirabilis		PM38					GCF_033170485.1-RS_2025_01_23	Complete Genome	2023-11-01		2
+GCA_033170505.1	ASM3317050v1	Proteus mirabilis		PM44					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		2
+GCF_033170505.1	ASM3317050v1	Proteus mirabilis		PM44					GCF_033170505.1-RS_2025_01_23	Complete Genome	2023-11-01		2
+GCA_002310875.1	ASM231087v1	Proteus mirabilis		T21					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-09-18		3
+GCF_002310875.1	ASM231087v1	Proteus mirabilis		T21					GCF_002310875.1-RS_2025_02_16	Complete Genome	2017-09-18		3
+GCA_008041895.1	ASM804189v1	Proteus mirabilis		VAC					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-08-21		1
+GCF_008041895.1	ASM804189v1	Proteus mirabilis		VAC					GCF_008041895.1-RS_2024_10_12	Complete Genome	2019-08-21		1
+GCA_047305425.1	ASM4730542v1	Proteus mirabilis		BL95					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-01-29		1
+GCF_047305425.1	ASM4730542v1	Proteus mirabilis		BL95					GCF_047305425.1-RS_2025_01_31	Complete Genome	2025-01-31		1
+GCA_000783575.2	ASM78357v2	Proteus mirabilis		FDAARGOS_81					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-01-29		1
+GCF_000783575.2	ASM78357v2	Proteus mirabilis		FDAARGOS_81					GCF_000783575.2-RS_2024_11_06	Complete Genome	2018-01-29		1
+GCA_011149675.1	ASM1114967v1	Proteus mirabilis		PmBR607					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-11		3
+GCF_011149675.1	ASM1114967v1	Proteus mirabilis		PmBR607					GCF_011149675.1-RS_2024_07_23	Complete Genome	2020-03-11		3
+GCA_003855615.1	ASM385561v1	Proteus mirabilis		PmBC1123					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-12-02		1
+GCF_003855615.1	ASM385561v1	Proteus mirabilis		PmBC1123					GCF_003855615.1-RS_2024_04_08	Complete Genome	2018-12-02		1
+GCA_014843115.1	ASM1484311v1	Proteus mirabilis		S012						Complete Genome	2020-10-05		1
+GCF_014843115.1	ASM1484311v1	Proteus mirabilis		S012					GCF_014843115.1-RS_2025_01_10	Complete Genome	2020-10-05		1
+GCA_031658075.3	ASM3165807v3	Proteus mirabilis		2023CK-01118					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-12-20		2
+GCF_031658075.1	ASM3165807v3	Proteus mirabilis		2023CK-01118					GCF_031658075.1-RS_2024_12_02	Complete Genome	2024-11-02		2
+GCA_041519755.1	ASM4151975v1	Proteus mirabilis		CriePir1633					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-08-27		1
+GCF_041519755.1	ASM4151975v1	Proteus mirabilis		CriePir1633					GCF_041519755.1-RS_2024_08_28	Complete Genome	2024-08-29		1
+GCA_026016065.1	ASM2601606v1	Proteus mirabilis		CZP44					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-07		1
+GCF_026016065.1	ASM2601606v1	Proteus mirabilis		CZP44					GCF_026016065.1-RS_2024_11_27	Complete Genome	2022-11-07		1
+GCA_038070575.1	ASM3807057v1	Proteus mirabilis		PM-OXA-09					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-11		2
+GCF_038070575.1	ASM3807057v1	Proteus mirabilis		PM-OXA-09					GCF_038070575.1-RS_2024_04_11	Complete Genome	2024-04-12		2
+GCA_013357525.1	ASM1335752v1	Proteus mirabilis		MPE4069						Complete Genome	2020-06-17		1
+GCF_013357525.1	ASM1335752v1	Proteus mirabilis		MPE4069					GCF_013357525.1-RS_2024_07_25	Complete Genome	2020-06-17		1
+GCA_038070545.1	ASM3807054v1	Proteus mirabilis		PM-OXA-10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-11		2
+GCF_038070545.1	ASM3807054v1	Proteus mirabilis		PM-OXA-10					GCF_038070545.1-RS_2024_04_11	Complete Genome	2024-04-12		2
+GCA_013357425.1	ASM1335742v1	Proteus mirabilis		MPE0767						Complete Genome	2020-06-17		1
+GCF_013357425.1	ASM1335742v1	Proteus mirabilis		MPE0767					GCF_013357425.1-RS_2024_07_25	Complete Genome	2020-06-17		1
+GCA_013357405.1	ASM1335740v1	Proteus mirabilis		MPE0734						Complete Genome	2020-06-17		1
+GCF_013357405.1	ASM1335740v1	Proteus mirabilis		MPE0734					GCF_013357405.1-RS_2024_07_25	Complete Genome	2020-06-17		1
+GCA_002180115.1	ASM218011v1	Proteus mirabilis		AR_0159					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-06-08		2
+GCF_002180115.1	ASM218011v1	Proteus mirabilis		AR_0159					GCF_002180115.1-RS_2025_02_16	Complete Genome	2017-06-08		2
+GCA_047758645.1	ASM4775864v1	Proteus mirabilis		1B-M					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-13		1
+GCF_047758645.1	ASM4775864v1	Proteus mirabilis		1B-M					GCF_047758645.1-RS_2025_02_14	Complete Genome	2025-02-14		1
+GCA_026016085.1	ASM2601608v1	Proteus mirabilis		CZP26					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-07		2
+GCF_026016085.1	ASM2601608v1	Proteus mirabilis		CZP26					GCF_026016085.1-RS_2024_11_27	Complete Genome	2022-11-07		2
+GCA_038796785.1	ASM3879678v1	Proteus mirabilis		PM190					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-30		1
+GCF_038796785.1	ASM3879678v1	Proteus mirabilis		PM190					GCF_038796785.1-RS_2024_05_26	Complete Genome	2024-05-01		1
+GCA_046529215.1	ASM4652921v1	Proteus mirabilis		GDPM-P16					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-01-07		1
+GCF_046529215.1	ASM4652921v1	Proteus mirabilis		GDPM-P16					GCF_046529215.1-RS_2025_01_08	Complete Genome	2025-01-09		1
+GCA_036871035.1	ASM3687103v1	Proteus mirabilis		pmi68					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-02-26		2
+GCF_036871035.1	ASM3687103v1	Proteus mirabilis		pmi68					GCF_036871035.1-RS_2024_04_05	Complete Genome	2024-04-05		2
+GCA_033170445.1	ASM3317044v1	Proteus mirabilis		PM23					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		1
+GCF_033170445.1	ASM3317044v1	Proteus mirabilis		PM23					GCF_033170445.1-RS_2025_01_23	Complete Genome	2023-11-01		1
+GCA_033439945.1	ASM3343994v1	Proteus mirabilis		PM32					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-08		1
+GCF_033439945.1	ASM3343994v1	Proteus mirabilis		PM32					GCF_033439945.1-RS_2024_11_27	Complete Genome	2023-11-08		1
+GCA_014931585.1	ASM1493158v1	Proteus mirabilis		ChSC1905					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-10-26		1
+GCF_014931585.1	ASM1493158v1	Proteus mirabilis		ChSC1905					GCF_014931585.1-RS_2025_02_13	Complete Genome	2020-10-26		1
+GCA_030166375.1	ASM3016637v1	Proteus mirabilis		W2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-06-05		1
+GCF_030166375.1	ASM3016637v1	Proteus mirabilis		W2					GCF_030166375.1-RS_2024_06_05	Complete Genome	2023-06-05		1
+GCA_034330965.2	ASM3433096v2	Proteus mirabilis		2023CK-01567					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-02-01		2
+GCF_034330965.1	ASM3433096v2	Proteus mirabilis		2023CK-01567					GCF_034330965.1-RS_2024_04_21	Complete Genome	2024-02-01		2
+GCA_033170545.1	ASM3317054v1	Proteus mirabilis		PM65					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		3
+GCF_033170545.1	ASM3317054v1	Proteus mirabilis		PM65					GCF_033170545.1-RS_2025_01_23	Complete Genome	2023-11-01		3
+GCA_016725905.1	ASM1672590v1	Proteus mirabilis		FDAARGOS_1079					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-01-20		1
+GCF_016725905.1	ASM1672590v1	Proteus mirabilis		FDAARGOS_1079					GCF_016725905.1-RS_2024_12_16	Complete Genome	2021-01-20		1
+GCA_035919645.1	ASM3591964v1	Proteus mirabilis		PM1164					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-01-22		2
+GCF_035919645.1	ASM3591964v1	Proteus mirabilis		PM1164					GCF_035919645.1-RS_2025_01_21	Complete Genome	2024-01-22		2
+GCA_010692865.1	ASM1069286v1	Proteus mirabilis		CC15031						Complete Genome	2020-02-18		1
+GCF_010692865.1	ASM1069286v1	Proteus mirabilis		CC15031					GCF_010692865.1-RS_2024_04_08	Complete Genome	2020-02-18		1
+GCA_013357445.1	ASM1335744v1	Proteus mirabilis		S74-1(++)-2						Complete Genome	2020-06-17		1
+GCF_013357445.1	ASM1335744v1	Proteus mirabilis		S74-1(++)-2					GCF_013357445.1-RS_2024_05_14	Complete Genome	2020-06-17		1
+GCA_023702555.1	ASM2370255v1	Proteus mirabilis		FZP2826					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-12		1
+GCF_023702555.1	ASM2370255v1	Proteus mirabilis		FZP2826					GCF_023702555.1-RS_2024_06_14	Complete Genome	2022-06-12		1
+GCA_044324735.1	ASM4432473v1	Proteus mirabilis		wxy-a1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-11-03		1
+GCF_044324735.1	ASM4432473v1	Proteus mirabilis		wxy-a1					GCF_044324735.1-RS_2024_11_03	Complete Genome	2024-11-04		1
+GCA_028596005.1	ASM2859600v1	Proteus mirabilis		181-3b					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-02-12		1
+GCF_028596005.1	ASM2859600v1	Proteus mirabilis		181-3b					GCF_028596005.1-RS_2024_03_23	Complete Genome	2023-02-12		1
+GCA_035972075.1	ASM3597207v1	Proteus mirabilis		PM230418060					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-01-22		1
+GCF_035972075.1	ASM3597207v1	Proteus mirabilis		PM230418060					GCF_035972075.1-RS_2025_01_23	Complete Genome	2024-01-22		1
+GCA_002944495.1	ASM294449v1	Proteus mirabilis		BC11-24					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-02-11		1
+GCF_002944495.1	ASM294449v1	Proteus mirabilis		BC11-24					GCF_002944495.1-RS_2024_11_29	Complete Genome	2018-02-11		1
+GCA_009429045.2	ASM942904v2	Proteus mirabilis		CRE14IB					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-12-11		3
+GCF_009429045.2	ASM942904v2	Proteus mirabilis		CRE14IB					GCF_009429045.2-RS_2024_04_07	Complete Genome	2019-12-11		3
+GCA_008705195.1	ASM870519v1	Proteus mirabilis		K817					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-09-24		1
+GCF_008705195.1	ASM870519v1	Proteus mirabilis		K817					GCF_008705195.1-RS_2024_04_08	Complete Genome	2019-09-24		1
+GCA_018336495.1	ASM1833649v1	Proteus mirabilis		SNYG35					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-11		2
+GCF_018336495.1	ASM1833649v1	Proteus mirabilis		SNYG35					GCF_018336495.1-RS_2025_02_20	Complete Genome	2021-05-11		2
+GCA_017161055.1	ASM1716105v1	Proteus mirabilis		DY.F1.2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-03-03		2
+GCF_017161055.1	ASM1716105v1	Proteus mirabilis		DY.F1.2					GCF_017161055.1-RS_2024_04_07	Complete Genome	2021-03-03		2
+GCA_015169015.1	ASM1516901v1	Proteus mirabilis		Yak 2019					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-11-02		1
+GCF_015169015.1	ASM1516901v1	Proteus mirabilis		Yak 2019					GCF_015169015.1-RS_2024_12_21	Complete Genome	2020-11-02		1
+GCA_011383025.1	ASM1138302v1	Proteus mirabilis		XH1568					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-17		1
+GCF_011383025.1	ASM1138302v1	Proteus mirabilis		XH1568					GCF_011383025.1-RS_2024_04_16	Complete Genome	2020-03-17		1
+GCA_002945235.1	ASM294523v1	Proteus mirabilis					GN2		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-02-12		1
+GCF_002945235.1	ASM294523v1	Proteus mirabilis					GN2		GCF_002945235.1-RS_2024_11_29	Complete Genome	2018-02-12		1
+GCA_029201285.1	ASM2920128v1	Proteus mirabilis		HK294					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-03-14		1
+GCF_029201285.1	ASM2920128v1	Proteus mirabilis		HK294					GCF_029201285.1-RS_2024_04_08	Complete Genome	2023-03-14		1
+GCA_023093855.1	ASM2309385v1	Proteus mirabilis		T1010						Complete Genome	2022-04-24		1
+GCF_023093855.1	ASM2309385v1	Proteus mirabilis		T1010					GCF_023093855.1-RS_2024_05_11	Complete Genome	2022-04-24		1
+GCA_022354605.1	ASM2235460v1	Proteus mirabilis		SWHIN_109					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-02-22		1
+GCF_022354605.1	ASM2235460v1	Proteus mirabilis		SWHIN_109					GCF_022354605.1-RS_2024_03_31	Complete Genome	2022-02-22		1
+GCA_011383045.1	ASM1138304v1	Proteus mirabilis		XH1569					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-17		1
+GCF_011383045.1	ASM1138304v1	Proteus mirabilis		XH1569					GCF_011383045.1-RS_2024_04_16	Complete Genome	2020-03-17		1
+GCA_025998255.1	ASM2599825v1	Proteus mirabilis		NUITM-VP1					Annotation submitted by AMR Research Center, National Institute of Infectious Diseases	Complete Genome	2022-09-22		3
+GCF_025998255.1	ASM2599825v1	Proteus mirabilis		NUITM-VP1					GCF_025998255.1-RS_2024_11_27	Complete Genome	2022-09-22		3
+GCA_047801625.1	ASM4780162v1	Proteus mirabilis		SH-8					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-17		2
+GCF_047801625.1	ASM4780162v1	Proteus mirabilis		SH-8					GCF_047801625.1-RS_2025_02_18	Complete Genome	2025-02-18		2
+GCA_030062035.1	ASM3006203v1	Proteus mirabilis		MN029						Complete Genome	2023-05-22		1
+GCF_030062035.1	ASM3006203v1	Proteus mirabilis		MN029					GCF_030062035.1-RS_2024_05_22	Complete Genome	2023-05-22		1
+GCA_040436735.1	ASM4043673v1	Proteus mirabilis		10035004-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-01		1
+GCF_040436735.1	ASM4043673v1	Proteus mirabilis		10035004-2					GCF_040436735.1-RS_2024_07_01	Complete Genome	2024-07-02		1
+GCA_040436725.1	ASM4043672v1	Proteus mirabilis		10035004-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-01		1
+GCF_040436725.1	ASM4043672v1	Proteus mirabilis		10035004-1					GCF_040436725.1-RS_2024_07_01	Complete Genome	2024-07-02		1
+GCA_013255765.1	ASM1325576v1	Proteus mirabilis		JPM24					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-06-03		2
+GCF_013255765.1	ASM1325576v1	Proteus mirabilis		JPM24					GCF_013255765.1-RS_2024_07_20	Complete Genome	2020-06-03		2
+GCA_029962305.1	ASM2996230v1	Proteus mirabilis		WSY-114					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-05-10		1
+GCF_029962305.1	ASM2996230v1	Proteus mirabilis		WSY-114					GCF_029962305.1-RS_2024_05_13	Complete Genome	2023-05-10		1
+GCA_003204115.1	ASM320411v1	Proteus mirabilis		AR_0029					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-06-10		2
+GCF_003204115.1	ASM320411v1	Proteus mirabilis		AR_0029					GCF_003204115.1-RS_2024_04_07	Complete Genome	2018-06-10		2
+GCA_029542365.1	ASM2954236v1	Proteus mirabilis		PM1-chromosome					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-04-03		1
+GCF_029542365.1	ASM2954236v1	Proteus mirabilis		PM1-chromosome					GCF_029542365.1-RS_2024_04_07	Complete Genome	2023-04-03		1
+GCA_000783595.2	ASM78359v2	Proteus mirabilis		FDAARGOS_80					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-01-30		3
+GCF_000783595.2	ASM78359v2	Proteus mirabilis		FDAARGOS_80					GCF_000783595.2-RS_2024_11_27	Complete Genome	2018-01-30		3
+GCA_033215415.1	ASM3321541v1	Proteus mirabilis		PM16					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-02		3
+GCF_033215415.1	ASM3321541v1	Proteus mirabilis		PM16					GCF_033215415.1-RS_2025_01_23	Complete Genome	2023-11-02		3
+GCA_013357465.1	ASM1335746v1	Proteus mirabilis		M3-1-17						Complete Genome	2020-06-17		1
+GCF_013357465.1	ASM1335746v1	Proteus mirabilis		M3-1-17					GCF_013357465.1-RS_2024_05_14	Complete Genome	2020-06-17		1
+GCA_013357485.1	ASM1335748v1	Proteus mirabilis		MPE0156						Complete Genome	2020-06-17		1
+GCF_013357485.1	ASM1335748v1	Proteus mirabilis		MPE0156					GCF_013357485.1-RS_2024_07_25	Complete Genome	2020-06-17		1
+GCA_018139105.1	ASM1813910v1	Proteus mirabilis		S74-3-2						Complete Genome	2021-04-25		1
+GCF_018139105.1	ASM1813910v1	Proteus mirabilis		S74-3-2					GCF_018139105.1-RS_2024_05_17	Complete Genome	2021-04-25		1
+GCA_042929925.1	PM1	Proteus mirabilis		PM1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-10-09		1
+GCF_042929925.1	PM1	Proteus mirabilis		PM1					GCF_042929925.1-RS_2024_10_11	Complete Genome	2024-10-13		1
+GCA_000783875.2	ASM78387v2	Proteus mirabilis		FDAARGOS_67					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-02-13		1
+GCF_000783875.2	ASM78387v2	Proteus mirabilis		FDAARGOS_67					GCF_000783875.2-RS_2024_11_27	Complete Genome	2018-02-13		1
+GCA_018139005.1	ASM1813900v1	Proteus mirabilis		S62-3-2-2						Complete Genome	2021-04-25		1
+GCF_018139005.1	ASM1813900v1	Proteus mirabilis		S62-3-2-2					GCF_018139005.1-RS_2024_05_17	Complete Genome	2021-04-25		1
+GCA_019192645.1	ASM1919264v1	Proteus mirabilis		6Pmi283					Annotation submitted by Universidad El Bosque	Complete Genome	2021-07-11		3
+GCF_019192645.1	ASM1919264v1	Proteus mirabilis		6Pmi283					GCF_019192645.1-RS_2024_08_09	Complete Genome	2021-07-11		3
+GCA_039728795.1	Pm5	Proteus mirabilis		Pm5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-21		1
+GCF_039728795.1	Pm5	Proteus mirabilis		Pm5					GCF_039728795.1-RS_2024_05_22	Complete Genome	2024-05-24		1
+GCA_011045855.1	ASM1104585v1	Proteus mirabilis		ZA25					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-03-02		3
+GCF_011045855.1	ASM1104585v1	Proteus mirabilis		ZA25					GCF_011045855.1-RS_2024_04_07	Complete Genome	2020-03-02		3
+GCA_022353845.1	ASM2235384v1	Proteus mirabilis		STIN_74					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-02-22		1
+GCF_022353845.1	ASM2235384v1	Proteus mirabilis		STIN_74					GCF_022353845.1-RS_2024_04_08	Complete Genome	2022-02-22		1
+GCA_039566975.1	ASM3956697v1	Proteus mirabilis		PM-OXA-07					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-08		1
+GCF_039566975.1	ASM3956697v1	Proteus mirabilis		PM-OXA-07					GCF_039566975.1-RS_2024_05_09	Complete Genome	2024-05-10		1
+GCA_047946885.1	P._mirabilis_COFI-RLBCAU-II	Proteus mirabilis		COFI-RLBCAU-II					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-24		4
+GCF_047946885.1	P._mirabilis_COFI-RLBCAU-II	Proteus mirabilis		COFI-RLBCAU-II					GCF_047946885.1-RS_2025_02_25	Complete Genome	2025-02-28		4
+GCA_018138945.1	ASM1813894v1	Proteus mirabilis		N292						Complete Genome	2021-04-25		1
+GCF_018138945.1	ASM1813894v1	Proteus mirabilis		N292					GCF_018138945.1-RS_2024_05_17	Complete Genome	2021-04-25		1
+GCA_013357565.1	ASM1335756v1	Proteus mirabilis		MPE5203						Complete Genome	2020-06-17		1
+GCF_013357565.1	ASM1335756v1	Proteus mirabilis		MPE5203					GCF_013357565.1-RS_2024_07_25	Complete Genome	2020-06-17		1
+GCA_015694005.1	ASM1569400v1	Proteus mirabilis		PmBJ023-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-11-29		1
+GCF_015694005.1	ASM1569400v1	Proteus mirabilis		PmBJ023-2					GCF_015694005.1-RS_2024_07_17	Complete Genome	2020-11-29		1
+GCA_015693865.1	ASM1569386v1	Proteus mirabilis		PmBJ015-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-11-29		1
+GCF_015693865.1	ASM1569386v1	Proteus mirabilis		PmBJ015-2					GCF_015693865.1-RS_2024_07_17	Complete Genome	2020-11-29		1
+GCA_015693965.1	ASM1569396v1	Proteus mirabilis		PmBJ012-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-11-29		1
+GCF_015693965.1	ASM1569396v1	Proteus mirabilis		PmBJ012-2					GCF_015693965.1-RS_2024_07_17	Complete Genome	2020-11-29		1
+GCA_025490355.1	ASM2549035v1	Proteus mirabilis		W47						Complete Genome	2022-09-29		3
+GCF_025490355.1	ASM2549035v1	Proteus mirabilis		W47					GCF_025490355.1-RS_2024_11_28	Complete Genome	2022-09-29		3
+GCA_015693985.1	ASM1569398v1	Proteus mirabilis		PmBJ024-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-11-29		1
+GCF_015693985.1	ASM1569398v1	Proteus mirabilis		PmBJ024-1					GCF_015693985.1-RS_2024_07_17	Complete Genome	2020-11-29		1
+GCA_015694025.1	ASM1569402v1	Proteus mirabilis		PmBJ020-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-11-29		1
+GCF_015694025.1	ASM1569402v1	Proteus mirabilis		PmBJ020-1					GCF_015694025.1-RS_2024_07_17	Complete Genome	2020-11-29		1
+GCA_033170405.1	ASM3317040v1	Proteus mirabilis		PM22					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		3
+GCF_033170405.1	ASM3317040v1	Proteus mirabilis		PM22					GCF_033170405.1-RS_2025_01_23	Complete Genome	2023-11-01		3
+GCA_900635965.1	36374_E01	Proteus mirabilis		NCTC4199					Annotation submitted by SC	Complete Genome	2018-12-20		1
+GCF_900635965.1	36374_E01	Proteus mirabilis		NCTC4199					GCF_900635965.1-RS_2025_03_16	Complete Genome	2018-12-20		1
+GCA_037113445.1	ASM3711344v1	Proteus mirabilis		NXQI.22						Complete Genome	2024-03-12		1
+GCF_037113445.1	ASM3711344v1	Proteus mirabilis		NXQI.22					GCF_037113445.1-RS_2024_04_05	Complete Genome	2024-04-05		1
+GCA_046114495.1	ASM4611449v1	Proteus mirabilis		G121					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-12-16		2
+GCF_046114495.1	ASM4611449v1	Proteus mirabilis		G121					GCF_046114495.1-RS_2024_12_17	Complete Genome	2024-12-18		2
+GCA_046115405.1	ASM4611540v1	Proteus mirabilis		G137					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-12-16		1
+GCF_046115405.1	ASM4611540v1	Proteus mirabilis		G137					GCF_046115405.1-RS_2024_12_17	Complete Genome	2024-12-18		1
+GCA_024138795.1	ASM2413879v1	Proteus mirabilis		swupm1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-07-05		4
+GCF_024138795.1	ASM2413879v1	Proteus mirabilis		swupm1					GCF_024138795.1-RS_2024_07_14	Complete Genome	2022-07-05		4
+GCA_024138835.1	ASM2413883v1	Proteus mirabilis		swupm3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-07-05		4
+GCF_024138835.1	ASM2413883v1	Proteus mirabilis		swupm3					GCF_024138835.1-RS_2024_07_14	Complete Genome	2022-07-05		4
+GCA_024138815.1	ASM2413881v1	Proteus mirabilis		swupm2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-07-05		3
+GCF_024138815.1	ASM2413881v1	Proteus mirabilis		swupm2					GCF_024138815.1-RS_2024_07_14	Complete Genome	2022-07-05		3
+GCA_025398955.1	ASM2539895v1	Proteus mirabilis		NG-ABK-32					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-09-25		1
+GCF_025398955.1	ASM2539895v1	Proteus mirabilis		NG-ABK-32					GCF_025398955.1-RS_2024_04_14	Complete Genome	2022-09-25		1
+GCA_010442675.1	ASM1044267v1	Proteus mirabilis		N18-00201					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-02-12		1
+GCF_010442675.1	ASM1044267v1	Proteus mirabilis		N18-00201					GCF_010442675.1-RS_2024_04_16	Complete Genome	2020-02-12		1
+GCA_030323005.1	ASM3032300v1	Proteus mirabilis		51661					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-06-22		1
+GCF_030323005.1	ASM3032300v1	Proteus mirabilis		51661					GCF_030323005.1-RS_2024_06_22	Complete Genome	2023-06-22		1
+GCA_026167565.1	ASM2616756v1	Proteus mirabilis		DP2019					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-11-14		1
+GCF_026167565.1	ASM2616756v1	Proteus mirabilis		DP2019					GCF_026167565.1-RS_2024_12_21	Complete Genome	2022-11-14		1
+GCA_018138985.1	ASM1813898v1	Proteus mirabilis		N639-2X						Complete Genome	2021-04-25		1
+GCF_018138985.1	ASM1813898v1	Proteus mirabilis		N639-2X					GCF_018138985.1-RS_2024_05_17	Complete Genome	2021-04-25		1
+GCA_001281565.1	ASM128156v1	Proteus mirabilis		CYPV1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-09-15		1
+GCF_001281565.1	ASM128156v1	Proteus mirabilis		CYPV1					GCF_001281565.1-RS_2025_03_03	Complete Genome	2015-09-15		1
+GCA_001281545.1	ASM128154v1	Proteus mirabilis		CYPM1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-09-15		1
+GCF_001281545.1	ASM128154v1	Proteus mirabilis		CYPM1					GCF_001281545.1-RS_2025_03_03	Complete Genome	2015-09-15		1
+GCA_000444425.1	ASM44442v1	Proteus mirabilis BB2000		BB2000					Annotation submitted by Harvard University	Complete Genome	2013-08-06		1
+GCF_000444425.1	ASM44442v1	Proteus mirabilis BB2000		BB2000					GCF_000444425.1-RS_2024_12_11	Complete Genome	2013-08-06		1
+GCA_040822005.1	ASM4082200v1	Proteus mirabilis		PM03128					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-23		3
+GCA_029542405.1	ASM2954240v1	Proteus mirabilis		IVRI/FBI/326					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-04-03		1
+GCF_029542405.1	ASM2954240v1	Proteus mirabilis		IVRI/FBI/326					GCF_029542405.1-RS_2024_04_16	Complete Genome	2023-04-03		1
+GCA_048282675.1	ASM4828267v1	Proteus mirabilis		MUWRP17566					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-03-02		1
+GCA_023702535.1	ASM2370253v1	Proteus mirabilis		FZP3105					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-12		2
+GCF_023702535.1	ASM2370253v1	Proteus mirabilis		FZP3105					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-12		2
+GCA_041008845.1	ASM4100884v1	Proteus mirabilis		70F					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-08-01	JACWET01	3
+GCA_023203255.3	ASM2320325v3	Proteus mirabilis		2022CK-00288					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-08-16		2
+GCA_046688905.2	ASM4668890v2	Proteus mirabilis					2024CK-01961		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-03-05		1
+GCA_040897705.2	ASM4089770v2	Proteus mirabilis		2024CK-01032					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-09-10		1
+GCA_008630655.1	ASM863065v1	Proteus mirabilis		S1959					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-09-21		1
+GCF_008630655.1	ASM863065v1	Proteus mirabilis		S1959					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-09-21		1

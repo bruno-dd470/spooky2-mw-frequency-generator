@@ -1,0 +1,187 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000091045.1	ASM9104v1	Cryptococcus neoformans var. neoformans JEC21		JEC21					Annotation submitted by TIGR	Chromosome	2005-01-07		14
+GCF_000091045.1	ASM9104v1	Cryptococcus neoformans var. neoformans JEC21		JEC21					Annotation submitted by TIGR	Chromosome	2005-01-07		14
+GCA_011801205.1	ASM1180120v1	Cryptococcus neoformans var. grubii H99		H99						Complete Genome	2020-03-31		14
+GCA_023650555.1	ASM2365055v1	Cryptococcus neoformans		Bt81						Complete Genome	2022-06-06		14
+GCA_023650535.1	ASM2365053v1	Cryptococcus neoformans		Bt65						Complete Genome	2022-06-06		14
+GCA_022832995.1	ASM2283299v1	Cryptococcus neoformans		VNII					Annotation submitted by Broad Institute	Complete Genome	2022-04-07		14
+GCA_020975605.1	ASM2097560v1	Cryptococcus neoformans		KBCN0140						Complete Genome	2021-11-30	JAHXJF01	14
+GCA_020975615.1	ASM2097561v1	Cryptococcus neoformans		KBCN0142						Complete Genome	2021-11-30	JAHXJE01	14
+GCA_020975645.1	ASM2097564v1	Cryptococcus neoformans		SACN00B2						Complete Genome	2021-11-30	JAHXJG01	14
+GCA_020975665.1	ASM2097566v1	Cryptococcus neoformans		KBCN0138						Complete Genome	2021-11-30	JAHXJI01	14
+GCA_023650575.1	ASM2365057v1	Cryptococcus neoformans		Bt89						Complete Genome	2022-06-06		14
+GCA_043513845.1	ASM4351384v1	Cryptococcus neoformans		Bt210						Complete Genome	2024-10-21	JBFWIA01	14
+GCA_023650595.1	ASM2365059v1	Cryptococcus neoformans		Bt133						Complete Genome	2022-06-06		14
+GCA_010233735.1	ASM1023373v1	Cryptococcus neoformans var. grubii		A1_35_8						Complete Genome	2020-02-06		14
+GCA_010233705.1	ASM1023370v1	Cryptococcus neoformans var. grubii		Ze90-1						Complete Genome	2020-02-06		14
+GCA_023523875.1	ASM2352387v1	Cryptococcus neoformans var. neoformans		XL280alpha						Complete Genome	2022-05-23		14
+GCA_035658335.1	ASM3565833v1	Cryptococcus neoformans var. neoformans JEC21		JEC21						Complete Genome	2024-01-15		14
+GCA_000149245.3	CNA3	Cryptococcus neoformans var. grubii H99		H99					Annotation submitted by Broad Institute	Chromosome	2014-02-07		14
+GCF_000149245.1	CNA3	Cryptococcus neoformans var. grubii H99		H99					Annotation submitted by Broad Institute	Chromosome	2014-02-07		14
+GCA_020975675.1	ASM2097567v1	Cryptococcus neoformans		SACN00B1						Chromosome	2021-11-30	JAHXJH01	14
+GCA_020975565.1	ASM2097556v1	Cryptococcus neoformans		C23						Chromosome	2021-11-30	JAHXJB01	14
+GCA_020975435.1	ASM2097543v1	Cryptococcus neoformans		C36						Chromosome	2021-11-30	JAHXIX01	14
+GCA_020975495.1	ASM2097549v1	Cryptococcus neoformans		A5-35-17						Chromosome	2021-11-30	JAHXIZ01	14
+GCA_020975545.1	ASM2097554v1	Cryptococcus neoformans		KBCN0135						Chromosome	2021-11-30	JAHXJC01	14
+GCA_020975705.1	ASM2097570v1	Cryptococcus neoformans		KBCN0137						Chromosome	2021-11-30	JAHXJJ01	14
+GCA_020975585.1	ASM2097558v1	Cryptococcus neoformans		KBCN0134						Chromosome	2021-11-30	JAHXJD01	14
+GCA_020975525.1	ASM2097552v1	Cryptococcus neoformans		C8						Chromosome	2021-11-30	JAHXJA01	14
+GCA_020975485.1	ASM2097548v1	Cryptococcus neoformans		C27						Chromosome	2021-11-30	JAHXIY01	14
+GCA_002216725.1	ASM221672v1	Cryptococcus neoformans var. grubii		KN99					Annotation submitted by Washington University in St. Louis	Chromosome	2017-07-12		14
+GCA_043513835.1	ASM4351383v1	Cryptococcus neoformans		LP-RSA2296						Chromosome	2024-10-21	JBFWHZ01	15
+GCA_010065315.1	BROAD_CneoA_Bt88_1	Cryptococcus neoformans var. grubii		Bt88						Chromosome	2020-02-10	JAACIV01	16
+GCA_010065285.1	BROAD_CneoA_Ftc146-1_1	Cryptococcus neoformans var. grubii		Ftc146-1						Chromosome	2020-02-10	JAACIT01	16
+GCA_010065295.1	BROAD_CneoA_PMHc1023.Enr_1	Cryptococcus neoformans var. grubii		PMHc1023.ENR						Chromosome	2020-02-10	JAACIS01	15
+GCA_010065305.1	BROAD_CneoA_C45_1	Cryptococcus neoformans var. grubii		C45						Chromosome	2020-02-10	JAACIU01	15
+GCA_010065385.1	BROAD_CneoA_Bt106_1	Cryptococcus neoformans var. grubii		Bt106						Chromosome	2020-02-10	JAACIW01	18
+GCA_028982725.1	TW1	Cryptococcus neoformans var. grubii		TW1						Chromosome	2023-03-06	JAPTZL01	22
+GCA_010065405.1	BROAD_Cneof_A5-35-17_1	Cryptococcus neoformans var. grubii		A5-35-17						Chromosome	2020-02-10	JAACIX01	16
+GCA_002216205.1	ASM221620v1	Cryptococcus neoformans var. neoformans XL280		XL280						Chromosome	2017-07-10	AWPH01	37
+GCA_000149385.1	ASM14938v1	Cryptococcus neoformans var. neoformans B-3501A		B-3501A					Annotation submitted by Stanford University	Chromosome	2004-07-16	AAEY01	14
+GCF_000149385.1	ASM14938v1	Cryptococcus neoformans var. neoformans B-3501A		B-3501A					Annotation submitted by Stanford University	Chromosome	2004-07-16	AAEY01	14
+GCA_003011985.1	ASM301198v1	Cryptococcus neoformans var. grubii		H99						Scaffold	2018-03-20	NPNB01	14
+GCA_011057565.1	ASM1105756v1	Cryptococcus neoformans		VYD135						Contig	2020-03-02	JAACNN01	
+GCA_011057545.1	ASM1105754v1	Cryptococcus neoformans		VYD136						Contig	2020-03-02	JAACNM01	
+GCA_011057515.1	ASM1105751v1	Cryptococcus neoformans		VYD147						Contig	2020-03-02	JAACNK01	
+GCA_011057475.1	ASM1105747v1	Cryptococcus neoformans		VYD148						Contig	2020-03-02	JAACNJ01	
+GCA_011057555.1	ASM1105755v1	Cryptococcus neoformans		VYD146						Contig	2020-03-02	JAACNL01	
+GCA_031840995.1	ASM3184099v1	Cryptococcus neoformans		SR014						Contig	2023-09-22	JAOBKU01	
+GCA_031841035.1	ASM3184103v1	Cryptococcus neoformans		SR013						Contig	2023-09-22	JAOBKT01	
+GCA_031842005.1	ASM3184200v1	Cryptococcus neoformans		SR057						Contig	2023-09-22	JAOBLJ01	
+GCA_031841275.1	ASM3184127v1	Cryptococcus neoformans		ZY084						Contig	2023-09-22	JAOBMT01	
+GCA_031840985.1	ASM3184098v1	Cryptococcus neoformans		SR020						Contig	2023-09-22	JAOBKV01	
+GCA_031841665.1	ASM3184166v1	Cryptococcus neoformans		ZY026						Contig	2023-09-22	JAOBLZ01	
+GCA_031841085.1	ASM3184108v1	Cryptococcus neoformans		SR007						Contig	2023-09-22	JAOBKS01	
+GCA_031840965.1	ASM3184096v1	Cryptococcus neoformans		SR031						Contig	2023-09-22	JAOBKX01	
+GCA_031841605.1	ASM3184160v1	Cryptococcus neoformans		ZY041						Contig	2023-09-22	JAOBMD01	
+GCA_031841405.1	ASM3184140v1	Cryptococcus neoformans		ZY065						Contig	2023-09-22	JAOBML01	
+GCA_031841745.1	ASM3184174v1	Cryptococcus neoformans		ZY019						Contig	2023-09-22	JAOBLW01	
+GCA_031841795.1	ASM3184179v1	Cryptococcus neoformans		ZY017						Contig	2023-09-22	JAOBLU01	
+GCA_031841255.1	ASM3184125v1	Cryptococcus neoformans		ZY085						Contig	2023-09-22	JAOBMU01	
+GCA_031840895.1	ASM3184089v1	Cryptococcus neoformans		SR036						Contig	2023-09-22	JAOBKZ01	
+GCA_031841915.1	ASM3184191v1	Cryptococcus neoformans		RM004						Contig	2023-09-22	JAOBLO01	
+GCA_031841575.1	ASM3184157v1	Cryptococcus neoformans		ZY053						Contig	2023-09-22	JAOBMF01	
+GCA_031840865.1	ASM3184086v1	Cryptococcus neoformans		SR040						Contig	2023-09-22	JAOBLC01	
+GCA_031841545.1	ASM3184154v1	Cryptococcus neoformans		ZY054						Contig	2023-09-22	JAOBMG01	
+GCA_031841985.1	ASM3184198v1	Cryptococcus neoformans		SR058						Contig	2023-09-22	JAOBLK01	
+GCA_031840795.1	ASM3184079v1	Cryptococcus neoformans		SR042						Contig	2023-09-22	JAOBLE01	
+GCA_031841195.1	ASM3184119v1	Cryptococcus neoformans		ZY092						Contig	2023-09-22	JAOBMX01	
+GCA_031841465.1	ASM3184146v1	Cryptococcus neoformans		ZY064						Contig	2023-09-22	JAOBMK01	
+GCA_031841695.1	ASM3184169v1	Cryptococcus neoformans		ZY022						Contig	2023-09-22	JAOBLY01	
+GCA_031840755.1	ASM3184075v1	Cryptococcus neoformans		SR053						Contig	2023-09-22	JAOBLI01	
+GCA_031841525.1	ASM3184152v1	Cryptococcus neoformans		ZY057						Contig	2023-09-22	JAOBMH01	
+GCA_031840775.1	ASM3184077v1	Cryptococcus neoformans		SR044						Contig	2023-09-22	JAOBLG01	
+GCA_031841765.1	ASM3184176v1	Cryptococcus neoformans		ZY018						Contig	2023-09-22	JAOBLV01	
+GCA_031841475.1	ASM3184147v1	Cryptococcus neoformans		ZY059						Contig	2023-09-22	JAOBMJ01	
+GCA_031841825.1	ASM3184182v1	Cryptococcus neoformans		ZY012						Contig	2023-09-22	JAOBLS01	
+GCA_031841325.1	ASM3184132v1	Cryptococcus neoformans		ZY081						Contig	2023-09-22	JAOBMR01	
+GCA_031841215.1	ASM3184121v1	Cryptococcus neoformans		ZY088						Contig	2023-09-22	JAOBMW01	
+GCA_031841945.1	ASM3184194v1	Cryptococcus neoformans		SR065						Contig	2023-09-22	JAOBLN01	
+GCA_031841315.1	ASM3184131v1	Cryptococcus neoformans		ZY080						Contig	2023-09-22	JAOBMQ01	
+GCA_031841865.1	ASM3184186v1	Cryptococcus neoformans		ZY003						Contig	2023-09-22	JAOBLP01	
+GCA_031841055.1	ASM3184105v1	Cryptococcus neoformans		SR001						Contig	2023-09-22	JAOBKR01	
+GCA_031841365.1	ASM3184136v1	Cryptococcus neoformans		ZY069						Contig	2023-09-22	JAOBMM01	
+GCA_031840785.1	ASM3184078v1	Cryptococcus neoformans		SR043						Contig	2023-09-22	JAOBLF01	
+GCA_031841235.1	ASM3184123v1	Cryptococcus neoformans		ZY086						Contig	2023-09-22	JAOBMV01	
+GCA_031841345.1	ASM3184134v1	Cryptococcus neoformans		ZY078						Contig	2023-09-22	JAOBMP01	
+GCA_031840955.1	ASM3184095v1	Cryptococcus neoformans		SR034						Contig	2023-09-22	JAOBKY01	
+GCA_031841715.1	ASM3184171v1	Cryptococcus neoformans		ZY021						Contig	2023-09-22	JAOBLX01	
+GCA_031841185.1	ASM3184118v1	Cryptococcus neoformans		ZY098						Contig	2023-09-22	JAOBMY01	
+GCA_031841495.1	ASM3184149v1	Cryptococcus neoformans		ZY058						Contig	2023-09-22	JAOBMI01	
+GCA_031841805.1	ASM3184180v1	Cryptococcus neoformans		ZY016						Contig	2023-09-22	JAOBLT01	
+GCA_031841585.1	ASM3184158v1	Cryptococcus neoformans		ZY042						Contig	2023-09-22	JAOBME01	
+GCA_031841105.1	ASM3184110v1	Cryptococcus neoformans		SY001						Contig	2023-09-22	JAOBKQ01	
+GCA_031841685.1	ASM3184168v1	Cryptococcus neoformans		ZY029						Contig	2023-09-22	JAOBMA01	
+GCA_031841435.1	ASM3184143v1	Cryptococcus neoformans		ZY076						Contig	2023-09-22	JAOBMN01	
+GCA_031841935.1	ASM3184193v1	Cryptococcus neoformans		SR062						Contig	2023-09-22	JAOBLM01	
+GCA_031841845.1	ASM3184184v1	Cryptococcus neoformans		ZY006						Contig	2023-09-22	JAOBLR01	
+GCA_031841415.1	ASM3184141v1	Cryptococcus neoformans		ZY077						Contig	2023-09-22	JAOBMO01	
+GCA_031841655.1	ASM3184165v1	Cryptococcus neoformans		ZY031						Contig	2023-09-22	JAOBMB01	
+GCA_031840765.1	ASM3184076v1	Cryptococcus neoformans		SR051						Contig	2023-09-22	JAOBLH01	
+GCA_031841295.1	ASM3184129v1	Cryptococcus neoformans		ZY083						Contig	2023-09-22	JAOBMS01	
+GCA_031841635.1	ASM3184163v1	Cryptococcus neoformans		ZY036						Contig	2023-09-22	JAOBMC01	
+GCA_031841885.1	ASM3184188v1	Cryptococcus neoformans		ZY004						Contig	2023-09-22	JAOBLQ01	
+GCA_031840885.1	ASM3184088v1	Cryptococcus neoformans		SR038						Contig	2023-09-22	JAOBLA01	
+GCA_031840855.1	ASM3184085v1	Cryptococcus neoformans		SR041						Contig	2023-09-22	JAOBLD01	
+GCA_031840975.1	ASM3184097v1	Cryptococcus neoformans		SR027						Contig	2023-09-22	JAOBKW01	
+GCA_031840875.1	ASM3184087v1	Cryptococcus neoformans		SR039						Contig	2023-09-22	JAOBLB01	
+GCA_019970625.1	PUJ.INS_Cneo_2641	Cryptococcus neoformans var. grubii		H0058-I-2641						Contig	2021-09-14	JADMBR01	
+GCA_019970615.1	PUJ.INS_Cneo_2672	Cryptococcus neoformans var. grubii		H0058-I-2672						Contig	2021-09-14	JADMBO01	
+GCA_019969275.1	PUJ.INS_Cneo_3746	Cryptococcus neoformans var. grubii		H0058-I-3746						Contig	2021-09-14	JADMAV01	
+GCA_019970275.1	PUJ.INS_Cneo_2807	Cryptococcus neoformans var. grubii		H0058-I-2807						Contig	2021-09-14	JADMBG01	
+GCA_019970475.1	PUJ.INS_Cneo_2720	Cryptococcus neoformans var. grubii		H0058-I-2720						Contig	2021-09-14	JADMBL01	
+GCA_019970785.1	PUJ.INS_Cneo_2583	Cryptococcus neoformans var. grubii		H0058-I-2583						Contig	2021-09-14	JADMBT01	
+GCA_019970725.1	PUJ.INS_Cneo_2503	Cryptococcus neoformans var. grubii		H0058-I-2503						Contig	2021-09-14	JADMBV01	
+GCA_019970415.1	PUJ.INS_Cneo_2779	Cryptococcus neoformans var. grubii		H0058-I-2779						Contig	2021-09-14	JADMBI01	
+GCA_019970755.1	PUJ.INS_Cneo_2527	Cryptococcus neoformans var. grubii		H0058-I-2527						Contig	2021-09-14	JADMBU01	
+GCA_019970185.1	PUJ.INS_Cneo_3097	Cryptococcus neoformans var. grubii		H0058-I-3097						Contig	2021-09-14	JADMBB01	
+GCA_019970295.1	PUJ.INS_Cneo_2881	Cryptococcus neoformans var. grubii		H0058-I-2881						Contig	2021-09-14	JADMBE01	
+GCA_019970155.1	PUJ.INS_Cneo_3279	Cryptococcus neoformans var. grubii		H0058-I-3279						Contig	2021-09-14	JADMAY01	
+GCA_019970715.1	PUJ.INS_Cneo_2619	Cryptococcus neoformans var. grubii		H0058-I-2619						Contig	2021-09-14	JADMBS01	
+GCA_019970585.1	PUJ.INS_Cneo_2642	Cryptococcus neoformans var. grubii		H0058-I-2642						Contig	2021-09-14	JADMBQ01	
+GCA_019970135.1	PUJ.INS_Cneo_3102	Cryptococcus neoformans var. grubii		H0058-I-3102						Contig	2021-09-14	JADMBA01	
+GCA_019970345.1	PUJ.INS_Cneo_2806	Cryptococcus neoformans var. grubii		H0058-I-2806						Contig	2021-09-14	JADMBH01	
+GCA_019970885.1	PUJ.INS_Cneo_1959	Cryptococcus neoformans var. grubii		H0058-I-1959						Contig	2021-09-14	JADMBX01	
+GCA_019970605.1	PUJ.INS_Cneo_2643	Cryptococcus neoformans var. grubii		H0058-I-2643						Contig	2021-09-14	JADMBP01	
+GCA_019970315.1	PUJ.INS_Cneo_2808	Cryptococcus neoformans var. grubii		H0058-I-2808						Contig	2021-09-14	JADMBF01	
+GCA_019970455.1	PUJ.INS_Cneo_2725	Cryptococcus neoformans var. grubii		H0058-I-2725						Contig	2021-09-14	JADMBK01	
+GCA_019970125.1	PUJ.INS_Cneo_2950	Cryptococcus neoformans var. grubii		H0058-I-2950						Contig	2021-09-14	JADMBC01	
+GCA_019970285.1	PUJ.INS_Cneo_2926	Cryptococcus neoformans var. grubii		H0058-I-2926						Contig	2021-09-14	JADMBD01	
+GCA_019970465.1	PUJ.INS_Cneo_2713	Cryptococcus neoformans var. grubii		H0058-I-2713						Contig	2021-09-14	JADMBM01	
+GCA_019970565.1	PUJ.INS_Cneo_2677	Cryptococcus neoformans var. grubii		H0058-I-2677						Contig	2021-09-14	JADMBN01	
+GCA_019970145.1	PUJ.INS_Cneo_3104	Cryptococcus neoformans var. grubii		H0058-I-3104						Contig	2021-09-14	JADMAZ01	
+GCA_019970795.1	PUJ.INS_Cneo_2257	Cryptococcus neoformans var. grubii		H0058-I-2257						Contig	2021-09-14	JADMBW01	
+GCA_019969285.1	PUJ.INS_Cneo_3463	Cryptococcus neoformans var. grubii		H0058-I-3463						Contig	2021-09-14	JADMAX01	
+GCA_019970445.1	PUJ.INS_Cneo_2746	Cryptococcus neoformans var. grubii		H0058-I-2746						Contig	2021-09-14	JADMBJ01	
+GCA_002220045.1	Cneo_seroA_WM1408	Cryptococcus neoformans var. grubii		WM-1408					Annotation submitted by Broad Institute	Scaffold	2017-07-17	NKHY01	898
+GCA_019969295.1	PUJ.INS_Cneo_3589	Cryptococcus neoformans var. grubii		H0058-I-3589						Contig	2021-09-14	JADMAW01	
+GCA_002222245.1	Cryp_neof_grubii_cng2_V1	Cryptococcus neoformans var. grubii		CM36					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKJ01	465
+GCA_002222015.1	Cryp_neof_grubii_cng8_V1	Cryptococcus neoformans var. grubii		RCT54					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKO01	494
+GCA_002222135.1	Cryp_neof_grubii_cng1_V1	Cryptococcus neoformans var. grubii		CM50					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKK01	511
+GCA_002222025.1	Cryp_neof_grubii_cng4_V1	Cryptococcus neoformans var. grubii		CM64					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKS01	568
+GCA_002222145.1	Cryp_neof_grubii_cng6_V1	Cryptococcus neoformans var. grubii		CM24					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKQ01	511
+GCA_900177225.1	BMD1646	Cryptococcus neoformans var. grubii					Clinical			Scaffold	2017-04-19	FWZR01	1063
+GCA_900177205.1	BMD1367	Cryptococcus neoformans var. grubii					Clinical			Scaffold	2017-04-19	FWZL01	946
+GCA_002222165.1	Cryp_neof_grubii_cng3_V1	Cryptococcus neoformans var. grubii		CM52					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKT01	497
+GCA_900177185.1	BK78	Cryptococcus neoformans var. grubii					Clinical			Scaffold	2017-04-19	FWZM01	1130
+GCA_002215755.1	Cneo_seroA_V2	Cryptococcus neoformans var. grubii		V2					Annotation submitted by Broad Institute	Scaffold	2017-07-07	NKHW01	669
+GCA_900177165.1	BMD1415	Cryptococcus neoformans var. grubii					Clinical			Scaffold	2017-04-19	FWZK01	1144
+GCA_900177175.1	BK147	Cryptococcus neoformans var. grubii		BK147			Clinical			Scaffold	2017-04-19	FWZN01	1201
+GCA_002222155.1	Cryp_neof_grubii_cng11_V1	Cryptococcus neoformans var. grubii		RCT21					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKL01	587
+GCA_900177195.1	BK80	Cryptococcus neoformans var. grubii					Clinical			Scaffold	2017-04-19	FWZO01	1111
+GCA_900177215.1	BMD1338	Cryptococcus neoformans var. grubii					Clinical			Scaffold	2017-04-19	FWZP01	1183
+GCA_002215745.1	Cneo_seroA_V31	Cryptococcus neoformans var. grubii		V31					Annotation submitted by Broad Institute	Scaffold	2017-07-07	NKHX01	841
+GCA_002222095.1	Cryp_neof_grubii_cng7_V1	Cryptococcus neoformans var. grubii		RCT6					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKP01	588
+GCA_002222115.1	Cryp_neof_grubii_cng5_V1	Cryptococcus neoformans var. grubii		CM20					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKR01	588
+GCA_900177155.1	BMD700	Cryptococcus neoformans var. grubii					Clinical			Scaffold	2017-04-19	FWZQ01	1052
+GCA_002217545.1	Cryp_neof_grubii_cng10_V1	Cryptococcus neoformans var. grubii		CCTP51					Annotation submitted by Broad Institute	Scaffold	2017-07-13	APKM01	565
+GCA_002215825.1	Cryp_neof_C23_V1	Cryptococcus neoformans var. grubii C23		C23					Annotation submitted by Broad Institute	Scaffold	2017-07-07	AMLK01	107
+GCA_002215775.1	Cryp_neof_AD2_60a_V1	Cryptococcus neoformans var. grubii AD2-60a		AD2-60a					Annotation submitted by Broad Institute	Scaffold	2017-07-07	AMLG01	168
+GCA_002222335.1	Cryp_neof_Bt15_V1	Cryptococcus neoformans var. grubii Bt15		Bt15					Annotation submitted by Broad Institute	Scaffold	2017-07-20	AMKU01	33
+GCA_002215705.1	Cryp_neof_Bt1_V1	Cryptococcus neoformans var. grubii Bt1		Bt1					Annotation submitted by Broad Institute	Scaffold	2017-06-27	AMKS01	52
+GCA_002215885.1	Cryp_neof_125_91_V1	Cryptococcus neoformans var. grubii 125.91		125.91					Annotation submitted by Broad Institute	Scaffold	2017-07-07	AMKM01	37
+GCA_002222375.1	Cryp_neof_A2_102_5_V1	Cryptococcus neoformans var. grubii A2-102-5		A2-102-5					Annotation submitted by Broad Institute	Scaffold	2017-07-20	AMLI01	47
+GCA_002224005.1	Cryp_neof_Gb118_V1	Cryptococcus neoformans var. grubii Gb118		Gb118					Annotation submitted by Broad Institute	Scaffold	2017-07-24	AMLF01	68
+GCA_002215835.1	Cryp_neof_Bt85_V1	Cryptococcus neoformans var. grubii Bt85		Bt85					Annotation submitted by Broad Institute	Scaffold	2017-07-07	AMKP01	39
+GCA_002222465.1	Cryp_neof_Bt120_V1	Cryptococcus neoformans var. grubii Bt120		Bt120					Annotation submitted by Broad Institute	Scaffold	2017-07-20	AMKV01	31
+GCA_002222325.1	Cryp_neof_Tu259_1_V1	Cryptococcus neoformans var. grubii Tu259-1		Tu259-1					Annotation submitted by Broad Institute	Scaffold	2017-07-20	AMKT01	120
+GCA_002222475.1	Cryp_neof_Tu401_1_V1	Cryptococcus neoformans var. grubii Tu401-1		Tu401-1					Annotation submitted by Broad Institute	Scaffold	2017-07-20	AMKO01	49
+GCA_002234625.1	Cryp_neof_Bt63_V1	Cryptococcus neoformans var. grubii Bt63		Bt63					Annotation submitted by Broad Institute	Scaffold	2017-07-27	AMKQ01	53
+GCA_002222315.1	Cryp_neof_Th84_V1	Cryptococcus neoformans var. grubii Th84		Th84					Annotation submitted by Broad Institute	Scaffold	2017-07-20	AMKY01	118
+GCA_002222405.1	Cryp_neof_C8_V1	Cryptococcus neoformans var. grubii c8		c8					Annotation submitted by Broad Institute	Scaffold	2017-07-20	AMLC01	158
+GCA_002220445.1	Cryp_neof_AD1_7a_V1	Cryptococcus neoformans var. grubii AD1-7a		AD1-7a					Annotation submitted by Broad Institute	Contig	2017-07-17	AMLJ01	
+GCA_002222395.1	Cryp_neof_MW_RSA36_V1	Cryptococcus neoformans var. grubii MW-RSA36		MW-RSA36					Annotation submitted by Broad Institute	Scaffold	2017-07-20	AMLD01	457
+GCA_002222385.1	Cryp_neof_Ze90_1_V1	Cryptococcus neoformans var. grubii Ze90-1		Ze90-1					Annotation submitted by Broad Institute	Scaffold	2017-07-20	AMKN01	164
+GCA_002222255.1	Cryp_neof_D17_1_V1	Cryptococcus neoformans var. grubii D17-1		D17-1					Annotation submitted by Broad Institute	Scaffold	2017-07-20	AMLH01	537
+GCA_002222225.1	Cryp_neof_Br795_V1	Cryptococcus neoformans var. grubii Br795		Br795					Annotation submitted by Broad Institute	Contig	2017-07-20	AMLE01	
+GCA_002222455.1	Cryp_neof_MW_RSA1955_V1	Cryptococcus neoformans var. grubii MW-RSA1955		MW-RSA1955					Annotation submitted by Broad Institute	Contig	2017-07-20	AMKZ01	
+GCA_002222215.1	Cryp_neof_grubii_A5-35-17_V1	Cryptococcus neoformans var. grubii A5-35-17		A5-35-17					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKH01	592
+GCA_002222295.1	Cryp_neof_CHC193_V1	Cryptococcus neoformans var. grubii CHC193		CHC193					Annotation submitted by Broad Institute	Contig	2017-07-20	AMLB01	
+GCA_002215765.1	Cryp_neof_AD1_83a_V1	Cryptococcus neoformans var. grubii AD1-83a		AD1-83a					Annotation submitted by Broad Institute	Scaffold	2017-07-07	AMLA01	498
+GCA_002221985.1	Cryp_neof_grubii_A1-35-8_V1	Cryptococcus neoformans var. grubii A1-35-8		A1-35-8					Annotation submitted by Broad Institute	Scaffold	2017-07-20	APKI01	557
+GCA_002215855.1	Cryp_neof_C45_V1	Cryptococcus neoformans var. grubii c45		c45					Annotation submitted by Broad Institute	Scaffold	2017-07-07	AMKX01	530
+GCA_002220035.1	Cryp_neof_MW_RSA852_V1	Cryptococcus neoformans var. grubii MW-RSA852		MW-RSA852					Annotation submitted by Broad Institute	Contig	2017-07-17	AMKW01	
+GCA_028975465.1	ASM2897546v1	Cryptococcus neoformans		Y-2534						Contig	2023-02-28	JAQZRY01	
+GCA_025531435.1	ASM2553143v1	Cryptococcus neoformans		PH4021C						Scaffold	2022-10-03	JAMYHK01	458
+GCA_030913545.1	ASM3091354v1	Cryptococcus neoformans		S60						Contig	2023-08-24	JARYGE01	
+GCA_025531515.1	ASM2553151v1	Cryptococcus neoformans		PH4008						Scaffold	2022-10-03	JAMYHJ01	468

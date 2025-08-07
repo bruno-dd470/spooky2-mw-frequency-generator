@@ -1,0 +1,162 @@
+import os
+import sys
+import argparse
+import pandas as pd
+from Bio import Entrez, SeqIO
+
+# Ce script calcule les masses (en Dalton) des génomes des organismes sélectionnés sur NCBI (National Center for Biological Information)
+# Le script consulte les séquences génomiques qui peuvent être encombrantes sans les télécharger.
+# Avec ces masses, le script produit une base de donnée formatée (Mxxxxxx.x) pour utlisation avec Spooky2.
+
+# Avant d'exécuter ce script, il faut télécharger sur NCBI la table des accessions.tsv de l'organisme choisi
+# https://www.ncbi.nlm.nih.gov/datasets/genome/
+# Entrez l'organisme choisi dans "Search term"; sur la nouvelle page, cochez le carré à gauche de "Assembly"; cliquez sur "Download" et sélectionnez "Download table"
+# Le nom toto.tsv choisi pour le fichier téléchargé sera utilisé pour le fichier de sortie.
+# Par défaut, le script ne considère que les séquences GCF (meilleure qualité, validées par NCBI)
+# Si besoin l'option --include-gca permet d'inclure les séquences GCA (telles que fournies par les labos)
+
+# La ligne de commande est la suivante:
+
+# python3 ncbi_tsv_to_spooky2.py toto.tsv /home/user/ --include-gca
+
+# Le fichier produit sera NCBI_output/NCBI_Spooky2_toto.csv dans home/user
+# Le fichier produit inclut des lignes de programmes adaptées pour la base de donnée Spooky2. Par exemple:
+
+# "NC_012185.1 Borreliella valaisiana VS116 plasmid VS116_lp28-3, complete sequence",CUST,,"incertitude=±0.00500%","M25307332.2,M31784937.2",,,180
+
+# Chaque ligne inclut deux valeurs de masses: Mxxxxx,Myyyyy que Spooky2 transposera en fréquence. 
+# La première correspond à la masse du génome nu (=les bases ctag qui sont les barreaux de l'échelle de la double spirale de l'ADN)
+# La deuxième inclut la masse de la structure phosphorylée (=les 2 montants de la spirale de l'ADN).
+
+# L'incertitude=±xxx% calculée correspond à la moitié de la valeur à entrer dans "initial step size" en vue de raffiner les fréquences. 
+# Une seule valeur d'incertitude pour les deux masses car la contribution de la phosporylation est négligeable.
+
+# De meilleurs résultats sont obtenus en multipliant par 4.pi le coefficient de transposition Da->Hz dans l'onglet System de Spooky2.
+# Je remercie chatGPT et DeepSeek sans lesquelles ce script n'existerait pas.
+# =========================================================================================================================================
+# Paramètre NCBI : Remplacez par votre email pour éviter d'être bloqué
+Entrez.email = "dod60@gmx.fr"
+
+# Masses atomiques des bases (en Da)
+DNA_WEIGHTS = {"A": 313.21, "C": 289.18, "G": 329.21, "T": 304.20}
+PHOSPHATE_WEIGHT = 79.0  # Da
+BASE_MASS_UNCERTAINTY = 0.005  # ±0.005 Da
+
+def calculate_molecular_weight(sequence):
+    """Calcule les masses moléculaires avec et sans phosphate."""
+    total_without_phosphate = sum(DNA_WEIGHTS.get(base, 0) for base in sequence)
+    total_with_phosphate = total_without_phosphate + (len(sequence) * PHOSPHATE_WEIGHT)
+
+    avg_weight_uncertainty = BASE_MASS_UNCERTAINTY if sequence else 0.0
+    return total_without_phosphate, total_with_phosphate, avg_weight_uncertainty
+
+def convert_gcf_to_nuccore(gcf_accession):
+    """Convertit un identifiant GCF_XXXXX en identifiant Nuccore (NC_XXXXX ou NZ_XXXXX)"""
+    try:
+        search_handle = Entrez.esearch(db="assembly", term=gcf_accession)
+        search_results = Entrez.read(search_handle)
+        search_handle.close()
+
+        if not search_results["IdList"]:
+            print(f"⚠️ Aucun identifiant trouvé pour {gcf_accession}")
+            return None
+
+        assembly_id = search_results["IdList"][0]
+
+        link_handle = Entrez.elink(dbfrom="assembly", db="nuccore", id=assembly_id)
+        link_results = Entrez.read(link_handle)
+        link_handle.close()
+
+        nuccore_ids = []
+        for linkset in link_results:
+            if "LinkSetDb" in linkset:
+                for link in linkset["LinkSetDb"]:
+                    if "Link" in link:
+                        nuccore_ids.extend([l["Id"] for l in link["Link"]])
+
+        return nuccore_ids[0] if nuccore_ids else None
+
+    except Exception as e:
+        print(f"❌ Erreur lors de la conversion de {gcf_accession} : {e}")
+        return None
+
+def fetch_fasta_from_ncbi(accession):
+    """Récupère la séquence FASTA depuis NCBI en utilisant un identifiant d'accession."""
+    try:
+        if accession.startswith("GCF_"):
+            nuccore_id = convert_gcf_to_nuccore(accession)
+            if not nuccore_id:
+                return None, None
+            accession = nuccore_id
+
+        handle = Entrez.efetch(db="nucleotide", id=accession, rettype="fasta", retmode="text")
+        record = SeqIO.read(handle, "fasta")
+        handle.close()
+        return record.description, str(record.seq)
+
+    except Exception as e:
+        print(f"❌ Erreur lors de la récupération de {accession} : {e}")
+        return None, None
+
+def extract_accessions_from_tsv(file_path, include_gca):
+    """Lit un fichier TSV NCBI et extrait les GCF et (optionnellement) les GCA."""
+    df = pd.read_csv(file_path, sep="\t")
+
+    if "Assembly Accession" not in df.columns or "Assembly Name" not in df.columns:
+        print("⚠️ Erreur : colonnes attendues non trouvées dans le fichier TSV.")
+        sys.exit(1)
+
+    # Sélectionner uniquement les GCF (RefSeq)
+    df_selected = df[df["Assembly Accession"].str.startswith("GCF")]
+
+    # Ajouter les GCA si l'option est activée
+    if include_gca:
+        df_gca = df[df["Assembly Accession"].str.startswith("GCA")]
+        df_selected = pd.concat([df_selected, df_gca])
+
+    return df_selected["Assembly Accession"].tolist()
+
+def process_ncbi_tsv(file_path, output_dir, include_gca):
+    """Lit un fichier TSV, extrait les accessions et génère un fichier Spooky2."""
+    spooky2_lines = []
+    accessions = extract_accessions_from_tsv(file_path, include_gca)
+
+    print(f"📋 {len(accessions)} numéros d'accession trouvés.")
+
+    for accession in accessions:
+        print(f"🔍 Récupération de {accession} depuis NCBI...")
+        genome_name, sequence = fetch_fasta_from_ncbi(accession)
+
+        if not genome_name or not sequence:
+            print(f"⚠️ Impossible de récupérer {accession}. Passé.")
+            continue
+
+        total_without_phosphate, total_with_phosphate, avg_weight_uncertainty = calculate_molecular_weight(sequence)
+
+        spooky2_line = f'"{genome_name}",CUST,,"incertitude=±{avg_weight_uncertainty:.5f}%","M{total_without_phosphate:.1f},M{total_with_phosphate:.1f}",,,180'
+        spooky2_lines.append(spooky2_line)
+
+    if spooky2_lines:
+        os.makedirs(output_dir, exist_ok=True)
+
+        # Déterminer le nom du fichier en fonction du fichier TSV
+        output_filename = os.path.splitext(os.path.basename(file_path))[0] + "_spooky2.csv"
+        output_file = os.path.join(output_dir, output_filename)
+
+        with open(output_file, "w") as f:
+            f.write("\n".join(spooky2_lines))
+
+        print(f"📄 Fichier Spooky2 enregistré sous : {output_file}")
+    else:
+        print("⚠️ Aucun fichier généré, vérifiez les accessions.")
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Traitement des génomes NCBI et génération d'un fichier Spooky2.")
+    parser.add_argument("tsv_file", help="Fichier TSV contenant les génomes téléchargés depuis NCBI.")
+    parser.add_argument("output_dir", help="Répertoire où enregistrer le fichier Spooky2.")
+    parser.add_argument("--include-gca", action="store_true", help="Inclure les GCA en plus des GCF.")
+
+    args = parser.parse_args()
+
+    process_ncbi_tsv(args.tsv_file, args.output_dir, args.include_gca)
+

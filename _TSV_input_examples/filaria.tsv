@@ -1,0 +1,13 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000530755.1	W_O_volvulus_Cameroon_v3	Wolbachia endosymbiont of Onchocerca volvulus str. Cameroon		Cameroon						Complete Genome	2014-01-24		1
+GCF_000530755.1	W_O_volvulus_Cameroon_v3	Wolbachia endosymbiont of Onchocerca volvulus str. Cameroon		Cameroon					GCF_000530755.1-RS_2025_01_08	Complete Genome	2014-01-24		1
+GCA_037074765.1	Mpe_Cam_1	Mansonella perstans					Mpe-Cam-1	pooled male and female		Scaffold	2024-03-08	JBAMDO01	580
+GCA_029876185.1	NEB_Moz_Venz_1	Mansonella ozzardi					Moz-Venz-1	pooled male and female		Scaffold	2023-04-19	JARVGP01	4555
+GCA_020278625.1	wMoz_NEB	Wolbachia endosymbiont of Mansonella ozzardi					wMoz2		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2021-10-05	JADAKK01	93
+GCF_020278625.1	wMoz_NEB	Wolbachia endosymbiont of Mansonella ozzardi					wMoz2		GCF_020278625.1-RS_2025_01_08	Scaffold	2021-10-05	JADAKK01	93
+GCA_020278605.1	ASM2027860v1	Wolbachia endosymbiont of Mansonella perstans					wMpe1		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2021-10-05	JACZHU01	170
+GCF_020278605.1	ASM2027860v1	Wolbachia endosymbiont of Mansonella perstans					wMpe1		GCF_020278605.1-RS_2025_01_08	Scaffold	2021-10-05	JACZHU01	170
+GCA_947561605.2	mperst1.1	Mansonella perstans					1			Scaffold	2023-02-03	CANNZR03	6191
+GCA_031470935.1	NEB_Mpe_Cam2	Mansonella perstans					Mpe1	pooled male and female		Scaffold	2023-09-14	JAVHUG01	6196
+GCA_044231725.1	NEB_Moz_Brazil_1	Mansonella ozzardi					Moz-Brazil-1	pooled male and female		Scaffold	2024-11-01	JBHFHP01	4772
+GCA_000338375.1	ASM33837v1	Wolbachia endosymbiont of Onchocerca volvulus								Scaffold	2013-02-07	ADHE01	341

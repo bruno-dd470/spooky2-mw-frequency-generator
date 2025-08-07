@@ -1,0 +1,44 @@
+Nom_scientifique	Type_agent	Gene_cible	Accession_NCBI	Description
+Borreliella_burgdorferi	Bacterium	Chromosome	NC_001318	Génome chromosomique complet
+Borreliella_burgdorferi	Bacterium	Plasmide_lp54	NC_001319	Contient des gènes de virulence
+Borreliella_burgdorferi	Bacterium	Plasmide_cp26	NC_001348	Contient le gène ospC
+Borreliella_burgdorferi	Bacterium	16S_rRNA	NR_074870	Ribosomal RNA, identification moléculaire
+Borreliella_burgdorferi	Bacterium	ospA	M55252	Outer surface protein A
+Borreliella_burgdorferi	Bacterium	ospC	AF144097	Outer surface protein C, variable
+Babesia_microti	Parasite	Mitochondrion	NC_016068	Génome mitochondrial complet
+Babesia_microti	Parasite	18S_rRNA	AF495236	Ribosomal RNA, typage moléculaire
+Babesia_microti	Parasite	Rap-1a	AY047391	Protein d'adhésion, diagnostic
+Babesia_microti	Parasite	Beta-tubuline	AF495238	Gène cible pour détection
+Anaplasma_phagocytophilum	Bacterium	Genome_complete	NC_007797	Génome circulaire complet
+Anaplasma_phagocytophilum	Bacterium	16S_rRNA	NR_114645	Ribosomal RNA, identification
+Anaplasma_phagocytophilum	Bacterium	msp2	AF072262	Major surface protein 2
+Ehrlichia_chaffeensis	Bacterium	Genome_complete	NC_007354	Chromosome complet
+Ehrlichia_chaffeensis	Bacterium	p28	AF128902	Outer membrane protein
+Ehrlichia_chaffeensis	Bacterium	16S_rRNA	NR_114652	Ribosomal RNA, identification
+Bartonella_henselae	Bacterium	Genome_complete	NC_005956	Chromosome complet
+Bartonella_henselae	Bacterium	ftsZ	AF281358	Division cellulaire
+Bartonella_henselae	Bacterium	ribC	AF281362	Marqueur phylogénétique
+Rickettsia_conorii	Bacterium	Genome_complete	NC_003103	Chromosome complet
+Rickettsia_conorii	Bacterium	16S_rRNA	NR_074541	Ribosomal RNA
+Rickettsia_conorii	Bacterium	ompA	U43803	Outer membrane protein A
+Francisella_tularensis	Bacterium	Genome_complete	NC_006570	Chromosome complet
+Francisella_tularensis	Bacterium	16S_rRNA	NR_025222	Ribosomal RNA
+Francisella_tularensis	Bacterium	fopA	AJ438164	Outer membrane lipoprotein
+Tick-borne_encephalitis_virus	Virus	Genome_complete	NC_001672	Génome ARN complet
+Tick-borne_encephalitis_virus	Virus	E_gene	EU274728	Gène d'enveloppe, antigène majeur
+Borreliella_afzelii	Bacterium	Chromosome	NC_011246	Génome complet
+Borreliella_afzelii	Bacterium	16S_rRNA	NR_114801	Ribosomal RNA, identification
+Borreliella_afzelii	Bacterium	ospC	JQ796409	Gène ospC variant
+Borreliella_garinii	Bacterium	Chromosome	NC_011248	Génome complet
+Borreliella_garinii	Bacterium	16S_rRNA	NR_114802	Ribosomal RNA
+Borreliella_garinii	Bacterium	ospA	U43872	Outer surface protein A
+Borreliella_garinii	Bacterium	ospC	AF144096	Outer surface protein C
+Borreliella_bavariensis	Bacterium	Chromosome	NC_015710	Génome complet
+Borreliella_bavariensis	Bacterium	16S_rRNA	NR_114803	Ribosomal RNA
+Borreliella_bavariensis	Bacterium	ospA	KF992127	Outer surface protein A
+Borreliella_spielmanii	Bacterium	Chromosome	NC_015711	Génome complet
+Borreliella_spielmanii	Bacterium	16S_rRNA	NR_114804	Ribosomal RNA
+Borreliella_spielmanii	Bacterium	ospC	JQ796410	Outer surface protein C
+Rickettsia_akari	Bacterium	Genome_complete	NC_009882	Chromosome circulaire complet
+Rickettsia_akari	Bacterium	16S_rRNA	NR_074537	Ribosomal RNA, identification
+Rickettsia_akari	Bacterium	ompA	AF121172	Outer membrane protein A

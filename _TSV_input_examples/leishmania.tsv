@@ -1,0 +1,16 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000227135.2	ASM22713v2	Leishmania donovani		BPK282A1					Annotation submitted by Wellcome Trust Sanger Institute	Chromosome	2011-12-13		36
+GCF_000227135.1	ASM22713v2	Leishmania donovani		BPK282A1					Annotation submitted by Wellcome Trust Sanger Institute	Chromosome	2011-12-13		36
+GCA_014466975.1	ASM1446697v1	Leishmania chagasi		MCER/BR/1981/M6445/Salvaterra			M6445			Chromosome	2020-09-03		36
+GCA_000002875.2	ASM287v2	Leishmania infantum JPCM5		JPCM5					Annotation submitted by The Sanger Institute	Chromosome	2011-11-08	CACT01	76
+GCF_000002875.2	ASM287v2	Leishmania infantum JPCM5		JPCM5					Annotation submitted by NCBI RefSeq	Chromosome	2011-11-08	CACT01	76
+GCA_003719575.1	ASM371957v1	Leishmania donovani		LdCL					Annotation submitted by McGill University	Complete Genome	2018-11-09		36
+GCA_900635355.2	LDHU3_new	Leishmania donovani							Annotation submitted by Centro Biologia Molecular Severo Ochoa (CBMSO)	Complete Genome	2020-06-28		36
+GCA_900500625.2	LINF	Leishmania infantum							Annotation submitted by Centro Biologia Molecular Severo Ochoa (CBMSO)	Complete Genome	2020-06-28		36
+GCA_003020905.1	ASM302090v1	Leishmania infantum		TR01			Lin_TR01			Complete Genome	2018-03-27		36
+GCA_002243465.1	ASM224346v1	Leishmania donovani		pasteur						Chromosome	2017-08-08		36
+GCA_001989975.1	ASM198997v1	Leishmania donovani		MHOM/IN/1983/AG83			early passage			Chromosome	2017-02-07		36
+GCA_001989955.1	ASM198995v1	Leishmania donovani		MHOM/IN/1983/AG83			late passage			Chromosome	2017-02-07		36
+GCA_014466935.1	ASM1446693v1	Leishmania chagasi		MHOM/HD/2017/M32502/Amapala			M32502			Chromosome	2020-09-03		36
+GCA_000470725.1	BHU1220	Leishmania donovani		BHU 1220						Chromosome	2013-09-30	AVPQ01	36
+GCA_902369335.1	Linf	Leishmania infantum								Chromosome	2019-10-04		1

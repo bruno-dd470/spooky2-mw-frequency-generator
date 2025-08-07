@@ -1,0 +1,5 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_037903355.1	UNMC_Ttri_hybrid	Trichuris trichiura		Tt_male_2D_3				male		Contig	2024-04-01	JBAJFE01	
+GCA_037903375.1	UNMC_Ttri_minion	Trichuris trichiura		Tt_male_2D				male		Contig	2024-04-01	JBAJFA01	
+GCA_037903465.1	UNMC_Ttri_polished	Trichuris trichiura		Tt_male_2D_2				male		Contig	2024-04-01	JBAJFF01	
+GCA_000613005.1	TTRE2.1	Trichuris trichiura							Annotation submitted by SC	Scaffold	2014-03-26	CBXK01	4156

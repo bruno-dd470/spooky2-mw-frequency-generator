@@ -1,0 +1,274 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_003019295.1	ASM301929v1	Fusobacterium nucleatum subsp. nucleatum ATCC 25586		ATCC 25586					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-03-26		1
+GCF_003019295.1	ASM301929v1	Fusobacterium nucleatum subsp. nucleatum ATCC 25586		ATCC 25586					GCF_003019295.1-RS_2024_09_23	Complete Genome	2018-03-26		1
+GCA_031191795.1	ASM3119179v1	Fusobacterium nucleatum		LMG 13131					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-09-04		1
+GCF_031191795.1	ASM3119179v1	Fusobacterium nucleatum		LMG 13131					GCF_031191795.1-RS_2024_09_06	Complete Genome	2023-09-04		1
+GCA_037900345.1	ASM3790034v1	Fusobacterium nucleatum subsp. nucleatum ATCC 25586		ATCC 25586					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-29		1
+GCF_037900345.1	ASM3790034v1	Fusobacterium nucleatum subsp. nucleatum ATCC 25586		ATCC 25586					GCF_037900345.1-RS_2024_04_05	Complete Genome	2024-04-05		1
+GCA_964642115.1	Fn3	Fusobacterium nucleatum subsp. nucleatum ATCC 25586		ATCC 25586			Fn3 genome sequence		Annotation submitted by Center for Biotechnology (CeBiTec), Bielefeld University, Computational Biology, Universitaetsstrasse 27, 33615 Bielefeld, Germany	Complete Genome	2024-12-14		1
+GCF_964642115.1	Fn3	Fusobacterium nucleatum subsp. nucleatum ATCC 25586		ATCC 25586			Fn3 genome sequence		GCF_964642115.1-RS_2024_12_18	Complete Genome	2024-12-19		1
+GCA_037889275.1	ASM3788927v1	Fusobacterium nucleatum		KCOM2373					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		2
+GCF_037889275.1	ASM3788927v1	Fusobacterium nucleatum		KCOM2373					GCF_037889275.1-RS_2024_04_21	Complete Genome	2024-04-05		2
+GCA_028657925.1	ASM2865792v1	Fusobacterium nucleatum		FNA					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-02-16		1
+GCF_028657925.1	ASM2865792v1	Fusobacterium nucleatum		FNA					GCF_028657925.1-RS_2024_03_26	Complete Genome	2023-02-16		1
+GCA_037889285.1	ASM3788928v1	Fusobacterium nucleatum		KCOM1276					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889285.1	ASM3788928v1	Fusobacterium nucleatum		KCOM1276					GCF_037889285.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_028743415.1	ASM2874341v1	Fusobacterium nucleatum		2/1/50A						Complete Genome	2023-02-20		1
+GCF_028743415.1	ASM2874341v1	Fusobacterium nucleatum		2/1/50A					GCF_028743415.1-RS_2024_03_26	Complete Genome	2023-02-20		1
+GCA_037889175.1	ASM3788917v1	Fusobacterium nucleatum		KCOM3321					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889175.1	ASM3788917v1	Fusobacterium nucleatum		KCOM3321					GCF_037889175.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889325.1	ASM3788932v1	Fusobacterium nucleatum		KCOM1801					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889325.1	ASM3788932v1	Fusobacterium nucleatum		KCOM1801					GCF_037889325.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889375.1	ASM3788937v1	Fusobacterium nucleatum		KCOM3739					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889375.1	ASM3788937v1	Fusobacterium nucleatum		KCOM3739					GCF_037889375.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_048313075.1	ASM4831307v1	Fusobacterium nucleatum		CTI-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-03-03		1
+GCF_048313075.1	ASM4831307v1	Fusobacterium nucleatum		CTI-2					GCF_048313075.1-RS_2025_03_05	Complete Genome	2025-03-06		1
+GCA_037889235.1	ASM3788923v1	Fusobacterium nucleatum		KCOM2902					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889235.1	ASM3788923v1	Fusobacterium nucleatum		KCOM2902					GCF_037889235.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889055.1	ASM3788905v1	Fusobacterium nucleatum		SB049					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889055.1	ASM3788905v1	Fusobacterium nucleatum		SB049					GCF_037889055.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889125.1	ASM3788912v1	Fusobacterium nucleatum		KCOM3756					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889125.1	ASM3788912v1	Fusobacterium nucleatum		KCOM3756					GCF_037889125.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_902381645.1	UHGG_MGYG-HGUT-01347	Fusobacterium nucleatum					MGYG-HGUT-01347			Complete Genome	2019-08-10		1
+GCF_902381645.1	UHGG_MGYG-HGUT-01347	Fusobacterium nucleatum					MGYG-HGUT-01347		GCF_902381645.1-RS_2025_03_17	Complete Genome	2019-08-10		1
+GCA_037952305.1	ASM3795230v1	Fusobacterium nucleatum		KCOM2939					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037952305.1	ASM3795230v1	Fusobacterium nucleatum		KCOM2939					GCF_037952305.1-RS_2024_04_21	Complete Genome	2024-04-06		1
+GCA_037951365.1	ASM3795136v1	Fusobacterium nucleatum		KCOM2995					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037951365.1	ASM3795136v1	Fusobacterium nucleatum		KCOM2995					GCF_037951365.1-RS_2024_04_21	Complete Genome	2024-04-06		1
+GCA_037889115.1	ASM3788911v1	Fusobacterium nucleatum		KCOM3764					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889115.1	ASM3788911v1	Fusobacterium nucleatum		KCOM3764					GCF_037889115.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037955445.1	ASM3795544v1	Fusobacterium nucleatum		KCOM3240					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037955445.1	ASM3795544v1	Fusobacterium nucleatum		KCOM3240					GCF_037955445.1-RS_2024_04_21	Complete Genome	2024-04-06		1
+GCA_028621975.1	ASM2862197v1	Fusobacterium nucleatum		FNV					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-02-14		1
+GCF_028621975.1	ASM2862197v1	Fusobacterium nucleatum		FNV					GCF_028621975.1-RS_2024_03_25	Complete Genome	2023-02-14		1
+GCA_037953125.1	ASM3795312v1	Fusobacterium nucleatum		KCOM2883					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037953125.1	ASM3795312v1	Fusobacterium nucleatum		KCOM2883					GCF_037953125.1-RS_2024_04_21	Complete Genome	2024-04-06		1
+GCA_037975335.1	ASM3797533v1	Fusobacterium nucleatum		KCOM3187					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037975335.1	ASM3797533v1	Fusobacterium nucleatum		KCOM3187					GCF_037975335.1-RS_2024_04_21	Complete Genome	2024-04-07		1
+GCA_037889095.1	ASM3788909v1	Fusobacterium nucleatum		SB032					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889095.1	ASM3788909v1	Fusobacterium nucleatum		SB032					GCF_037889095.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889385.1	ASM3788938v1	Fusobacterium nucleatum		KCOM3713					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889385.1	ASM3788938v1	Fusobacterium nucleatum		KCOM3713					GCF_037889385.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889195.1	ASM3788919v1	Fusobacterium nucleatum		KCOM3205					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889195.1	ASM3788919v1	Fusobacterium nucleatum		KCOM3205					GCF_037889195.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889155.1	ASM3788915v1	Fusobacterium nucleatum		KCOM3503					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889155.1	ASM3788915v1	Fusobacterium nucleatum		KCOM3503					GCF_037889155.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037955165.1	ASM3795516v1	Fusobacterium nucleatum		KCOM3363					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037955165.1	ASM3795516v1	Fusobacterium nucleatum		KCOM3363					GCF_037955165.1-RS_2024_04_21	Complete Genome	2024-04-06		1
+GCA_037889205.1	ASM3788920v1	Fusobacterium nucleatum		KCOM3164					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889205.1	ASM3788920v1	Fusobacterium nucleatum		KCOM3164					GCF_037889205.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889065.1	ASM3788906v1	Fusobacterium nucleatum		SB048					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889065.1	ASM3788906v1	Fusobacterium nucleatum		SB048					GCF_037889065.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889315.1	ASM3788931v1	Fusobacterium nucleatum		KCOM3486					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889315.1	ASM3788931v1	Fusobacterium nucleatum		KCOM3486					GCF_037889315.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889255.1	ASM3788925v1	Fusobacterium nucleatum		KCOM2878					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889255.1	ASM3788925v1	Fusobacterium nucleatum		KCOM2878					GCF_037889255.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889245.1	ASM3788924v1	Fusobacterium nucleatum		KCOM2898					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889245.1	ASM3788924v1	Fusobacterium nucleatum		KCOM2898					GCF_037889245.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889185.1	ASM3788918v1	Fusobacterium nucleatum		KCOM3208					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889185.1	ASM3788918v1	Fusobacterium nucleatum		KCOM3208					GCF_037889185.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889135.1	ASM3788913v1	Fusobacterium nucleatum		KCOM3714					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889135.1	ASM3788913v1	Fusobacterium nucleatum		KCOM3714					GCF_037889135.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037954885.1	ASM3795488v1	Fusobacterium nucleatum		KCOM3674					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037954885.1	ASM3795488v1	Fusobacterium nucleatum		KCOM3674					GCF_037954885.1-RS_2024_04_21	Complete Genome	2024-04-06		1
+GCA_037889365.1	ASM3788936v1	Fusobacterium nucleatum		KCOM3758					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889365.1	ASM3788936v1	Fusobacterium nucleatum		KCOM3758					GCF_037889365.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037890135.1	ASM3789013v1	Fusobacterium nucleatum		KCOM2312					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037890135.1	ASM3789013v1	Fusobacterium nucleatum		KCOM2312					GCF_037890135.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889225.1	ASM3788922v1	Fusobacterium nucleatum		KCOM2907					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889225.1	ASM3788922v1	Fusobacterium nucleatum		KCOM2907					GCF_037889225.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037954595.1	ASM3795459v1	Fusobacterium nucleatum		KCOM2205					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037954595.1	ASM3795459v1	Fusobacterium nucleatum		KCOM2205					GCF_037954595.1-RS_2024_04_21	Complete Genome	2024-04-06		1
+GCA_037889215.1	ASM3788921v1	Fusobacterium nucleatum		KCOM3154					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889215.1	ASM3788921v1	Fusobacterium nucleatum		KCOM3154					GCF_037889215.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889165.1	ASM3788916v1	Fusobacterium nucleatum		KCOM3457					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889165.1	ASM3788916v1	Fusobacterium nucleatum		KCOM3457					GCF_037889165.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_028621995.1	ASM2862199v1	Fusobacterium nucleatum		FNU					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-02-14		1
+GCF_028621995.1	ASM2862199v1	Fusobacterium nucleatum		FNU					GCF_028621995.1-RS_2024_03_25	Complete Genome	2023-02-14		1
+GCA_037953935.1	ASM3795393v1	Fusobacterium nucleatum		KCOM2013					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037953935.1	ASM3795393v1	Fusobacterium nucleatum		KCOM2013					GCF_037953935.1-RS_2024_04_21	Complete Genome	2024-04-06		1
+GCA_037889145.1	ASM3788914v1	Fusobacterium nucleatum		KCOM3685					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889145.1	ASM3788914v1	Fusobacterium nucleatum		KCOM3685					GCF_037889145.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889335.1	ASM3788933v1	Fusobacterium nucleatum		KCOM3412					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		2
+GCF_037889335.1	ASM3788933v1	Fusobacterium nucleatum		KCOM3412					GCF_037889335.1-RS_2024_04_21	Complete Genome	2024-04-05		2
+GCA_037889345.1	ASM3788934v1	Fusobacterium nucleatum		KCOM3182					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889345.1	ASM3788934v1	Fusobacterium nucleatum		KCOM3182					GCF_037889345.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889265.1	ASM3788926v1	Fusobacterium nucleatum		KCOM2847					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889265.1	ASM3788926v1	Fusobacterium nucleatum		KCOM2847					GCF_037889265.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889105.1	ASM3788910v1	Fusobacterium nucleatum		SB030					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889105.1	ASM3788910v1	Fusobacterium nucleatum		SB030					GCF_037889105.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_037889005.1	ASM3788900v1	Fusobacterium nucleatum subsp. nucleatum		SB011					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-27		1
+GCF_037889005.1	ASM3788900v1	Fusobacterium nucleatum subsp. nucleatum		SB011					GCF_037889005.1-RS_2024_04_21	Complete Genome	2024-04-05		1
+GCA_002211605.1	ASM221160v1	Fusobacterium nucleatum subsp. nucleatum		ChDC F317					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-06-30		1
+GCF_002211605.1	ASM221160v1	Fusobacterium nucleatum subsp. nucleatum		ChDC F317					GCF_002211605.1-RS_2024_10_12	Complete Genome	2017-06-30		1
+GCA_003019785.1	ASM301978v1	Fusobacterium nucleatum subsp. nucleatum ATCC 23726		ATCC 23726					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-03-26		1
+GCF_003019785.1	ASM301978v1	Fusobacterium nucleatum subsp. nucleatum ATCC 23726		ATCC 23726					GCF_003019785.1-RS_2024_10_11	Complete Genome	2018-03-26		1
+GCA_001296165.1	ASM129616v1	Fusobacterium nucleatum subsp. nucleatum ChDC F316		KCOM 1322					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-09-22		1
+GCF_001296165.1	ASM129616v1	Fusobacterium nucleatum subsp. nucleatum ChDC F316		KCOM 1322					GCF_001296165.1-RS_2025_03_03	Complete Genome	2015-09-22		1
+GCA_902373855.1	MGYG-HGUT-01326	Fusobacterium nucleatum					MGYG-HGUT-01326			Contig	2019-08-22	CABKNP01	2
+GCF_902373855.1	MGYG-HGUT-01326	Fusobacterium nucleatum					MGYG-HGUT-01326		GCF_902373855.1-RS_2025_01_06	Contig	2019-08-22	CABKNP01	2
+GCA_037577715.1	ASM3757771v1	Fusobacterium nucleatum		KCOM3157					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-03-26	JAJAVO01	3
+GCF_037577715.1	ASM3757771v1	Fusobacterium nucleatum		KCOM3157					GCF_037577715.1-RS_2024_04_21	Contig	2024-03-26	JAJAVO01	3
+GCA_008633215.1	ASM863321v1	Fusobacterium nucleatum		13-08-02						Contig	2019-09-18	BHYR01	41
+GCF_008633215.1	ASM863321v1	Fusobacterium nucleatum		13-08-02					GCF_008633215.1-RS_2024_09_10	Contig	2019-09-18	BHYR01	41
+GCA_964238915.1	CC00665	Fusobacterium nucleatum					CC00665			Scaffold	2024-08-29	CAXSOC01	37
+GCF_964238915.1	CC00665	Fusobacterium nucleatum					CC00665		GCF_964238915.1-RS_2024_12_11	Scaffold	2024-08-29	CAXSOC01	37
+GCA_964239035.1	CC00846	Fusobacterium nucleatum					CC00846			Scaffold	2024-08-29	CAXSOK01	34
+GCF_964239035.1	CC00846	Fusobacterium nucleatum					CC00846		GCF_964239035.1-RS_2024_12_11	Scaffold	2024-08-29	CAXSOK01	34
+GCA_002884895.1	ASM288489v1	Fusobacterium nucleatum		UMB0249					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-01-10	PNHC01	27
+GCF_002884895.1	ASM288489v1	Fusobacterium nucleatum		UMB0249					GCF_002884895.1-RS_2024_12_31	Scaffold	2018-01-10	PNHC01	27
+GCA_964241755.1	CC00722	Fusobacterium nucleatum					CC00722			Scaffold	2024-08-29	CAXSYW01	16
+GCF_964241755.1	CC00722	Fusobacterium nucleatum					CC00722		GCF_964241755.1-RS_2024_08_31	Scaffold	2024-08-29	CAXSYW01	16
+GCA_901873415.1	Fusobacterium_nucleatum_BgEED12	Fusobacterium nucleatum					Fusobacterium_nucleatum_BgEED12		Annotation submitted by WASHINGTON UNIVERSITY CENTER FOR GENOME SCIENCES	Contig	2021-02-14	CABFLE01	36
+GCF_901873415.1	Fusobacterium_nucleatum_BgEED12	Fusobacterium nucleatum					Fusobacterium_nucleatum_BgEED12		GCF_901873415.1-RS_2024_05_12	Contig	2021-02-14	CABFLE01	36
+GCA_022340165.1	ASM2234016v1	Fusobacterium nucleatum		Fn146CP					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-02-17	JAIMZI01	27
+GCF_022340165.1	ASM2234016v1	Fusobacterium nucleatum		Fn146CP					GCF_022340165.1-RS_2024_05_01	Contig	2022-02-17	JAIMZI01	27
+GCA_041537885.1	ASM4153788v1	Fusobacterium nucleatum		Fn29kaz					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-08-28	JBGOSO01	46
+GCF_041537885.1	ASM4153788v1	Fusobacterium nucleatum		Fn29kaz					GCF_041537885.1-RS_2024_08_29	Contig	2024-08-28	JBGOSO01	46
+GCA_022340105.1	ASM2234010v1	Fusobacterium nucleatum		Fn173CP					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-02-17	JAIMZJ01	36
+GCF_022340105.1	ASM2234010v1	Fusobacterium nucleatum		Fn173CP					GCF_022340105.1-RS_2024_04_30	Contig	2022-02-17	JAIMZJ01	36
+GCA_001854465.1	ASM185446v1	Fusobacterium nucleatum		AB1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2016-10-26	MLQO01	60
+GCF_001854465.1	ASM185446v1	Fusobacterium nucleatum		AB1					GCF_001854465.1-RS_2024_05_31	Scaffold	2016-10-26	MLQO01	60
+GCA_022340145.1	ASM2234014v1	Fusobacterium nucleatum		Fn10-CTX3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-02-17	JAIMZH01	54
+GCF_022340145.1	ASM2234014v1	Fusobacterium nucleatum		Fn10-CTX3					GCF_022340145.1-RS_2024_03_30	Contig	2022-02-17	JAIMZH01	54
+GCA_902375195.1	MGYG-HGUT-01459	Fusobacterium nucleatum					MGYG-HGUT-01459			Scaffold	2019-08-22	CABKSX01	50
+GCF_902375195.1	MGYG-HGUT-01459	Fusobacterium nucleatum					MGYG-HGUT-01459		GCF_902375195.1-RS_2024_10_16	Scaffold	2019-08-22	CABKSX01	50
+GCA_001546435.1	ASM154643v1	Fusobacterium nucleatum		MJR7757B					Annotation submitted by The Genome Institute at Washington University	Scaffold	2016-02-02	LRPY01	199
+GCF_001546435.1	ASM154643v1	Fusobacterium nucleatum		MJR7757B					GCF_001546435.1-RS_2024_12_31	Scaffold	2016-02-02	LRPY01	199
+GCA_001510735.1	ASM151073v1	Fusobacterium nucleatum subsp. nucleatum		ChDC F311					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2016-01-11	LMVH01	3
+GCF_001510735.1	ASM151073v1	Fusobacterium nucleatum subsp. nucleatum		ChDC F311					GCF_001510735.1-RS_2024_10_22	Scaffold	2016-01-11	LMVH01	3
+GCA_000178895.1	ASM17889v1	Fusobacterium nucleatum subsp. nucleatum ATCC 23726		ATCC 23726					Annotation submitted by BCM	Contig	2010-05-17	ADVK01	67
+GCF_000178895.1	ASM17889v1	Fusobacterium nucleatum subsp. nucleatum ATCC 23726		ATCC 23726					GCF_000178895.1-RS_2024_10_12	Contig	2010-05-17	ADVK01	67
+GCA_000455945.1	ASM45594v1	Fusobacterium nucleatum subsp. nucleatum ChDC F316		ChDC F316						Contig	2013-08-29	ATKC01	83
+GCF_000455945.1	ASM45594v1	Fusobacterium nucleatum subsp. nucleatum ChDC F316		ChDC F316					GCF_000455945.1-RS_2024_12_10	Contig	2013-08-29	ATKC01	83
+GCA_000479245.1	Fuso_nucl_CTI-3_V1	Fusobacterium nucleatum CTI-3		CTI-3					Annotation submitted by Broad Institute	Scaffold	2013-10-23	AXNX01	6
+GCF_000479245.1	Fuso_nucl_CTI-3_V1	Fusobacterium nucleatum CTI-3		CTI-3					GCF_000479245.1-RS_2024_12_31	Scaffold	2013-10-23	AXNX01	6
+GCA_000479285.1	Fuso_nucl_CTI-1_V1	Fusobacterium nucleatum CTI-1		CTI-1					Annotation submitted by Broad Institute	Scaffold	2013-10-23	AXNZ01	8
+GCF_000479285.1	Fuso_nucl_CTI-1_V1	Fusobacterium nucleatum CTI-1		CTI-1					GCF_000479285.1-RS_2024_12_31	Scaffold	2013-10-23	AXNZ01	8
+GCA_000479225.1	Fuso_nucl_CTI-5_V1	Fusobacterium nucleatum CTI-5		CTI-5					Annotation submitted by Broad Institute	Scaffold	2013-10-23	AXNW01	33
+GCF_000479225.1	Fuso_nucl_CTI-5_V1	Fusobacterium nucleatum CTI-5		CTI-5					GCF_000479225.1-RS_2024_12_31	Scaffold	2013-10-23	AXNW01	33
+GCA_000479205.1	Fuso_nucl_CTI-7_V1	Fusobacterium nucleatum CTI-7		CTI-7					Annotation submitted by Broad Institute	Scaffold	2013-10-23	AXNU01	46
+GCF_000479205.1	Fuso_nucl_CTI-7_V1	Fusobacterium nucleatum CTI-7		CTI-7					GCF_000479205.1-RS_2024_12_31	Scaffold	2013-10-23	AXNU01	46
+GCA_000479265.1	Fuso_nucl_CTI-2_V1	Fusobacterium nucleatum CTI-2		CTI-2					Annotation submitted by Broad Institute	Scaffold	2013-10-23	AXNY01	50
+GCF_000479265.1	Fuso_nucl_CTI-2_V1	Fusobacterium nucleatum CTI-2		CTI-2					GCF_000479265.1-RS_2024_10_12	Scaffold	2013-10-23	AXNY01	50
+GCA_023383575.1	ASM2338357v1	Fusobacterium nucleatum YWH7055		YWH7055					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-05-17	AYHD01	165
+GCF_023383575.1	ASM2338357v1	Fusobacterium nucleatum YWH7055		YWH7055					GCF_023383575.1-RS_2024_06_12	Contig	2022-05-17	AYHD01	165
+GCA_023383645.1	ASM2338364v1	Fusobacterium nucleatum YWH7199		YWH7199					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-05-17	AYHB01	276
+GCF_023383645.1	ASM2338364v1	Fusobacterium nucleatum YWH7199		YWH7199					GCF_023383645.1-RS_2024_06_11	Contig	2022-05-17	AYHB01	276
+GCA_023383545.1	ASM2338354v1	Fusobacterium nucleatum YWH7053		YWH7053					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-05-17	AXZQ01	291
+GCF_023383545.1	ASM2338354v1	Fusobacterium nucleatum YWH7053		YWH7053					GCF_023383545.1-RS_2024_06_12	Contig	2022-05-17	AXZQ01	291
+GCA_023383605.1	ASM2338360v1	Fusobacterium nucleatum YWH7056		YWH7056					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-05-17	AYHC01	279
+GCF_023383605.1	ASM2338360v1	Fusobacterium nucleatum YWH7056		YWH7056					GCF_023383605.1-RS_2024_06_11	Contig	2022-05-17	AYHC01	279
+GCA_023383525.1	ASM2338352v1	Fusobacterium nucleatum YWH7054		YWH7054					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-05-17	AYHE01	286
+GCF_023383525.1	ASM2338352v1	Fusobacterium nucleatum YWH7054		YWH7054					GCF_023383525.1-RS_2024_06_12	Contig	2022-05-17	AYHE01	286
+GCA_000347315.1	SSAKE_FusoCC53	Fusobacterium nucleatum CC53		CC53					Annotation submitted by BC Cancer Agency	Contig	2013-03-18	AOUL01	379
+GCF_000347315.1	SSAKE_FusoCC53	Fusobacterium nucleatum CC53		CC53					GCF_000347315.1-RS_2024_08_06	Contig	2013-03-18	AOUL01	379
+GCA_000493815.1	FN_W1481	Fusobacterium nucleatum W1481		W1481						Scaffold	2013-10-28	AXUR01	186
+GCF_000493815.1	FN_W1481	Fusobacterium nucleatum W1481		W1481					GCF_000493815.1-RS_2024_05_25	Scaffold	2013-10-28	AXUR01	186
+GCA_028735995.1	ASM2873599v1	Fusobacterium nucleatum		FNP					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-02-19		1
+GCF_028735995.1	ASM2873599v1	Fusobacterium nucleatum		FNP					GCF_028735995.1-RS_2024_03_26	Complete Genome	2023-02-19		1
+GCA_036323195.1	ASM3632319v1	Fusobacterium nucleatum		C-P11					Annotation submitted by Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN	Complete Genome	2023-08-29		1
+GCA_036323295.1	ASM3632329v1	Fusobacterium nucleatum		S-P11					Annotation submitted by Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN	Complete Genome	2023-08-29		1
+GCA_036323275.1	ASM3632327v1	Fusobacterium nucleatum		S-P10					Annotation submitted by Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN	Complete Genome	2023-08-29		1
+GCA_036323175.1	ASM3632317v1	Fusobacterium nucleatum		C-P10					Annotation submitted by Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN	Complete Genome	2023-08-29		1
+GCA_037899555.1	ASM3789955v1	Fusobacterium nucleatum		KCOM1250					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-29		2
+GCA_027947475.1	ASM2794747v1	Fusobacterium nucleatum		JD-Fn1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-25		1
+GCF_027947475.1	ASM2794747v1	Fusobacterium nucleatum		JD-Fn1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-25		1
+GCA_036323235.1	ASM3632323v1	Fusobacterium nucleatum		S-P4					Annotation submitted by Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN	Complete Genome	2023-08-29		1
+GCA_036323135.1	ASM3632313v1	Fusobacterium nucleatum		C-P4					Annotation submitted by Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN	Complete Genome	2023-08-29		1
+GCA_013137915.1	ASM1313791v1	Fusobacterium nucleatum		Fn12230					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-05-21		3
+GCF_013137915.1	ASM1313791v1	Fusobacterium nucleatum		Fn12230					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-05-21		3
+GCA_037993075.1	ASM3799307v1	Fusobacterium nucleatum		KCOM1981					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-06		1
+GCA_036323115.1	ASM3632311v1	Fusobacterium nucleatum		C-A3					Annotation submitted by Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN	Complete Genome	2023-08-29		1
+GCA_036323215.1	ASM3632321v1	Fusobacterium nucleatum		S-A3					Annotation submitted by Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN	Complete Genome	2023-08-29		1
+GCA_037896705.1	ASM3789670v1	Fusobacterium nucleatum		SB035					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-29		2
+GCA_036323255.1	ASM3632325v1	Fusobacterium nucleatum		S-V3					Annotation submitted by Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN	Complete Genome	2023-08-29		1
+GCA_036323155.1	ASM3632315v1	Fusobacterium nucleatum		C-V3					Annotation submitted by Laboratory for Microbiome Sciences, Center for Integrative Medical Sciences, RIKEN	Complete Genome	2023-08-29		1
+GCA_037899945.1	ASM3789994v1	Fusobacterium nucleatum		KCOM1231					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-03-29		1
+GCA_001296185.1	ASM129618v1	Fusobacterium nucleatum subsp. nucleatum		KCOM 1250					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-09-22		1
+GCA_000007325.1	ASM732v1	Fusobacterium nucleatum subsp. nucleatum ATCC 25586		ATCC 25586					Annotation submitted by Integrated Genomics	Complete Genome	2002-04-09		1
+GCF_000007325.1	ASM732v1	Fusobacterium nucleatum subsp. nucleatum ATCC 25586		ATCC 25586					Annotation submitted by NCBI RefSeq	Complete Genome	2002-04-09		1
+GCA_037898445.1	ASM3789844v1	Fusobacterium nucleatum		KCOM1232					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2024-03-29		1
+GCA_037898875.1	ASM3789887v1	Fusobacterium nucleatum		KCOM1002					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2024-03-29		1
+GCA_037899175.1	ASM3789917v1	Fusobacterium nucleatum		KCOM1001					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2024-03-29		3
+GCA_036542185.1	ASM3654218v1	Fusobacterium nucleatum		IOOS_135					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2024-02-11		1
+GCA_037577915.1	ASM3757791v1	Fusobacterium nucleatum		KCOM1260					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-03-26	JAJAVN01	2
+GCA_037577875.1	ASM3757787v1	Fusobacterium nucleatum		KCOM1254					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-03-26	JAJAVM01	5
+GCA_037578015.1	ASM3757801v1	Fusobacterium nucleatum		SB017					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-03-26	JAJAVK01	3
+GCA_037578025.1	ASM3757802v1	Fusobacterium nucleatum		SB067					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-03-26	JAJAVJ01	4
+GCA_019583395.1	ASM1958339v1	Fusobacterium nucleatum		9571					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2021-08-12	SZUT01	19
+GCF_019583395.1	ASM1958339v1	Fusobacterium nucleatum		9571					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2021-08-12	SZUT01	19
+GCA_902375245.1	MGYG-HGUT-01464	Fusobacterium nucleatum					MGYG-HGUT-01464			Scaffold	2019-08-22	CABKTD01	13
+GCF_902375245.1	MGYG-HGUT-01464	Fusobacterium nucleatum					MGYG-HGUT-01464		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2019-08-22	CABKTD01	13
+GCA_029846465.1	ASM2984646v1	Fusobacterium nucleatum		Fn11kaz					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-04-19	JARWBA01	34
+GCA_003226385.1	ASM322638v1	Fusobacterium nucleatum		12230					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-06-13	QKOC01	55
+GCF_003226385.1	ASM322638v1	Fusobacterium nucleatum		12230					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-06-13	QKOC01	55
+GCA_963526535.1	ERR9968761_bin.23_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968761_bin.23_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAURNY01	48
+GCA_003932835.1	ASM393283v1	Fusobacterium nucleatum		OH5060					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-12-03	RQZD01	192
+GCF_003932835.1	ASM393283v1	Fusobacterium nucleatum		OH5060					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-12-03	RQZD01	192
+GCA_963525015.1	ERR9968900_bin.5_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968900_bin.5_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAURJG01	85
+GCA_022340045.1	ASM2234004v1	Fusobacterium nucleatum		FnS0431					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-02-17	JAIMZL01	44
+GCF_022340045.1	ASM2234004v1	Fusobacterium nucleatum		FnS0431					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-02-17	JAIMZL01	44
+GCA_963527455.1	ERR9969139_bin.19_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9969139_bin.19_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAURSI01	63
+GCA_022340115.1	ASM2234011v1	Fusobacterium nucleatum		Fn3760T					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-02-17	JAIMZK01	42
+GCF_022340115.1	ASM2234011v1	Fusobacterium nucleatum		Fn3760T					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-02-17	JAIMZK01	42
+GCA_963515215.1	ERR9969051_bin.1_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9969051_bin.1_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUPXH01	63
+GCA_959021795.1	SRR13494527_bin.18_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR13494527_bin.18_MetaWRAP_v1.3_MAG			Contig	2023-07-21	CAUEWR01	64
+GCA_963516075.1	ERR9969086_bin.5_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9969086_bin.5_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUQAG01	79
+GCA_963522045.1	ERR9968716_bin.17_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968716_bin.17_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUQXV01	126
+GCA_963522525.1	ERR9968974_bin.22_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968974_bin.22_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAURAF01	122
+GCA_963520545.1	ERR9969024_bin.16_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9969024_bin.16_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUQRR01	89
+GCA_002417615.1	ASM241761v1	Fusobacterium nucleatum		12230 MIT 2016					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-03	NXMD01	234
+GCF_002417615.1	ASM241761v1	Fusobacterium nucleatum		12230 MIT 2016					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-03	NXMD01	234
+GCA_963549095.1	SRR23388467_bin.20_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR23388467_bin.20_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUUXO01	161
+GCA_905203515.1	ERR414442-mag-bin.5	Fusobacterium nucleatum					ERR414442-bin.5			Contig	2021-02-03	CAJKWE01	202
+GCA_963530085.1	ERR9969213_bin.40_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9969213_bin.40_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUSDI01	207
+GCA_963514705.1	SRR9684996_bin.1_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR9684996_bin.1_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUPUY01	158
+GCA_963552365.1	SRR13061518_bin.7_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR13061518_bin.7_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUVJZ01	189
+GCA_938044135.1	ERR589687_bin.83_CONCOCT_v1.1_MAG	Fusobacterium nucleatum					ERR589687_bin.83_CONCOCT_v1.1_MAG			Contig	2023-01-09	CALIQL01	162
+GCA_937924985.1	ERR589725_bin.7_CONCOCT_v1.1_MAG	Fusobacterium nucleatum					ERR589725_bin.7_CONCOCT_v1.1_MAG			Contig	2023-01-10	CALEYI01	213
+GCF_937924985.1	ERR589725_bin.7_CONCOCT_v1.1_MAG	Fusobacterium nucleatum					ERR589725_bin.7_CONCOCT_v1.1_MAG		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-01-10	CALEYI01	213
+GCA_938030775.1	ERR589450_bin.81_CONCOCT_v1.1_MAG	Fusobacterium nucleatum					ERR589450_bin.81_CONCOCT_v1.1_MAG			Contig	2023-01-10	CALHIH01	207
+GCA_963517985.1	ERR9968840_bin.12_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968840_bin.12_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUQHN01	221
+GCA_963525205.1	ERR9968936_bin.11_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968936_bin.11_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAURKC01	208
+GCA_018366365.1	ASM1836636v1	Fusobacterium nucleatum					L3_130_120G1_dasL3_130_120G1_concoct_42		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-05-16	JAGZII01	320
+GCA_963547115.1	SRR23388434_bin.64_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR23388434_bin.64_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUUQA01	196
+GCA_938035375.1	ERR589708_bin.56_CONCOCT_v1.1_MAG	Fusobacterium nucleatum					ERR589708_bin.56_CONCOCT_v1.1_MAG			Contig	2023-01-10	CALHMO01	292
+GCA_965145195.1	SRR20550089_concoct_53	Fusobacterium nucleatum					SRR20550089_concoct_53			Contig	2025-02-15	CBCTBZ01	331
+GCA_963521525.1	ERR9968814_bin.24_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968814_bin.24_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUQVW01	243
+GCA_905202075.1	ERR1190736-mag-bin.17	Fusobacterium nucleatum					ERR1190736-bin.17			Contig	2021-02-03	CAJKQT01	320
+GCA_905372955.1	SRR9217441-mag-bin.4	Fusobacterium nucleatum					SRR9217441-mag-bin.4			Contig	2021-03-26	CAJPRG01	255
+GCA_963551895.1	SRR23388424_bin.27_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR23388424_bin.27_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUVIO01	271
+GCA_905372365.1	SRR9217408-mag-bin.4	Fusobacterium nucleatum					SRR9217408-mag-bin.4			Contig	2021-03-26	CAJPOZ01	269
+GCA_963524095.1	ERR9968886_bin.34_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968886_bin.34_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAURFU01	325
+GCA_963550665.1	SRR13061539_bin.30_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR13061539_bin.30_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUVEA01	348
+GCA_963540095.1	ERR10228879_bin.4_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR10228879_bin.4_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUTQC01	268
+GCA_963514675.1	SRR9684971_bin.14_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR9684971_bin.14_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUPUW01	295
+GCA_963545735.1	SRR17738125_bin.5_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR17738125_bin.5_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUULG01	204
+GCA_034151805.1	ASM3415180v1	Fusobacterium nucleatum					S_1037			Contig	2023-12-06	JAWZLF01	23
+GCA_963521205.1	ERR9968925_bin.11_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968925_bin.11_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUQVN01	315
+GCA_963514745.1	SRR9684989_bin.1_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR9684989_bin.1_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUPVI01	258
+GCA_963519165.1	ERR9968853_bin.16_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968853_bin.16_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUQMP01	348
+GCA_905373245.1	SRR9217454-mag-bin.7	Fusobacterium nucleatum					SRR9217454-mag-bin.7			Contig	2021-03-26	CAJPSF01	282
+GCA_963545785.1	SRR17738120_bin.1_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR17738120_bin.1_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUULO01	317
+GCA_963509705.1	SRR8290129_bin.4_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR8290129_bin.4_MetaWRAP_v1.3_MAG			Contig	2023-09-23	CAUPCF01	171
+GCA_963518305.1	ERR9968720_bin.3_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968720_bin.3_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUQKA01	298
+GCA_963529695.1	ERR9969237_bin.9_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9969237_bin.9_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUSBH01	332
+GCA_905373355.1	SRR9217464-mag-bin.11	Fusobacterium nucleatum					SRR9217464-mag-bin.11			Contig	2021-03-26	CAJPSX01	257
+GCA_963553095.1	SRR23388450_bin.17_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR23388450_bin.17_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUVMV01	241
+GCA_963544945.1	ERR10228883_bin.26_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR10228883_bin.26_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUUHR01	263
+GCA_963516855.1	ERR9968998_bin.20_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968998_bin.20_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUQDJ01	325
+GCA_963519115.1	ERR9968916_bin.14_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968916_bin.14_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUQMO01	385
+GCA_963549925.1	SRR13061549_bin.5_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR13061549_bin.5_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUVAT01	282
+GCA_905371735.1	SRR9217388-mag-bin.2	Fusobacterium nucleatum					SRR9217388-mag-bin.2			Contig	2021-03-26	CAJPMI01	302
+GCA_963531585.1	SRR5395410_bin.1_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR5395410_bin.1_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUSJA01	362
+GCA_963508245.1	SRR8290096_bin.25_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR8290096_bin.25_MetaWRAP_v1.3_MAG			Contig	2023-09-23	CAUOWZ01	265
+GCA_963551515.1	SRR13061511_bin.11_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR13061511_bin.11_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUVHC01	315
+GCA_963534215.1	SRR5395368_bin.25_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					SRR5395368_bin.25_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUSRP01	225
+GCA_963522715.1	ERR9968986_bin.9_MetaWRAP_v1.3_MAG	Fusobacterium nucleatum					ERR9968986_bin.9_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAURAW01	266
+GCA_915070605.1	SRR1045097_bin.13_metaWRAP_v1.1_MAG	Fusobacterium nucleatum					SRR1045097_bin.13_metaWRAP_v1.1_MAG			Contig	2021-09-22	CAJZFR01	232
+GCA_937877665.1	SRR2240840_bin.53_CONCOCT_v1.1_MAG	Fusobacterium nucleatum					SRR2240840_bin.53_CONCOCT_v1.1_MAG			Contig	2023-01-10	CALFHC01	738
+GCA_000523555.1	Fuso_nucl_13_3C_V1	Fusobacterium nucleatum 13_3C		13_3C					Annotation submitted by Broad Institute	Scaffold	2014-01-27	JAOZ01	13
+GCF_000523555.1	Fuso_nucl_13_3C_V1	Fusobacterium nucleatum 13_3C		13_3C					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2014-01-27	JAOZ01	13
+GCA_000479185.1	Fuso_nucl_CTI-6_V1	Fusobacterium nucleatum CTI-6		CTI-6					Annotation submitted by Broad Institute	Contig	2013-10-22	AXNV01	79
+GCF_000479185.1	Fuso_nucl_CTI-6_V1	Fusobacterium nucleatum CTI-6		CTI-6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2013-10-22	AXNV01	79

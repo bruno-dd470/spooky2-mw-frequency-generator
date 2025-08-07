@@ -1,0 +1,184 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_019930925.1	ASM1993092v1	Bartonella henselae		FDAARGOS_1462					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-09-12		1
+GCF_019930925.1	ASM1993092v1	Bartonella henselae		FDAARGOS_1462					GCF_019930925.1-RS_2024_12_09	Complete Genome	2021-09-12		1
+GCA_000196435.1	ASM19643v1	Bartonella tribocorum CIP 105476		type strain:506 = CIP 105476					Annotation submitted by Department of Biochemistry and Molecular Biology, Center for Comparative Genomics and Bioinformatics Center for Infectious Disease Dynamics, Penn State University	Complete Genome	2007-11-25		2
+GCF_000196435.1	ASM19643v1	Bartonella tribocorum CIP 105476		type strain:506 = CIP 105476					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2007-11-25		2
+GCA_000015445.1	ASM1544v1	Bartonella bacilliformis KC583		KC583; ATCC 35685					Annotation submitted by TIGR	Complete Genome	2007-01-04		1
+GCF_000015445.1	ASM1544v1	Bartonella bacilliformis KC583		KC583; ATCC 35685					GCF_000015445.1-RS_2024_04_29	Complete Genome	2007-01-04		1
+GCA_013388295.1	ASM1338829v1	Bartonella alsatica		CIP 105477					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-07-04		1
+GCF_013388295.1	ASM1338829v1	Bartonella alsatica		CIP 105477					GCF_013388295.1-RS_2024_05_05	Complete Genome	2020-07-04		1
+GCA_000341355.1	ASM34135v1	Bartonella australis AUST/NH1		AUST/NH1					Annotation submitted by Uppsala University	Complete Genome	2013-02-20		1
+GCF_000341355.1	ASM34135v1	Bartonella australis AUST/NH1		AUST/NH1					GCF_000341355.1-RS_2024_03_28	Complete Genome	2013-02-20		1
+GCA_024297065.1	ASM2429706v1	Bartonella harrusi		117A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-07-17		2
+GCF_024297065.1	ASM2429706v1	Bartonella harrusi		117A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-07-17		2
+GCA_003606325.3	ASM360632v3	Bartonella kosoyi		Tel Aviv					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-08-22		2
+GCF_003606325.2	ASM360632v3	Bartonella kosoyi		Tel Aviv					GCF_003606325.2-RS_2024_04_25	Complete Genome	2019-08-22		2
+GCA_003606345.3	ASM360634v3	Bartonella krasnovii		OE 1-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-08-22		2
+GCF_003606345.3	ASM360634v3	Bartonella krasnovii		OE 1-1					GCF_003606345.3-RS_2024_04_05	Complete Genome	2019-08-22		2
+GCA_001281405.1	ASM128140v1	Bartonella ancashensis		20.00					Annotation submitted by Walter Reed Army Institute of Research	Complete Genome	2015-09-14		1
+GCF_001281405.1	ASM128140v1	Bartonella ancashensis		20.00					GCF_001281405.1-RS_2025_03_03	Complete Genome	2015-09-14		1
+GCA_009936175.1	ASM993617v1	Bartonella quintana		MF1-1					Annotation submitted by Nihon University	Complete Genome	2019-12-09		1
+GCF_009936175.1	ASM993617v1	Bartonella quintana		MF1-1					GCF_009936175.1-RS_2024_06_23	Complete Genome	2019-12-09		1
+GCA_000022725.1	ASM2272v1	Bartonella grahamii as4aup		as4aup					Annotation submitted by Dept. of Molecular Evolution, Uppsala University	Complete Genome	2009-06-19		2
+GCF_000022725.1	ASM2272v1	Bartonella grahamii as4aup		as4aup					GCF_000022725.1-RS_2024_03_28	Complete Genome	2009-06-19		2
+GCA_900638615.1	58174_F01	Bartonella elizabethae		NCTC12898					Annotation submitted by SC	Complete Genome	2018-12-20		1
+GCF_900638615.1	58174_F01	Bartonella elizabethae		NCTC12898					GCF_900638615.1-RS_2024_04_27	Complete Genome	2018-12-20		1
+GCA_900638635.1	58174_G01	Bartonella vinsonii		NCTC12905					Annotation submitted by SC	Complete Genome	2018-12-20		1
+GCF_900638635.1	58174_G01	Bartonella vinsonii		NCTC12905					GCF_900638635.1-RS_2024_04_27	Complete Genome	2018-12-20		1
+GCA_039555305.1	BS-L2	Bartonella schoenbuchensis		L2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-07		1
+GCF_039555305.1	BS-L2	Bartonella schoenbuchensis		L2					GCF_039555305.1-RS_2024_06_17	Complete Genome	2024-05-09		1
+GCA_023920085.1	ASM2392008v1	Bartonella taylorii		IBS296					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-27		1
+GCF_023920085.1	ASM2392008v1	Bartonella taylorii		IBS296					GCF_023920085.1-RS_2024_03_28	Complete Genome	2022-06-27		1
+GCA_000253015.1	ASM25301v1	Bartonella clarridgeiae 73		73					Annotation submitted by Focal area Infection Biology, Biozentrum, University of Basel, Switzerland	Complete Genome	2011-01-17		1
+GCF_000253015.1	ASM25301v1	Bartonella clarridgeiae 73		73					GCF_000253015.1-RS_2024_07_15	Complete Genome	2011-01-17		1
+GCA_022559585.1	ASM2255958v1	Bartonella machadoae		46A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-14		1
+GCF_022559585.1	ASM2255958v1	Bartonella machadoae		46A					GCF_022559585.1-RS_2024_08_31	Complete Genome	2022-03-14		1
+GCA_046245125.1	Bartonella heixiaziensis Strain RE21	Bartonella heixiaziensis		RE21					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-12-22		1
+GCF_046245125.1	Bartonella heixiaziensis Strain RE21	Bartonella heixiaziensis		RE21					GCF_046245125.1-RS_2024_12_23	Complete Genome	2024-12-23		1
+GCA_045277155.1	ASM4527715v1	Bartonella gliris		Bgli02						Complete Genome	2024-01-30		1
+GCF_045277155.1	ASM4527715v1	Bartonella gliris		Bgli02					GCF_045277155.1-RS_2024_11_26	Complete Genome	2024-11-26		1
+GCA_000384965.1	BBbMcIrM01	Bartonella bovis 91-4		91-4					Annotation submitted by Uppsala University	Chromosome	2013-04-30	AGWA01	1
+GCF_000384965.1	BBbMcIrM01	Bartonella bovis 91-4		91-4					GCF_000384965.1-RS_2024_03_28	Chromosome	2013-04-30	AGWA01	1
+GCA_021560445.1	ASM2156044v1	Bartonella henselae		G-5436					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-24		1
+GCF_021560445.1	ASM2156044v1	Bartonella henselae		G-5436					GCF_021560445.1-RS_2024_12_23	Complete Genome	2022-01-24		1
+GCA_002735245.1	ASM273524v1	Bartonella henselae		Houston-I					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-10-27		1
+GCF_002735245.1	ASM273524v1	Bartonella henselae		Houston-I					GCF_002735245.1-RS_2024_12_23	Complete Genome	2017-10-27		1
+GCA_000046705.1	ASM4670v1	Bartonella henselae str. Houston-1		Houston-1					Annotation submitted by Uppsala Univ.	Complete Genome	2004-06-25		1
+GCF_000046705.1	ASM4670v1	Bartonella henselae str. Houston-1		Houston-1					GCF_000046705.1-RS_2024_12_23	Complete Genome	2004-06-25		1
+GCA_000612765.1	PRJEB5998_assembly_1	Bartonella henselae		BM1374165					Annotation submitted by URMITE	Complete Genome	2014-04-03		1
+GCF_000612765.1	PRJEB5998_assembly_1	Bartonella henselae		BM1374165					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2014-04-03		1
+GCA_021560425.1	ASM2156042v1	Bartonella henselae		88-64 Oklahoma					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-24		1
+GCF_021560425.1	ASM2156042v1	Bartonella henselae		88-64 Oklahoma					GCF_021560425.1-RS_2025_01_30	Complete Genome	2022-01-24		1
+GCA_021560505.1	ASM2156050v1	Bartonella henselae		ATCC49882T var-1/ Houston-I					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-24		1
+GCF_021560505.1	ASM2156050v1	Bartonella henselae		ATCC49882T var-1/ Houston-I					GCF_021560505.1-RS_2025_01_30	Complete Genome	2022-01-24		1
+GCA_021560405.1	ASM2156040v1	Bartonella henselae		FR96/BK38					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-24		1
+GCF_021560405.1	ASM2156040v1	Bartonella henselae		FR96/BK38					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-24		1
+GCA_021560385.1	ASM2156038v1	Bartonella henselae		FR96/BK3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-24		1
+GCF_021560385.1	ASM2156038v1	Bartonella henselae		FR96/BK3					GCF_021560385.1-RS_2025_01_30	Complete Genome	2022-01-24		1
+GCA_021560465.1	ASM2156046v1	Bartonella henselae		Berlin-I					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-24		1
+GCF_021560465.1	ASM2156046v1	Bartonella henselae		Berlin-I					GCF_021560465.1-RS_2025_01_30	Complete Genome	2022-01-24		1
+GCA_021560485.1	ASM2156048v1	Bartonella henselae		ATCC49882T var-2/ Houston-I					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-24		1
+GCF_021560485.1	ASM2156048v1	Bartonella henselae		ATCC49882T var-2/ Houston-I					GCF_021560485.1-RS_2025_01_30	Complete Genome	2022-01-24		1
+GCA_021560525.1	ASM2156052v1	Bartonella henselae		Marseille/ URLLY-8					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-01-24		1
+GCF_021560525.1	ASM2156052v1	Bartonella henselae		Marseille/ URLLY-8					GCF_021560525.1-RS_2025_01_30	Complete Genome	2022-01-24		1
+GCA_000612965.1	PRJEB4971_assembly_1	Bartonella henselae		BM1374163					Annotation submitted by ebi	Complete Genome	2014-04-01		1
+GCF_000612965.1	PRJEB4971_assembly_1	Bartonella henselae		BM1374163					GCF_000612965.1-RS_2024_04_23	Complete Genome	2014-04-01		1
+GCA_001291465.1	Bartonella henselae MVT02	Bartonella henselae		MVT02					Annotation submitted by URMITE	Complete Genome	2015-09-11		1
+GCF_001291465.1	Bartonella henselae MVT02	Bartonella henselae		MVT02					GCF_001291465.1-RS_2024_04_30	Complete Genome	2015-09-11		1
+GCA_900475345.1	42731_H01	Bartonella quintana		NCTC12899					Annotation submitted by SC	Complete Genome	2018-06-17		1
+GCF_900475345.1	42731_H01	Bartonella quintana		NCTC12899					GCF_900475345.1-RS_2024_04_25	Complete Genome	2018-06-17		1
+GCA_000294715.1	ASM29471v1	Bartonella quintana RM-11		RM-11					Annotation submitted by Beijing Institute of Microbiology and Epidemiology, State Key Laboratory of Pathogen and Biosecurity	Complete Genome	2012-09-06		1
+GCF_000294715.1	ASM29471v1	Bartonella quintana RM-11		RM-11					GCF_000294715.1-RS_2024_03_31	Complete Genome	2012-09-06		1
+GCA_000046685.1	ASM4668v1	Bartonella quintana str. Toulouse		Toulouse					Annotation submitted by Uppsala Univ.	Complete Genome	2004-06-25		1
+GCF_000046685.1	ASM4668v1	Bartonella quintana str. Toulouse		Toulouse					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2004-06-25		1
+GCA_000689355.1	PRJEB5999_assembly_1	Bartonella tribocorum		BM1374166					Annotation submitted by URMITE	Complete Genome	2014-04-03		2
+GCF_000689355.1	PRJEB5999_assembly_1	Bartonella tribocorum		BM1374166					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2014-04-03		2
+GCA_044582825.1	ASM4458282v1	Bartonella grahamii		qr01					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-11-06		2
+GCF_044582825.1	ASM4458282v1	Bartonella grahamii		qr01					GCF_044582825.1-RS_2024_11_07	Complete Genome	2024-11-07		2
+GCA_001559035.2	ASM155903v2	Bartonella bacilliformis		ATCC 35685D-5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-01-29		1
+GCF_001559035.2	ASM155903v2	Bartonella bacilliformis		ATCC 35685D-5					GCF_001559035.2-RS_2025_03_05	Complete Genome	2018-01-29		1
+GCA_009498695.1	ASM949869v1	Bartonella bacilliformis		KC584					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-11-04		1
+GCF_009498695.1	ASM949869v1	Bartonella bacilliformis		KC584					GCF_009498695.1-RS_2024_05_05	Complete Genome	2019-11-04		1
+GCA_036327375.1	ASM3632737v1	Bartonella grahamii subsp. shimonis		01						Complete Genome	2024-02-01		1
+GCF_036327375.1	ASM3632737v1	Bartonella grahamii subsp. shimonis		01					GCF_036327375.1-RS_2025_03_12	Complete Genome	2024-02-01		1
+GCA_036327415.1	ASM3632741v1	Bartonella grahamii subsp. shimonis		02						Complete Genome	2024-02-01		1
+GCF_036327415.1	ASM3632741v1	Bartonella grahamii subsp. shimonis		02					GCF_036327415.1-RS_2025_03_12	Complete Genome	2024-02-01		1
+GCA_000341385.1	ASM34138v1	Bartonella vinsonii subsp. berkhoffii str. Winnie		Winnie					Annotation submitted by Uppsala University	Complete Genome	2013-02-20		1
+GCF_000341385.1	ASM34138v1	Bartonella vinsonii subsp. berkhoffii str. Winnie		Winnie					GCF_000341385.1-RS_2024_03_28	Complete Genome	2013-02-20		1
+GCA_023920105.1	ASM2392010v1	Bartonella taylorii		M1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-27		1
+GCF_023920105.1	ASM2392010v1	Bartonella taylorii		M1					GCF_023920105.1-RS_2024_03_29	Complete Genome	2022-06-27		1
+GCA_026743145.1	ASM2674314v1	Bartonella sp. HY761		HY761					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-09-28		6
+GCF_026743145.1	ASM2674314v1	Bartonella sp. HY761		HY761					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-09-28		6
+GCA_014117425.1	ASM1411742v1	Bartonella sp. HY038		HY038						Complete Genome	2020-08-09		4
+GCF_014117425.1	ASM1411742v1	Bartonella sp. HY038		HY038					GCF_014117425.1-RS_2024_08_24	Complete Genome	2020-08-09		4
+GCA_025449315.1	ASM2544931v1	Bartonella sp. HY406		HY406					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-09-28		7
+GCF_025449315.1	ASM2544931v1	Bartonella sp. HY406		HY406					GCF_025449315.1-RS_2024_12_31	Complete Genome	2022-09-28		7
+GCA_025449335.1	ASM2544933v1	Bartonella sp. HY328		HY328					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-09-28		2
+GCF_025449335.1	ASM2544933v1	Bartonella sp. HY328		HY328					GCF_025449335.1-RS_2024_12_31	Complete Genome	2022-09-28		2
+GCA_025449275.1	ASM2544927v1	Bartonella sp. HY329		HY329					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-09-28		2
+GCF_025449275.1	ASM2544927v1	Bartonella sp. HY329		HY329					GCF_025449275.1-RS_2024_12_31	Complete Genome	2022-09-28		2
+GCA_002007565.1	ASM200756v1	Bartonella choladocola		BBC0122					Annotation submitted by University of Lausanne	Complete Genome	2017-02-28		1
+GCF_002007565.1	ASM200756v1	Bartonella choladocola		BBC0122					GCF_002007565.1-RS_2025_03_05	Complete Genome	2017-02-28		1
+GCA_030758755.1	ASM3075875v1	Bartonella apihabitans		K-FP28					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-08-16		3
+GCF_030758755.1	ASM3075875v1	Bartonella apihabitans		K-FP28					GCF_030758755.1-RS_2024_08_28	Complete Genome	2023-08-16		3
+GCA_002007505.1	ASM200750v1	Bartonella apihabitans		BBC0244					Annotation submitted by University of Lausanne	Complete Genome	2017-02-28		1
+GCF_002007505.1	ASM200750v1	Bartonella apihabitans		BBC0244					GCF_002007505.1-RS_2025_03_03	Complete Genome	2017-02-28		1
+GCA_002007485.1	ASM200748v1	Bartonella apihabitans		BBC0178					Annotation submitted by University of Lausanne	Complete Genome	2017-02-28		1
+GCF_002007485.1	ASM200748v1	Bartonella apihabitans		BBC0178					GCF_002007485.1-RS_2025_03_05	Complete Genome	2017-02-28		1
+GCA_022569515.1	ASM2256951v1	Bartonella krasnovii		B1_2_M1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569515.1	ASM2256951v1	Bartonella krasnovii		B1_2_M1					GCF_022569515.1-RS_2024_08_09	Complete Genome	2022-03-15		1
+GCA_022569695.1	ASM2256969v1	Bartonella krasnovii		84B_2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569695.1	ASM2256969v1	Bartonella krasnovii		84B_2					GCF_022569695.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569495.1	ASM2256949v1	Bartonella krasnovii		B51_4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569495.1	ASM2256949v1	Bartonella krasnovii		B51_4					GCF_022569495.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569635.1	ASM2256963v1	Bartonella krasnovii		51A_7					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569635.1	ASM2256963v1	Bartonella krasnovii		51A_7					GCF_022569635.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569675.1	ASM2256967v1	Bartonella krasnovii		36C_7b					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569675.1	ASM2256967v1	Bartonella krasnovii		36C_7b					GCF_022569675.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569535.1	ASM2256953v1	Bartonella krasnovii		B84_4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569535.1	ASM2256953v1	Bartonella krasnovii		B84_4					GCF_022569535.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569475.1	ASM2256947v1	Bartonella krasnovii		B60_6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569475.1	ASM2256947v1	Bartonella krasnovii		B60_6					GCF_022569475.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569655.1	ASM2256965v1	Bartonella krasnovii		90B_7					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569655.1	ASM2256965v1	Bartonella krasnovii		90B_7					GCF_022569655.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569595.1	ASM2256959v1	Bartonella krasnovii		87B_3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569595.1	ASM2256959v1	Bartonella krasnovii		87B_3					GCF_022569595.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569615.1	ASM2256961v1	Bartonella krasnovii		75A_4b					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569615.1	ASM2256961v1	Bartonella krasnovii		75A_4b					GCF_022569615.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569555.1	ASM2256955v1	Bartonella krasnovii		B9_5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569555.1	ASM2256955v1	Bartonella krasnovii		B9_5					GCF_022569555.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569435.1	ASM2256943v1	Bartonella krasnovii		B35_1_2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569435.1	ASM2256943v1	Bartonella krasnovii		B35_1_2					GCF_022569435.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569575.1	ASM2256957v1	Bartonella krasnovii		75A_1b					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569575.1	ASM2256957v1	Bartonella krasnovii		75A_1b					GCF_022569575.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_022569455.1	ASM2256945v1	Bartonella krasnovii		B71_4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-15		1
+GCF_022569455.1	ASM2256945v1	Bartonella krasnovii		B71_4					GCF_022569455.1-RS_2024_04_02	Complete Genome	2022-03-15		1
+GCA_002022505.1	ASM202250v1	Bartonella sp. WD16.2		WD16.2					Annotation submitted by University of Basel	Complete Genome	2017-03-07		1
+GCF_002022505.1	ASM202250v1	Bartonella sp. WD16.2		WD16.2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-03-07		1
+GCA_045945445.1	ASM4594544v1	Bartonella sp. C271		C271					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-12-10		1
+GCF_045945445.1	ASM4594544v1	Bartonella sp. C271		C271					GCF_045945445.1-RS_2024_12_11	Complete Genome	2024-12-12		1
+GCA_002022585.1	ASM202258v1	Bartonella sp. Raccoon60		Raccoon60					Annotation submitted by University of Basel	Complete Genome	2017-03-07		1
+GCF_002022585.1	ASM202258v1	Bartonella sp. Raccoon60		Raccoon60					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-03-07		1
+GCA_002810325.1	ASM281032v1	Bartonella sp. 1-1C					1-1c		Annotation submitted by University of Basel	Complete Genome	2017-10-25		1
+GCF_002810325.1	ASM281032v1	Bartonella sp. 1-1C					1-1c		GCF_002810325.1-RS_2024_08_23	Complete Genome	2017-10-25		1
+GCA_002022485.1	ASM202248v1	Bartonella sp. A1379B		A1379B			French red fox A1379B		Annotation submitted by University of Basel	Complete Genome	2017-03-07		1
+GCF_002022485.1	ASM202248v1	Bartonella sp. A1379B		A1379B			French red fox A1379B		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-03-07		1
+GCA_002022605.1	ASM202260v1	Bartonella sp. JB15		JB15					Annotation submitted by University of Basel	Complete Genome	2017-03-07		1
+GCF_002022605.1	ASM202260v1	Bartonella sp. JB15		JB15					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-03-07		1
+GCA_002022665.1	ASM202266v1	Bartonella sp. JB63		JB63			Japanese badger JB63		Annotation submitted by University of Basel	Complete Genome	2017-03-07		1
+GCF_002022665.1	ASM202266v1	Bartonella sp. JB63		JB63			Japanese badger JB63		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-03-07		1
+GCA_041345015.1	ASM4134501v1	Bartonella sp. DGB1		DGB1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-08-19		1
+GCF_041345015.1	ASM4134501v1	Bartonella sp. DGB1		DGB1					GCF_041345015.1-RS_2024_08_20	Complete Genome	2024-08-21		1
+GCA_046843095.1	ASM4684309v1	Bartonella sp. DGB2		DGB2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-01-21		5
+GCF_046843095.1	ASM4684309v1	Bartonella sp. DGB2		DGB2					GCF_046843095.1-RS_2025_01_22	Complete Genome	2025-01-22		5
+GCA_002022685.1	ASM202268v1	Bartonella schoenbuchensis R1		R1					Annotation submitted by University of Basel	Chromosome	2017-03-07		2
+GCF_002022685.1	ASM202268v1	Bartonella schoenbuchensis R1		R1					GCF_002022685.1-RS_2025_03_05	Chromosome	2017-03-07		2
+GCA_024731625.1	ASM2473162v1	Bartonella quintana		CO20_0297						Chromosome	2022-08-22		1
+GCF_024731625.1	ASM2473162v1	Bartonella quintana		CO20_0297					GCF_024731625.1-RS_2024_09_28	Chromosome	2022-08-22		1
+GCA_024731485.1	ASM2473148v1	Bartonella quintana		CO21_0024						Chromosome	2022-08-22		1
+GCF_024731485.1	ASM2473148v1	Bartonella quintana		CO21_0024					GCF_024731485.1-RS_2024_09_28	Chromosome	2022-08-22		1
+GCA_024731645.1	ASM2473164v1	Bartonella quintana		CO20_0257						Chromosome	2022-08-22		1
+GCF_024731645.1	ASM2473164v1	Bartonella quintana		CO20_0257					GCF_024731645.1-RS_2024_09_28	Chromosome	2022-08-22		1
+GCA_024731605.1	ASM2473160v1	Bartonella quintana		CO20_0321						Chromosome	2022-08-22		1
+GCF_024731605.1	ASM2473160v1	Bartonella quintana		CO20_0321					GCF_024731605.1-RS_2024_09_28	Chromosome	2022-08-22		1
+GCA_024731665.1	ASM2473166v1	Bartonella quintana		CO20_0256						Chromosome	2022-08-22		1
+GCF_024731665.1	ASM2473166v1	Bartonella quintana		CO20_0256					GCF_024731665.1-RS_2024_09_28	Chromosome	2022-08-22		1
+GCA_021869585.1	ASM2186958v1	Bartonella quintana		G1713						Chromosome	2022-02-02		1
+GCF_021869585.1	ASM2186958v1	Bartonella quintana		G1713					GCF_021869585.1-RS_2024_03_15	Chromosome	2022-02-02		1
+GCA_021869605.1	ASM2186960v1	Bartonella quintana		G1712						Chromosome	2022-02-02		1
+GCF_021869605.1	ASM2186960v1	Bartonella quintana		G1712					GCF_021869605.1-RS_2024_03_15	Chromosome	2022-02-02		1
+GCA_002022545.1	ASM202254v1	Bartonella sp. CDC_skunk		CDC_skunk					Annotation submitted by University of Basel	Chromosome	2017-03-07		1
+GCF_002022545.1	ASM202254v1	Bartonella sp. CDC_skunk		CDC_skunk					GCF_002022545.1-RS_2024_08_23	Chromosome	2017-03-07		1
+GCA_002022625.1	ASM202262v1	Bartonella sp. 11B		11B					Annotation submitted by University of Basel	Chromosome	2017-03-07		1
+GCF_002022625.1	ASM202262v1	Bartonella sp. 11B		11B					GCF_002022625.1-RS_2024_08_24	Chromosome	2017-03-07		1
+GCA_002022645.1	ASM202264v1	Bartonella sp. 114		114					Annotation submitted by University of Basel	Chromosome	2017-03-07		1
+GCF_002022645.1	ASM202264v1	Bartonella sp. 114		114					GCF_002022645.1-RS_2024_08_24	Chromosome	2017-03-07		1
+GCA_002022565.1	ASM202256v1	Bartonella sp. Coyote22sub2		Coyote22sub2					Annotation submitted by University of Basel	Chromosome	2017-03-07		1
+GCF_002022565.1	ASM202256v1	Bartonella sp. Coyote22sub2		Coyote22sub2					GCF_002022565.1-RS_2024_08_24	Chromosome	2017-03-07		1
+GCA_030406085.1	ASM3040608v1	Bartonella sp. TP		TP					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-07-04		1
+GCF_030406085.1	ASM3040608v1	Bartonella sp. TP		TP					GCF_030406085.1-RS_2024_07_11	Chromosome	2023-07-04		1
+GCA_000273375.1	ASM27337v1	Bartonella birtlesii IBS 325		IBS 325						Chromosome	2012-08-06	AKIP01	1
+GCF_000273375.1	ASM27337v1	Bartonella birtlesii IBS 325		IBS 325					GCF_000273375.1-RS_2024_04_29	Chromosome	2012-08-06	AKIP01	1
+GCA_018141285.1	ASM1814128v1	Bartonella quintana		KorN					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-27		1
+GCA_028571385.1	ASM2857138v1	Bartonella clarridgeiae					Perak		Annotation submitted by University of Liverpool	Complete Genome	2023-02-09		1
+GCF_028571385.1	ASM2857138v1	Bartonella clarridgeiae					Perak		GCF_028571385.1-RS_2024_03_29	Complete Genome	2023-02-09		1

@@ -1,0 +1,100 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_006739385.1	ASM673938v1	Cutibacterium acnes subsp. acnes		NBRC 107605					Annotation submitted by Biological Resource Center, National Institute of Technology and Evaluation (NBRC)	Complete Genome	2019-06-11		1
+GCF_006739385.1	ASM673938v1	Cutibacterium acnes subsp. acnes		NBRC 107605					GCF_006739385.1-RS_2024_04_15	Complete Genome	2019-06-11		1
+GCA_003030305.1	ASM303030v1	Cutibacterium acnes		ATCC 6919					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-04-02		1
+GCF_003030305.1	ASM303030v1	Cutibacterium acnes		ATCC 6919					GCF_003030305.1-RS_2025_01_28	Complete Genome	2018-04-02		1
+GCA_008728435.1	ASM872843v1	Cutibacterium acnes		ATCC 6919					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-09-30		1
+GCF_008728435.1	ASM872843v1	Cutibacterium acnes		ATCC 6919					GCF_008728435.1-RS_2024_03_22	Complete Genome	2019-09-30		1
+GCA_004136195.1	ASM413619v1	Cutibacterium acnes DSM 1897		DSM 1897					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-02-04		1
+GCF_004136195.1	ASM413619v1	Cutibacterium acnes DSM 1897		DSM 1897					GCF_004136195.1-RS_2024_07_17	Complete Genome	2019-02-04		1
+GCA_000231215.1	ASM23121v1	Cutibacterium acnes subsp. defendens ATCC 11828		ATCC 11828					Annotation submitted by BAYGEN	Complete Genome	2011-10-20		1
+GCF_000231215.1	ASM23121v1	Cutibacterium acnes subsp. defendens ATCC 11828		ATCC 11828					GCF_000231215.1-RS_2024_12_16	Complete Genome	2011-10-20		1
+GCA_030166635.1	ASM3016663v1	Cutibacterium acnes		W81					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-06-05		1
+GCF_030166635.1	ASM3016663v1	Cutibacterium acnes		W81					GCF_030166635.1-RS_2024_06_05	Complete Genome	2023-06-05		1
+GCA_021010715.2	ASM2101071v2	Cutibacterium acnes		EASDk81A					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-13		1
+GCF_021010715.2	ASM2101071v2	Cutibacterium acnes		EASDk81A					GCF_021010715.2-RS_2024_07_16	Complete Genome	2023-07-13		1
+GCA_030166615.1	ASM3016661v1	Cutibacterium acnes		W80					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-06-05		1
+GCF_030166615.1	ASM3016661v1	Cutibacterium acnes		W80					GCF_030166615.1-RS_2024_06_05	Complete Genome	2023-06-05		1
+GCA_001469595.1	ASM146959v1	Cutibacterium acnes		PA_21_1_L1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-12-18		1
+GCF_001469595.1	ASM146959v1	Cutibacterium acnes		PA_21_1_L1					GCF_001469595.1-RS_2024_04_01	Complete Genome	2015-12-18		1
+GCA_003390995.1	ASM339099v1	Cutibacterium acnes		KCOM 1315					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-08-14		1
+GCF_003390995.1	ASM339099v1	Cutibacterium acnes		KCOM 1315					GCF_003390995.1-RS_2024_03_20	Complete Genome	2018-08-14		1
+GCA_029851605.1	ASM2985160v1	Cutibacterium acnes		CBS-BPNBT19195					Annotation submitted by Canadian Blood Services	Complete Genome	2023-04-21		1
+GCF_029851605.1	ASM2985160v1	Cutibacterium acnes		CBS-BPNBT19195					GCF_029851605.1-RS_2024_04_20	Complete Genome	2023-04-21		1
+GCA_029851525.1	ASM2985152v1	Cutibacterium acnes		CBS-BPNBT19153					Annotation submitted by Canadian Blood Services	Complete Genome	2023-04-21		1
+GCF_029851525.1	ASM2985152v1	Cutibacterium acnes		CBS-BPNBT19153					GCF_029851525.1-RS_2024_04_20	Complete Genome	2023-04-21		1
+GCA_041410355.1	ASM4141035v1	Cutibacterium acnes		CN6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-08-21		1
+GCF_041410355.1	ASM4141035v1	Cutibacterium acnes		CN6					GCF_041410355.1-RS_2024_08_22	Complete Genome	2024-08-23		1
+GCA_029851625.1	ASM2985162v1	Cutibacterium acnes		CBS-BPNBT19269					Annotation submitted by Canadian Blood Services	Complete Genome	2023-04-21		1
+GCF_029851625.1	ASM2985162v1	Cutibacterium acnes		CBS-BPNBT19269					GCF_029851625.1-RS_2024_04_20	Complete Genome	2023-04-21		1
+GCA_001469615.1	ASM146961v1	Cutibacterium acnes		PA_15_2_L1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-12-18		1
+GCF_001469615.1	ASM146961v1	Cutibacterium acnes		PA_15_2_L1					GCF_001469615.1-RS_2024_03_31	Complete Genome	2015-12-18		1
+GCA_001281065.1	ASM128106v1	Cutibacterium acnes		KCOM 1861 (= ChDC B594)					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-09-11		1
+GCF_001281065.1	ASM128106v1	Cutibacterium acnes		KCOM 1861 (= ChDC B594)					GCF_001281065.1-RS_2025_01_27	Complete Genome	2015-09-11		1
+GCA_011399455.1	ASM1139945v1	Cutibacterium acnes		SZ2					Annotation submitted by Keio University	Complete Genome	2020-03-10		1
+GCF_011399455.1	ASM1139945v1	Cutibacterium acnes		SZ2					GCF_011399455.1-RS_2025_01_29	Complete Genome	2020-03-10		1
+GCA_021010665.2	ASM2101066v2	Cutibacterium acnes		EASDk81B					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-19		1
+GCF_021010665.2	ASM2101066v2	Cutibacterium acnes		EASDk81B					GCF_021010665.2-RS_2024_07_21	Complete Genome	2023-07-19		1
+GCA_003798465.1	ASM379846v1	Cutibacterium acnes		FDAARGOS_577					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-11-20		1
+GCF_003798465.1	ASM379846v1	Cutibacterium acnes		FDAARGOS_577					GCF_003798465.1-RS_2025_01_25	Complete Genome	2018-11-20		1
+GCA_030295305.1	ASM3029530v1	Cutibacterium acnes		TP-CU426					Annotation submitted by Department of Clinical Microbiology, Tokyo University of Pharmacy and Life Sciences	Complete Genome	2023-02-01		2
+GCF_030295305.1	ASM3029530v1	Cutibacterium acnes		TP-CU426			Human		GCF_030295305.1-RS_2024_06_21	Complete Genome	2023-02-01		2
+GCA_029338475.1	ASM2933847v1	Cutibacterium acnes		YM-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-03-22		1
+GCF_029338475.1	ASM2933847v1	Cutibacterium acnes		YM-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-03-22		1
+GCA_003812785.1	ASM381278v1	Cutibacterium acnes		FDAARGOS_503					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-11-21		1
+GCF_003812785.1	ASM381278v1	Cutibacterium acnes		FDAARGOS_503					GCF_003812785.1-RS_2025_01_25	Complete Genome	2018-11-21		1
+GCA_011399315.1	ASM1139931v1	Cutibacterium acnes		SZ1					Annotation submitted by Keio University	Complete Genome	2020-03-10		1
+GCF_011399315.1	ASM1139931v1	Cutibacterium acnes		SZ1			orthopedic surgical site of a patient's back		GCF_011399315.1-RS_2025_01_29	Complete Genome	2020-03-10		1
+GCA_009177305.1	ASM917730v1	Cutibacterium acnes		TP-CU389					Annotation submitted by Tokyo University of Pharmacy & Life Sciences	Complete Genome	2019-10-02		1
+GCF_009177305.1	ASM917730v1	Cutibacterium acnes		TP-CU389					GCF_009177305.1-RS_2025_01_28	Complete Genome	2019-10-02		1
+GCA_001469565.1	ASM146956v1	Cutibacterium acnes		PA_15_1_R1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-12-18		2
+GCF_001469565.1	ASM146956v1	Cutibacterium acnes		PA_15_1_R1					GCF_001469565.1-RS_2024_03_30	Complete Genome	2015-12-18		2
+GCA_029851585.1	ASM2985158v1	Cutibacterium acnes		CBS-BPNBT19329					Annotation submitted by Canadian Blood Services	Complete Genome	2023-04-21		1
+GCF_029851585.1	ASM2985158v1	Cutibacterium acnes		CBS-BPNBT19329					GCF_029851585.1-RS_2024_04_20	Complete Genome	2023-04-21		1
+GCA_001469655.1	ASM146965v1	Cutibacterium acnes		PA_12_1_L1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-12-18		1
+GCF_001469655.1	ASM146965v1	Cutibacterium acnes		PA_12_1_L1					GCF_001469655.1-RS_2024_03_30	Complete Genome	2015-12-18		1
+GCA_020181495.1	ASM2018149v1	Cutibacterium acnes subsp. acnes		NBRC 113869					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-09-30		1
+GCF_020181495.1	ASM2018149v1	Cutibacterium acnes subsp. acnes		NBRC 113869					GCF_020181495.1-RS_2024_11_18	Complete Genome	2021-09-30		1
+GCA_026967675.1	ASM2696767v1	Cutibacterium acnes subsp. acnes		CCSM0331					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-18		1
+GCF_026967675.1	ASM2696767v1	Cutibacterium acnes subsp. acnes		CCSM0331					GCF_026967675.1-RS_2024_05_13	Complete Genome	2022-12-18		1
+GCA_004136215.1	ASM413621v1	Cutibacterium acnes KPA171202		KPA171202					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-02-04		1
+GCF_004136215.1	ASM413621v1	Cutibacterium acnes KPA171202		KPA171202					GCF_004136215.1-RS_2024_07_26	Complete Genome	2019-02-04		1
+GCA_000008345.1	ASM834v1	Cutibacterium acnes KPA171202		KPA171202					Annotation submitted by Goettingen Genomics Laboratory	Complete Genome	2004-07-30		1
+GCF_000008345.1	ASM834v1	Cutibacterium acnes KPA171202		KPA171202					GCF_000008345.1-RS_2024_04_01	Complete Genome	2004-07-30		1
+GCA_002572815.2	ASM257281v2	Cutibacterium acnes subsp. defendens		11-79					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-11-01		2
+GCF_002572815.2	ASM257281v2	Cutibacterium acnes subsp. defendens		11-79					GCF_002572815.2-RS_2025_01_23	Complete Genome	2023-11-01		2
+GCA_000217615.1	ASM21761v1	Cutibacterium acnes 6609		6609					Annotation submitted by BAYGEN	Complete Genome	2011-06-08		1
+GCF_000217615.1	ASM21761v1	Cutibacterium acnes 6609		6609					GCF_000217615.1-RS_2024_03_27	Complete Genome	2011-06-08		1
+GCA_000240035.1	ASM24003v1	Cutibacterium acnes TypeIA2 P.acn17		P.acn17					Annotation submitted by BAYGEN	Complete Genome	2011-12-23		1
+GCF_000240035.1	ASM24003v1	Cutibacterium acnes TypeIA2 P.acn17		P.acn17					GCF_000240035.1-RS_2024_03_27	Complete Genome	2011-12-23		1
+GCA_000302515.1	ASM30251v1	Cutibacterium acnes C1		C1					Annotation submitted by Tokyo Medical and Dental University	Complete Genome	2012-10-03		1
+GCF_000302515.1	ASM30251v1	Cutibacterium acnes C1		C1					GCF_000302515.1-RS_2024_04_01	Complete Genome	2012-10-03		1
+GCA_000240055.1	ASM24005v1	Cutibacterium acnes TypeIA2 P.acn31		P.acn31					Annotation submitted by BAYGEN	Complete Genome	2011-12-23		1
+GCF_000240055.1	ASM24005v1	Cutibacterium acnes TypeIA2 P.acn31		P.acn31					GCF_000240055.1-RS_2024_03_20	Complete Genome	2011-12-23		1
+GCA_000025765.1	ASM2576v1	Cutibacterium acnes SK137		SK137					Annotation submitted by J. Craig Venter Institute	Complete Genome	2010-03-23		1
+GCF_000025765.1	ASM2576v1	Cutibacterium acnes SK137		SK137					GCF_000025765.1-RS_2024_03_30	Complete Genome	2010-03-23		1
+GCA_000213155.1	ASM21315v1	Cutibacterium acnes 266		266					Annotation submitted by Georg-August-University Goettingen	Complete Genome	2011-05-11		1
+GCF_000213155.1	ASM21315v1	Cutibacterium acnes 266		266					GCF_000213155.1-RS_2024_03_31	Complete Genome	2011-05-11		1
+GCA_000709495.1	ASM70949v1	Cutibacterium acnes hdn-1		hdn-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2014-06-17		1
+GCF_000709495.1	ASM70949v1	Cutibacterium acnes hdn-1		hdn-1					GCF_000709495.1-RS_2024_03_31	Complete Genome	2014-06-17		1
+GCA_000376705.1	ASM37670v1	Cutibacterium acnes HL096PA1		HL096PA1					Annotation submitted by UCLA David Geffen School of Medicine	Complete Genome	2013-04-22		2
+GCF_000376705.1	ASM37670v1	Cutibacterium acnes HL096PA1		HL096PA1					GCF_000376705.1-RS_2025_02_06	Complete Genome	2013-04-22		2
+GCA_000240015.1	ASM24001v1	Cutibacterium acnes TypeIA2 P.acn33		P.acn33					Annotation submitted by BAYGEN	Complete Genome	2011-12-23		1
+GCF_000240015.1	ASM24001v1	Cutibacterium acnes TypeIA2 P.acn33		P.acn33					GCF_000240015.1-RS_2024_03_27	Complete Genome	2011-12-23		1
+GCA_001469635.1	ASM146963v1	Cutibacterium acnes		PA_12_1_R1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2015-12-18		1
+GCF_001469635.1	ASM146963v1	Cutibacterium acnes		PA_12_1_R1					GCF_001469635.1-RS_2024_03_30	Chromosome	2015-12-18		1
+GCA_001469555.1	ASM146955v1	Cutibacterium acnes		PA_30_2_L1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2015-12-18		1
+GCF_001469555.1	ASM146955v1	Cutibacterium acnes		PA_30_2_L1					GCF_001469555.1-RS_2024_04_01	Chromosome	2015-12-18		1
+GCA_021496605.1	ASM2149660v1	Cutibacterium acnes		HKGB3						Chromosome	2022-01-18		1
+GCF_021496605.1	ASM2149660v1	Cutibacterium acnes		HKGB3					GCF_021496605.1-RS_2024_03_23	Chromosome	2022-01-18		1
+GCA_021496625.1	ASM2149662v1	Cutibacterium acnes		HKGB2						Chromosome	2022-01-18		1
+GCF_021496625.1	ASM2149662v1	Cutibacterium acnes		HKGB2					GCF_021496625.1-RS_2024_03_23	Chromosome	2022-01-18		1
+GCA_021496585.1	ASM2149658v1	Cutibacterium acnes		HKGB4						Chromosome	2022-01-18		1
+GCF_021496585.1	ASM2149658v1	Cutibacterium acnes		HKGB4					GCF_021496585.1-RS_2024_03_23	Chromosome	2022-01-18		1
+GCA_021496645.1	ASM2149664v1	Cutibacterium acnes		HKGB1						Chromosome	2022-01-18		1
+GCF_021496645.1	ASM2149664v1	Cutibacterium acnes		HKGB1					GCF_021496645.1-RS_2024_03_23	Chromosome	2022-01-18		1
+GCA_029851545.1	ASM2985154v1	Cutibacterium acnes		CBS-BPNBT19227					Annotation submitted by Canadian Blood Services	Complete Genome	2023-04-21		1
+GCA_029851565.1	ASM2985156v1	Cutibacterium acnes		CBS-BPNBT19223					Annotation submitted by Canadian Blood Services	Complete Genome	2023-04-21		1
+GCA_022846495.1	ASM2284649v1	Cutibacterium acnes		TP-CU411					Annotation submitted by Tokyo University of Pharmacy and Life Sciences	Complete Genome	2022-02-04		2
+GCA_001481615.1	ASM148161v1	Cutibacterium acnes		A1-14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2015-12-23		1
+GCF_001481615.1	ASM148161v1	Cutibacterium acnes		A1-14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2015-12-23		1

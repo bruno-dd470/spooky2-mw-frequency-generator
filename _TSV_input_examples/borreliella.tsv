@@ -1,0 +1,419 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000196215.1	ASM19621v1	Borreliella bavariensis PBi		PBi					Annotation submitted by Fritz Lipmann Institute (former Institute of Molecular Biotechnology, IMB)	Complete Genome	2004-08-30		3
+GCF_000196215.1	ASM19621v1	Borreliella bavariensis PBi		PBi					GCF_000196215.1-RS_2024_09_16	Complete Genome	2004-08-30		3
+GCA_001945665.1	ASM194566v1	Borreliella mayonii		MN14-1420					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-01-11		16
+GCF_001945665.1	ASM194566v1	Borreliella mayonii		MN14-1420					GCF_001945665.1-RS_2024_03_28	Complete Genome	2017-01-11		16
+GCA_000170955.2	ASM17095v2	Borreliella valaisiana VS116		VS116					Annotation submitted by J. Craig Venter Institute	Complete Genome	2009-03-04	ABCY02	12
+GCF_000170955.2	ASM17095v2	Borreliella valaisiana VS116		VS116					GCF_000170955.2-RS_2024_12_09	Complete Genome	2009-03-04	ABCY02	12
+GCA_030439285.2	ASM3043928v2	Borreliella turdi		Ya501					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		13
+GCF_030439285.2	ASM3043928v2	Borreliella turdi		Ya501					GCF_030439285.2-RS_2025_03_08	Complete Genome	2025-02-28		13
+GCA_030437705.2	ASM3043770v2	Borreliella lanei		CA-28-91					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		12
+GCF_030437705.2	ASM3043770v2	Borreliella lanei		CA-28-91					GCF_030437705.2-RS_2025_03_08	Complete Genome	2025-02-27		12
+GCA_030440365.2	ASM3044036v2	Borreliella lusitaniae		PotiB2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		9
+GCF_030440365.2	ASM3044036v2	Borreliella lusitaniae		PotiB2					GCF_030440365.2-RS_2025_03_06	Complete Genome	2025-02-27		9
+GCA_033969665.2	ASM3396966v2	Borreliella sinica		CMN3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-27		12
+GCF_033969665.2	ASM3396966v2	Borreliella sinica		CMN3					GCF_033969665.2-RS_2025_03_08	Complete Genome	2025-02-27		12
+GCA_030437945.2	ASM3043794v2	Borreliella kurtenbachii		25015					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		17
+GCF_030437945.2	ASM3043794v2	Borreliella kurtenbachii		25015					GCF_030437945.2-RS_2025_03_06	Complete Genome	2025-02-27		17
+GCA_026572315.1	ASM2657231v1	Borreliella garinii		JAASAAF1041						Complete Genome	2022-12-01		1
+GCF_026572315.1	ASM2657231v1	Borreliella garinii		JAASAAF1041					GCF_026572315.1-RS_2024_08_19	Complete Genome	2022-12-01		1
+GCA_000741005.1	ASM74100v1	Borreliella afzelii Tom3107		Tom3107					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2014-08-18		3
+GCF_000741005.1	ASM74100v1	Borreliella afzelii Tom3107		Tom3107					GCF_000741005.1-RS_2024_12_09	Complete Genome	2014-08-18		3
+GCA_030436185.1	ASM3043618v1	Borreliella yangtzensis		CW61					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCF_030436185.1	ASM3043618v1	Borreliella yangtzensis		CW61					GCF_030436185.1-RS_2024_07_13	Complete Genome	2023-07-12		4
+GCA_030436445.2	ASM3043644v2	Borreliella spielmanii		Pmew					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		16
+GCF_030436445.2	ASM3043644v2	Borreliella spielmanii		Pmew					GCF_030436445.2-RS_2025_03_06	Complete Genome	2025-02-27		16
+GCA_030439775.2	ASM3043977v2	Borreliella bissettiae		Pgeb					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		15
+GCF_030439775.2	ASM3043977v2	Borreliella bissettiae		Pgeb					GCF_030439775.2-RS_2025_03_06	Complete Genome	2025-02-14		15
+GCA_030439705.2	ASM3043970v2	Borreliella tanukii		TanegashimaAS9					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		13
+GCA_030438115.2	ASM3043811v2	Borreliella japonica		Miyazaki2E					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-27		16
+GCF_030438115.2	ASM3043811v2	Borreliella japonica		Miyazaki2E					GCF_030438115.2-RS_2025_03_08	Complete Genome	2025-02-27		16
+GCA_030445085.1	ASM3044508v1	Borreliella americana		SCW41					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCF_030445085.1	ASM3044508v1	Borreliella americana		SCW41					GCF_030445085.1-RS_2025_02_23	Complete Genome	2023-07-12		4
+GCA_030438475.2	ASM3043847v2	Borreliella californiensis		CA443					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		13
+GCF_030438475.2	ASM3043847v2	Borreliella californiensis		CA443					GCF_030438475.2-RS_2025_03_06	Complete Genome	2025-02-27		13
+GCA_030438365.2	ASM3043836v2	Borreliella finlandensis		Z11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-27		8
+GCF_030438365.2	ASM3043836v2	Borreliella finlandensis		Z11					GCF_030438365.2-RS_2025_03_08	Complete Genome	2025-02-27		8
+GCA_030440315.3	ASM3044031v3	Borreliella carolinensis		SCGT-18					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		18
+GCF_030440315.3	ASM3044031v3	Borreliella carolinensis		SCGT-18					GCF_030440315.3-RS_2025_03_08	Complete Genome	2025-02-27		18
+GCA_032595975.2	ASM3259597v2	Borreliella andersonii		MOD-5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-21		12
+GCF_032595975.2	ASM3259597v2	Borreliella andersonii		MOD-5					GCF_032595975.2-RS_2025_03_06	Complete Genome	2025-02-21		12
+GCA_003076595.1	ASM307659v1	Candidatus Borreliella tachyglossi		Bc-F10-1268					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2018-05-01		6
+GCF_003076595.1	ASM307659v1	Candidatus Borreliella tachyglossi		Bc-F10-1268					GCF_003076595.1-RS_2024_09_24	Chromosome	2018-05-01		6
+GCA_002151505.1	ASM215150v1	Borreliella burgdorferi		B31_NRZ			B31		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-05-19		13
+GCF_002151505.1	ASM215150v1	Borreliella burgdorferi		B31_NRZ			B31		GCF_002151505.1-RS_2024_04_22	Complete Genome	2017-05-19		13
+GCA_040790805.1	ASM4079080v1	Borreliella burgdorferi		B31					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		12
+GCF_040790805.1	ASM4079080v1	Borreliella burgdorferi		B31					GCF_040790805.1-RS_2024_07_22	Complete Genome	2024-07-22		12
+GCA_000008685.2	ASM868v2	Borreliella burgdorferi B31		B31					Annotation submitted by TIGR	Complete Genome	2011-11-09		22
+GCF_000008685.2	ASM868v2	Borreliella burgdorferi B31		B31					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2011-11-09		22
+GCA_003814405.1	ASM381440v1	Borreliella garinii		20047					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-11-23		11
+GCF_003814405.1	ASM381440v1	Borreliella garinii		20047					GCF_003814405.1-RS_2024_12_23	Complete Genome	2018-11-23		11
+GCA_001922545.1	ASM192254v1	Borreliella garinii		CIP 103362			20047		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-12-21		12
+GCF_001922545.1	ASM192254v1	Borreliella garinii		CIP 103362			20047		GCF_001922545.1-RS_2024_12_23	Complete Genome	2016-12-21		12
+GCA_040732965.1	ASM4073296v1	Borreliella garinii		CIP 103362						Complete Genome	2024-07-16		1
+GCF_040732965.1	ASM4073296v1	Borreliella garinii		CIP 103362					GCF_040732965.1-RS_2024_07_17	Complete Genome	2024-07-17		1
+GCA_040790705.1	ASM4079070v1	Borreliella garinii		CIP103362					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		10
+GCF_040790705.1	ASM4079070v1	Borreliella garinii		CIP103362					GCF_040790705.1-RS_2024_07_22	Complete Genome	2024-07-22		10
+GCA_003814425.1	ASM381442v1	Borreliella bavariensis PBi		PBi					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-11-23		12
+GCF_003814425.1	ASM381442v1	Borreliella bavariensis PBi		PBi					GCF_003814425.1-RS_2024_09_13	Complete Genome	2018-11-23		12
+GCA_000222305.1	ASM22230v1	Borreliella bissettiae DN127		DN127					Annotation submitted by University of Maryland School of Medicine - Institute for Genome Sciences	Complete Genome	2011-08-01		17
+GCF_000222305.1	ASM22230v1	Borreliella bissettiae DN127		DN127					GCF_000222305.1-RS_2025_01_15	Complete Genome	2011-08-01		17
+GCA_030436345.2	ASM3043634v2	Borreliella tanukii		HK501					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		15
+GCF_030436345.2	ASM3043634v2	Borreliella tanukii		HK501					GCF_030436345.2-RS_2025_03_08	Complete Genome	2025-02-27		15
+GCA_040790725.1	ASM4079072v1	Borreliella kurtenbachii		25015					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		15
+GCF_040790725.1	ASM4079072v1	Borreliella kurtenbachii		25015					GCF_040790725.1-RS_2024_07_22	Complete Genome	2024-07-22		15
+GCA_024662175.1	ASM2466217v1	Borreliella burgdorferi		B379					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-15		18
+GCF_024662175.1	ASM2466217v1	Borreliella burgdorferi		B379					GCF_024662175.1-RS_2024_03_30	Complete Genome	2022-08-15		18
+GCA_002151485.1	ASM215148v1	Borreliella burgdorferi		PAbe					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-05-19		11
+GCF_002151485.1	ASM215148v1	Borreliella burgdorferi		PAbe					GCF_002151485.1-RS_2025_02_16	Complete Genome	2017-05-19		11
+GCA_030439605.2	ASM3043960v2	Borreliella burgdorferi		Am293					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-21		16
+GCF_030439605.1	ASM3043960v2	Borreliella burgdorferi		Am293					GCF_030439605.2-RS_2025_03_06	Complete Genome	2025-02-21		16
+GCA_030439625.2	ASM3043962v2	Borreliella burgdorferi		NE_5267					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		15
+GCF_030439625.1	ASM3043962v2	Borreliella burgdorferi		NE_5267					GCF_030439625.2-RS_2025_03_06	Complete Genome	2025-02-21		15
+GCA_030445005.2	ASM3044500v2	Borreliella burgdorferi		NE_5261					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-14		14
+GCF_030445005.1	ASM3044500v2	Borreliella burgdorferi		NE_5261					GCF_030445005.2-RS_2025_03_06	Complete Genome	2025-02-14		14
+GCA_040819585.1	PFhe_I_PB_Ill_cons	Borreliella burgdorferi		PFhe_I					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-23		15
+GCF_040819585.1	PFhe_I_PB_Ill_cons	Borreliella burgdorferi		PFhe_I					GCF_040819585.1-RS_2024_07_24	Complete Genome	2024-07-24		15
+GCA_030445065.2	ASM3044506v2	Borreliella burgdorferi		Am315					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		21
+GCF_030445065.1	ASM3044506v2	Borreliella burgdorferi		Am315					GCF_030445065.2-RS_2025_03_08	Complete Genome	2025-02-21		21
+GCA_040790765.1	ASM4079076v1	Borreliella burgdorferi		Bb16-23-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		19
+GCF_040790765.1	ASM4079076v1	Borreliella burgdorferi		Bb16-23-2					GCF_040790765.1-RS_2024_07_22	Complete Genome	2024-07-22		19
+GCA_040790785.1	ASM4079078v1	Borreliella burgdorferi		Bb16-15-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		18
+GCF_040790785.1	ASM4079078v1	Borreliella burgdorferi		Bb16-15-2					GCF_040790785.1-RS_2024_07_22	Complete Genome	2024-07-22		18
+GCA_019134655.1	ASM1913465v1	Borreliella burgdorferi		B-17/2013					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-07-06		11
+GCF_019134655.1	ASM1913465v1	Borreliella burgdorferi		B-17/2013					GCF_019134655.1-RS_2024_07_28	Complete Genome	2021-07-06		11
+GCA_002151465.1	ASM215146v1	Borreliella burgdorferi		PAli					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-05-19		12
+GCF_002151465.1	ASM215146v1	Borreliella burgdorferi		PAli					GCF_002151465.1-RS_2025_03_05	Complete Genome	2017-05-19		12
+GCA_024662195.1	ASM2466219v1	Borreliella burgdorferi		B31-5A4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-15		21
+GCF_024662195.1	ASM2466219v1	Borreliella burgdorferi		B31-5A4					GCF_024662195.1-RS_2024_04_04	Complete Genome	2022-08-15		21
+GCA_040790735.1	ASM4079073v1	Borreliella burgdorferi		Bb16-183					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		18
+GCF_040790735.1	ASM4079073v1	Borreliella burgdorferi		Bb16-183					GCF_040790735.1-RS_2024_07_22	Complete Genome	2024-07-22		18
+GCA_040790715.1	ASM4079071v1	Borreliella burgdorferi		GMT-0122					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		14
+GCF_040790715.1	ASM4079071v1	Borreliella burgdorferi		GMT-0122					GCF_040790715.1-RS_2024_07_21	Complete Genome	2024-07-22		14
+GCA_003367295.1	ASM336729v1	Borreliella burgdorferi		MM1					Annotation submitted by Institute for Systems Biology	Complete Genome	2018-08-08		16
+GCF_003367295.1	ASM336729v1	Borreliella burgdorferi		MM1					GCF_003367295.1-RS_2024_03_30	Complete Genome	2018-08-08		16
+GCA_030440345.2	ASM3044034v2	Borreliella burgdorferi		Sh-2-82					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		21
+GCF_030440345.1	ASM3044034v2	Borreliella burgdorferi		Sh-2-82					GCF_030440345.2-RS_2025_03_06	Complete Genome	2025-02-27		21
+GCA_040790775.1	ASM4079077v1	Borreliella burgdorferi		P1286					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		17
+GCF_040790775.1	ASM4079077v1	Borreliella burgdorferi		P1286					GCF_040790775.1-RS_2024_07_22	Complete Genome	2024-07-22		17
+GCA_019464575.1	ASM1946457v1	Borreliella burgdorferi		B500					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-08-09		19
+GCF_019464575.1	ASM1946457v1	Borreliella burgdorferi		B500					GCF_019464575.1-RS_2024_09_12	Complete Genome	2021-08-09		19
+GCA_024662155.1	ASM2466215v1	Borreliella burgdorferi		B408					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-08-15		18
+GCF_024662155.1	ASM2466215v1	Borreliella burgdorferi		B408					GCF_024662155.1-RS_2024_03_29	Complete Genome	2022-08-15		18
+GCA_040790745.1	ASM4079074v1	Borreliella burgdorferi		Bb16-150					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		18
+GCF_040790745.1	ASM4079074v1	Borreliella burgdorferi		Bb16-150					GCF_040790745.1-RS_2024_07_22	Complete Genome	2024-07-22		18
+GCA_040790755.1	ASM4079075v1	Borreliella burgdorferi		Bb16-134					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		16
+GCF_040790755.1	ASM4079075v1	Borreliella burgdorferi		Bb16-134					GCF_040790755.1-RS_2024_07_21	Complete Genome	2024-07-22		16
+GCA_040790795.1	ASM4079079v1	Borreliella burgdorferi 297		297					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		16
+GCF_040790795.1	ASM4079079v1	Borreliella burgdorferi 297		297					GCF_040790795.1-RS_2024_07_22	Complete Genome	2024-07-22		16
+GCA_000166655.2	ASM16665v1	Borreliella burgdorferi JD1		JD1					Annotation submitted by University of Maryland School of Medicine - Institute for Genome Sciences	Complete Genome	2010-11-16		21
+GCF_000166655.1	ASM16665v1	Borreliella burgdorferi JD1		JD1					GCF_000166655.1-RS_2024_03_27	Complete Genome	2010-11-16		21
+GCA_000021405.1	ASM2140v1	Borreliella burgdorferi ZS7		ZS7					Annotation submitted by J. Craig Venter Institute	Complete Genome	2008-12-17		15
+GCF_000021405.1	ASM2140v1	Borreliella burgdorferi ZS7		ZS7					GCF_000021405.1-RS_2024_03_20	Complete Genome	2008-12-17		15
+GCA_000166635.2	ASM16663v1	Borreliella burgdorferi N40		N40					Annotation submitted by University of Maryland School of Medicine - Institute for Genome Sciences	Complete Genome	2010-11-16		17
+GCF_000166635.1	ASM16663v1	Borreliella burgdorferi N40		N40					GCF_000166635.1-RS_2024_03_27	Complete Genome	2010-11-16		17
+GCA_026643455.2	ASM2664345v2	Borreliella garinii		PBes					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-18		12
+GCF_026643455.2	ASM2664345v2	Borreliella garinii		PBes					GCF_026643455.2-RS_2024_04_24	Complete Genome	2024-04-18		12
+GCA_026642275.1	ASM2664227v1	Borreliella garinii		HT59						Complete Genome	2022-12-05		1
+GCF_026642275.1	ASM2664227v1	Borreliella garinii		HT59					GCF_026642275.1-RS_2024_09_03	Complete Genome	2022-12-05		1
+GCA_026572355.1	ASM2657235v1	Borreliella garinii		JAASAAF1012						Complete Genome	2022-12-01		1
+GCF_026572355.1	ASM2657235v1	Borreliella garinii		JAASAAF1012					GCF_026572355.1-RS_2024_09_03	Complete Genome	2022-12-01		1
+GCA_026642355.1	ASM2664235v1	Borreliella garinii		NT31						Complete Genome	2022-12-05		1
+GCF_026642355.1	ASM2664235v1	Borreliella garinii		NT31					GCF_026642355.1-RS_2024_09_03	Complete Genome	2022-12-05		1
+GCA_026642335.1	ASM2664233v1	Borreliella garinii		Konnai20_clone1						Complete Genome	2022-12-05		1
+GCF_026642335.1	ASM2664233v1	Borreliella garinii		Konnai20_clone1					GCF_026642335.1-RS_2024_09_03	Complete Genome	2022-12-05		1
+GCA_026642675.1	ASM2664267v1	Borreliella garinii		U03						Complete Genome	2022-12-05		1
+GCF_026642675.1	ASM2664267v1	Borreliella garinii		U03					GCF_026642675.1-RS_2024_09_03	Complete Genome	2022-12-05		1
+GCA_018141305.1	ASM1814130v1	Borreliella afzelii		S13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-27		1
+GCF_018141305.1	ASM1814130v1	Borreliella afzelii		S13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-27		1
+GCA_040790685.1	ASM4079068v1	Borreliella afzelii		BO23					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-07-21		13
+GCF_040790685.1	ASM4079068v1	Borreliella afzelii		BO23					GCF_040790685.1-RS_2024_09_06	Complete Genome	2024-09-06		13
+GCA_000239475.1	ASM23947v1	Borreliella garinii BgVir		BgVir					Annotation submitted by Institute of Chemical Biology and Fundamental Medicine SB RAS	Complete Genome	2011-12-22		3
+GCF_000239475.1	ASM23947v1	Borreliella garinii BgVir		BgVir					GCF_000239475.1-RS_2025_02_06	Complete Genome	2011-12-22		3
+GCA_000962775.1	ASM96277v1	Borreliella afzelii K78		K78					Annotation submitted by BOVAC	Complete Genome	2015-03-25		14
+GCF_000962775.1	ASM96277v1	Borreliella afzelii K78		K78					GCF_000962775.1-RS_2024_09_06	Complete Genome	2015-03-25		14
+GCA_000300045.1	ASM30004v1	Borreliella garinii NMJW1		NMJW1					Annotation submitted by State Key Laboratory of Pathogen and Biosecurity	Complete Genome	2012-09-28		1
+GCF_000300045.1	ASM30004v1	Borreliella garinii NMJW1		NMJW1					GCF_000300045.1-RS_2024_12_11	Complete Genome	2012-09-28		1
+GCA_000691545.1	ASM69154v1	Borreliella garinii SZ		SZ					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2014-05-15		1
+GCF_000691545.1	ASM69154v1	Borreliella garinii SZ		SZ					GCF_000691545.1-RS_2025_01_12	Complete Genome	2014-05-15		1
+GCA_026643515.1	ASM2664351v1	Borreliella garinii PBr		PBr						Complete Genome	2022-12-05		1
+GCF_026643515.1	ASM2664351v1	Borreliella garinii PBr		PBr					GCF_026643515.1-RS_2024_09_03	Complete Genome	2022-12-05		1
+GCA_018831585.1	ASM1883158v1	Borreliella bavariensis		NT24						Complete Genome	2021-06-10		19
+GCF_018831585.1	ASM1883158v1	Borreliella bavariensis		NT24					GCF_018831585.1-RS_2024_03_31	Complete Genome	2021-06-10		19
+GCA_014525805.2	ASM1452580v2	Borreliella bavariensis		PBaeII					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-02-01		12
+GCF_014525805.2	ASM1452580v2	Borreliella bavariensis		PBaeII					GCF_014525805.2-RS_2025_02_01	Complete Genome	2024-02-01		12
+GCA_030436165.1	ASM3043616v1	Borreliella yangtzensis		CW62					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCF_030436165.1	ASM3043616v1	Borreliella yangtzensis		CW62					GCF_030436165.1-RS_2025_03_09	Complete Genome	2023-07-12		4
+GCA_030436205.1	ASM3043620v1	Borreliella yangtzensis		Miyako4E3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCF_030436205.1	ASM3043620v1	Borreliella yangtzensis		Miyako4E3					GCF_030436205.1-RS_2025_03_09	Complete Genome	2023-07-12		4
+GCA_001936295.1	ASM193629v1	Borreliella mayonii		MN14-1539					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-01-05		15
+GCF_001936295.1	ASM193629v1	Borreliella mayonii		MN14-1539					GCF_001936295.1-RS_2024_03_28	Complete Genome	2017-01-05		15
+GCA_036352115.1	ASM3635211v1	Borreliella valaisiana		100B40					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-02-04		11
+GCF_036352115.1	ASM3635211v1	Borreliella valaisiana		100B40					GCF_036352115.1-RS_2025_02_03	Complete Genome	2024-02-04		11
+GCA_030708355.1	ASM3070835v1	Borreliella valaisiana		89B13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-08-10		11
+GCF_030708355.1	ASM3070835v1	Borreliella valaisiana		89B13					GCF_030708355.1-RS_2024_08_10	Complete Genome	2023-08-10		11
+GCA_000739475.1	ASM73947v1	Borreliella valaisiana Tom4006		Tom4006					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2014-08-14		3
+GCF_000739475.1	ASM73947v1	Borreliella valaisiana Tom4006		Tom4006					GCF_000739475.1-RS_2025_02_03	Complete Genome	2014-08-14		3
+GCA_030439725.2	ASM3043972v2	Borreliella tanukii		Koshiki4E					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		14
+GCF_030439725.2	ASM3043972v2	Borreliella tanukii		Koshiki4E					GCF_030439725.2-RS_2025_03_08	Complete Genome	2025-02-27		14
+GCA_030439745.1	ASM3043974v1	Borreliella tanukii		TanegashimaAS13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCF_030439745.1	ASM3043974v1	Borreliella tanukii		TanegashimaAS13					GCF_030439745.1-RS_2025_03_02	Complete Genome	2023-07-12		4
+GCA_030439295.2	ASM3043929v2	Borreliella turdi		047-3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		14
+GCF_030439295.2	ASM3043929v2	Borreliella turdi		047-3					GCF_030439295.2-RS_2025_03_08	Complete Genome	2025-02-28		14
+GCA_032595955.2	ASM3259595v2	Borreliella lusitaniae		PotiB3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-27		9
+GCF_032595955.2	ASM3259595v2	Borreliella lusitaniae		PotiB3					GCF_032595955.2-RS_2025_03_08	Complete Genome	2025-02-27		9
+GCA_032595895.2	ASM3259589v2	Borreliella lusitaniae		PoHL-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		7
+GCF_032595895.2	ASM3259589v2	Borreliella lusitaniae		PoHL-1					GCF_032595895.2-RS_2025_03_06	Complete Genome	2025-02-27		7
+GCA_030438275.2	ASM3043827v2	Borreliella japonica		H014					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		18
+GCF_030438275.2	ASM3043827v2	Borreliella japonica		H014					GCF_030438275.2-RS_2025_03_06	Complete Genome	2025-02-27		18
+GCA_032595855.2	ASM3259585v2	Borreliella carolinensis		MI-3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-27		14
+GCF_032595855.2	ASM3259585v2	Borreliella carolinensis		MI-3					GCF_032595855.2-RS_2025_03_08	Complete Genome	2025-02-27		14
+GCA_032595755.2	ASM3259575v2	Borreliella burgdorferi		Z9					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-12		11
+GCF_032595755.1	ASM3259575v2	Borreliella burgdorferi		Z9					GCF_032595755.2-RS_2025_03_06	Chromosome	2025-02-27		11
+GCA_035341875.1	ASM3534187v1	Borreliella garinii		17-63N1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2024-01-09		9
+GCF_035341875.1	ASM3534187v1	Borreliella garinii		17-63N1					GCF_035341875.1-RS_2025_01_11	Chromosome	2024-01-09		9
+GCA_032606795.1	ASM3260679v1	Borreliella garinii		NG-Z6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-13		9
+GCF_032606795.1	ASM3260679v1	Borreliella garinii		NG-Z6					GCF_032606795.1-RS_2025_01_23	Chromosome	2023-10-13		9
+GCA_032607615.1	ASM3260761v1	Borreliella garinii		FNG-1Z1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-13		8
+GCF_032607615.1	ASM3260761v1	Borreliella garinii		FNG-1Z1					GCF_032607615.1-RS_2024_11_06	Chromosome	2023-10-13		8
+GCA_032609235.1	ASM3260923v1	Borreliella garinii		17-56Z1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-13		8
+GCF_032609235.1	ASM3260923v1	Borreliella garinii		17-56Z1					GCF_032609235.1-RS_2024_11_06	Chromosome	2023-10-13		8
+GCA_032605755.1	ASM3260575v1	Borreliella garinii		FNG-1Z4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-13		7
+GCF_032605755.1	ASM3260575v1	Borreliella garinii		FNG-1Z4					GCF_032605755.1-RS_2024_11_19	Chromosome	2023-10-13		7
+GCA_032610675.1	ASM3261067v1	Borreliella garinii		17-29Z1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-13		8
+GCF_032610675.1	ASM3261067v1	Borreliella garinii		17-29Z1					GCF_032610675.1-RS_2025_01_06	Chromosome	2023-10-13		8
+GCA_032604805.1	ASM3260480v1	Borreliella garinii		17-54Z3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-13		8
+GCF_032604805.1	ASM3260480v1	Borreliella garinii		17-54Z3					GCF_032604805.1-RS_2024_11_06	Chromosome	2023-10-13		8
+GCA_032608435.1	ASM3260843v1	Borreliella garinii		17-59N1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-13		8
+GCF_032608435.1	ASM3260843v1	Borreliella garinii		17-59N1					GCF_032608435.1-RS_2024_11_06	Chromosome	2023-10-13		8
+GCA_032610035.1	ASM3261003v1	Borreliella garinii		17-58N4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-13		8
+GCF_032610035.1	ASM3261003v1	Borreliella garinii		17-58N4					GCF_032610035.1-RS_2024_10_25	Chromosome	2023-10-13		8
+GCA_032603535.1	ASM3260353v1	Borreliella garinii		FNG-2Z14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-13		7
+GCF_032603535.1	ASM3260353v1	Borreliella garinii		FNG-2Z14					GCF_032603535.1-RS_2024_11_06	Chromosome	2023-10-13		7
+GCA_041014875.1	ASM4101487v1	Borreliella afzelii PKo		PKo						Chromosome	2024-07-15		1
+GCF_041014875.1	ASM4101487v1	Borreliella afzelii PKo		PKo					GCF_041014875.1-RS_2024_08_03	Chromosome	2024-08-03		1
+GCA_001900865.1	ASM190086v1	Borreliella afzelii		BO23					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2016-12-09		32
+GCF_001900865.1	ASM190086v1	Borreliella afzelii		BO23					GCF_001900865.1-RS_2024_09_06	Chromosome	2016-12-09		32
+GCA_000165595.2	ASM16559v2	Borreliella afzelii PKo		PKo					Annotation submitted by Fritz Lipmann Institute (former Institute of Molecular Biotechnology, IMB)	Chromosome	2006-07-31		12
+GCF_000165595.2	ASM16559v2	Borreliella afzelii PKo		PKo					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2006-07-31		12
+GCA_000808095.1	ASM80809v1	Borreliella chilensis		VA1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2014-12-29		3
+GCA_030445025.1	ASM3044502v1	Borreliella burgdorferi		NE_5248					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCA_030444985.1	ASM3044498v1	Borreliella burgdorferi		Am388					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCA_032595375.1	ASM3259537v1	Borreliella burgdorferi		Fr93					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		4
+GCA_040268345.1	ASM4026834v1	Borreliella burgdorferi		MBC076						Complete Genome	2024-06-24		1
+GCA_002442595.2	ASM244259v2	Borreliella burgdorferi		B331					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-20		19
+GCF_002442595.2	ASM244259v2	Borreliella burgdorferi		B331					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-20		19
+GCA_030439665.1	ASM3043966v1	Borreliella burgdorferi		80a					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCA_038801875.1	ASM3880187v1	Borreliella burgdorferi 297		297					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-04-30		2
+GCA_000444465.1	ASM44446v1	Borreliella burgdorferi CA382		CA382					Annotation submitted by University of California Irvine	Complete Genome	2013-08-06		1
+GCF_000444465.1	ASM44446v1	Borreliella burgdorferi CA382		CA382					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-08-06		1
+GCA_026643475.1	ASM2664347v1	Borreliella garinii		Phei						Complete Genome	2022-12-05		1
+GCF_026643475.1	ASM2664347v1	Borreliella garinii		Phei					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572015.1	ASM2657201v1	Borreliella garinii		GEHERAF2403						Complete Genome	2022-12-01		1
+GCF_026572015.1	ASM2657201v1	Borreliella garinii		GEHERAF2403					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026642595.1	ASM2664259v1	Borreliella garinii		Ekb712						Complete Genome	2022-12-05		1
+GCF_026642595.1	ASM2664259v1	Borreliella garinii		Ekb712					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642495.1	ASM2664249v1	Borreliella garinii		20047						Complete Genome	2022-12-05		1
+GCF_026642495.1	ASM2664249v1	Borreliella garinii		20047					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642455.1	ASM2664245v1	Borreliella garinii		Tms1192						Complete Genome	2022-12-05		1
+GCF_026642455.1	ASM2664245v1	Borreliella garinii		Tms1192					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572275.1	ASM2657227v1	Borreliella garinii		JAASAAM1060						Complete Genome	2022-12-01		1
+GCF_026572275.1	ASM2657227v1	Borreliella garinii		JAASAAM1060					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026642315.1	ASM2664231v1	Borreliella garinii		Tms1189						Complete Genome	2022-12-05		1
+GCF_026642315.1	ASM2664231v1	Borreliella garinii		Tms1189					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642575.1	ASM2664257v1	Borreliella garinii		Ekb704						Complete Genome	2022-12-05		1
+GCF_026642575.1	ASM2664257v1	Borreliella garinii		Ekb704					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642475.1	ASM2664247v1	Borreliella garinii		Tms1218						Complete Genome	2022-12-05		1
+GCF_026642475.1	ASM2664247v1	Borreliella garinii		Tms1218					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572295.1	ASM2657229v1	Borreliella garinii		JAASAAM1058						Complete Genome	2022-12-01		1
+GCF_026572295.1	ASM2657229v1	Borreliella garinii		JAASAAM1058					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026642635.1	ASM2664263v1	Borreliella garinii		Tms1188						Complete Genome	2022-12-05		1
+GCF_026642635.1	ASM2664263v1	Borreliella garinii		Tms1188					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642615.1	ASM2664261v1	Borreliella garinii		Tms1187						Complete Genome	2022-12-05		1
+GCF_026642615.1	ASM2664261v1	Borreliella garinii		Tms1187					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572095.1	ASM2657209v1	Borreliella garinii		GESTAN298						Complete Genome	2022-12-01		1
+GCF_026572095.1	ASM2657209v1	Borreliella garinii		GESTAN298					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026642375.1	ASM2664237v1	Borreliella garinii		J21						Complete Genome	2022-12-05		1
+GCF_026642375.1	ASM2664237v1	Borreliella garinii		J21					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642395.1	ASM2664239v1	Borreliella garinii		Tms1190						Complete Genome	2022-12-05		1
+GCF_026642395.1	ASM2664239v1	Borreliella garinii		Tms1190					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572075.1	ASM2657207v1	Borreliella garinii		GESTAN302						Complete Genome	2022-12-01		1
+GCF_026572075.1	ASM2657207v1	Borreliella garinii		GESTAN302					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572175.1	ASM2657217v1	Borreliella garinii		JAASAAM1103						Complete Genome	2022-12-01		1
+GCF_026572175.1	ASM2657217v1	Borreliella garinii		JAASAAM1103					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572215.1	ASM2657221v1	Borreliella garinii		JAASAAM1087						Complete Genome	2022-12-01		1
+GCF_026572215.1	ASM2657221v1	Borreliella garinii		JAASAAM1087					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572335.1	ASM2657233v1	Borreliella garinii		JAASAAF1040						Complete Genome	2022-12-01		1
+GCF_026572335.1	ASM2657233v1	Borreliella garinii		JAASAAF1040					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026642555.1	ASM2664255v1	Borreliella garinii		PNov						Complete Genome	2022-12-05		1
+GCF_026642555.1	ASM2664255v1	Borreliella garinii		PNov					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572135.1	ASM2657213v1	Borreliella garinii		GEOBEN020						Complete Genome	2022-12-01		1
+GCF_026572135.1	ASM2657213v1	Borreliella garinii		GEOBEN020					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572115.1	ASM2657211v1	Borreliella garinii		GEHERN151						Complete Genome	2022-12-01		1
+GCF_026572115.1	ASM2657211v1	Borreliella garinii		GEHERN151					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026642795.1	ASM2664279v1	Borreliella garinii		PUl						Complete Genome	2022-12-05		1
+GCF_026642795.1	ASM2664279v1	Borreliella garinii		PUl					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642535.1	ASM2664253v1	Borreliella garinii		PMa						Complete Genome	2022-12-05		1
+GCF_026642535.1	ASM2664253v1	Borreliella garinii		PMa					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572035.1	ASM2657203v1	Borreliella garinii		GESTAAF2296						Complete Genome	2022-12-01		1
+GCF_026572035.1	ASM2657203v1	Borreliella garinii		GESTAAF2296					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026643295.1	ASM2664329v1	Borreliella garinii		PLi						Complete Genome	2022-12-05		1
+GCF_026643295.1	ASM2664329v1	Borreliella garinii		PLi					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572255.1	ASM2657225v1	Borreliella garinii		JAASAAM1063						Complete Genome	2022-12-01		1
+GCF_026572255.1	ASM2657225v1	Borreliella garinii		JAASAAM1063					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572055.1	ASM2657205v1	Borreliella garinii		GESTAAF1947						Complete Genome	2022-12-01		1
+GCF_026572055.1	ASM2657205v1	Borreliella garinii		GESTAAF1947					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026643175.1	ASM2664317v1	Borreliella garinii		PMit						Complete Genome	2022-12-05		1
+GCF_026643175.1	ASM2664317v1	Borreliella garinii		PMit					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572235.1	ASM2657223v1	Borreliella garinii		JAASAAM1086						Complete Genome	2022-12-01		1
+GCF_026572235.1	ASM2657223v1	Borreliella garinii		JAASAAM1086					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026642515.1	ASM2664251v1	Borreliella garinii		Malouvrh						Complete Genome	2022-12-05		1
+GCF_026642515.1	ASM2664251v1	Borreliella garinii		Malouvrh					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026643375.1	ASM2664337v1	Borreliella garinii		PKi						Complete Genome	2022-12-05		1
+GCF_026643375.1	ASM2664337v1	Borreliella garinii		PKi					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642415.1	ASM2664241v1	Borreliella garinii		Ekb701						Complete Genome	2022-12-05		1
+GCF_026642415.1	ASM2664241v1	Borreliella garinii		Ekb701					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642435.1	ASM2664243v1	Borreliella garinii		Ekb706						Complete Genome	2022-12-05		1
+GCF_026642435.1	ASM2664243v1	Borreliella garinii		Ekb706					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642955.1	ASM2664295v1	Borreliella garinii		PSoR						Complete Genome	2022-12-05		1
+GCF_026642955.1	ASM2664295v1	Borreliella garinii		PSoR					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642855.1	ASM2664285v1	Borreliella garinii		PStg						Complete Genome	2022-12-05		1
+GCF_026642855.1	ASM2664285v1	Borreliella garinii		PStg					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026643395.1	ASM2664339v1	Borreliella garinii		PHez						Complete Genome	2022-12-05		1
+GCF_026643395.1	ASM2664339v1	Borreliella garinii		PHez					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642655.1	ASM2664265v1	Borreliella garinii		U04						Complete Genome	2022-12-05		1
+GCF_026642655.1	ASM2664265v1	Borreliella garinii		U04					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026643415.1	ASM2664341v1	Borreliella garinii		PHc						Complete Genome	2022-12-05		1
+GCF_026643415.1	ASM2664341v1	Borreliella garinii		PHc					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026643035.1	ASM2664303v1	Borreliella garinii		POhm						Complete Genome	2022-12-05		1
+GCF_026643035.1	ASM2664303v1	Borreliella garinii		POhm					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026642295.1	ASM2664229v1	Borreliella garinii		PKie						Complete Genome	2022-12-05		1
+GCF_026642295.1	ASM2664229v1	Borreliella garinii		PKie					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572195.1	ASM2657219v1	Borreliella garinii		JAASAAM1097						Complete Genome	2022-12-01		1
+GCF_026572195.1	ASM2657219v1	Borreliella garinii		JAASAAM1097					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026643495.1	ASM2664349v1	Borreliella garinii		Mek						Complete Genome	2022-12-05		1
+GCF_026643495.1	ASM2664349v1	Borreliella garinii		Mek					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026643355.1	ASM2664335v1	Borreliella garinii		PLa						Complete Genome	2022-12-05		1
+GCF_026643355.1	ASM2664335v1	Borreliella garinii		PLa					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026572155.1	ASM2657215v1	Borreliella garinii		E-Burg-606-2019						Complete Genome	2022-12-01		1
+GCF_026572155.1	ASM2657215v1	Borreliella garinii		E-Burg-606-2019					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571835.1	ASM2657183v1	Borreliella afzelii		JANAGAF1173						Complete Genome	2022-12-01		1
+GCF_026571835.1	ASM2657183v1	Borreliella afzelii		JANAGAF1173					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571795.1	ASM2657179v1	Borreliella afzelii		JANAGAF1229						Complete Genome	2022-12-01		1
+GCF_026571795.1	ASM2657179v1	Borreliella afzelii		JANAGAF1229					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571995.1	ASM2657199v1	Borreliella afzelii		JAASAAF1010						Complete Genome	2022-12-01		1
+GCF_026571995.1	ASM2657199v1	Borreliella afzelii		JAASAAF1010					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571955.1	ASM2657195v1	Borreliella afzelii		JAASAAM1092						Complete Genome	2022-12-01		1
+GCF_026571955.1	ASM2657195v1	Borreliella afzelii		JAASAAM1092					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572875.1	ASM2657287v1	Borreliella afzelii		GESTAF1951						Complete Genome	2022-12-01		1
+GCF_026572875.1	ASM2657287v1	Borreliella afzelii		GESTAF1951					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572895.1	ASM2657289v1	Borreliella afzelii		GESTAN171						Complete Genome	2022-12-01		1
+GCF_026572895.1	ASM2657289v1	Borreliella afzelii		GESTAN171					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571775.1	ASM2657177v1	Borreliella afzelii		JANAGAF1248						Complete Genome	2022-12-01		1
+GCF_026571775.1	ASM2657177v1	Borreliella afzelii		JANAGAF1248					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571635.1	ASM2657163v1	Borreliella afzelii		JANAGAM1370						Complete Genome	2022-12-01		1
+GCF_026571635.1	ASM2657163v1	Borreliella afzelii		JANAGAM1370					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571715.1	ASM2657171v1	Borreliella afzelii		JANAGAM1316						Complete Genome	2022-12-01		1
+GCF_026571715.1	ASM2657171v1	Borreliella afzelii		JANAGAM1316					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571655.1	ASM2657165v1	Borreliella afzelii		JANAGAM1340						Complete Genome	2022-12-01		1
+GCF_026571655.1	ASM2657165v1	Borreliella afzelii		JANAGAM1340					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026643535.1	ASM2664353v1	Borreliella afzelii		PBabu						Complete Genome	2022-12-05		1
+GCF_026643535.1	ASM2664353v1	Borreliella afzelii		PBabu					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026644475.1	ASM2664447v1	Borreliella afzelii		PObf						Complete Genome	2022-12-05		1
+GCF_026644475.1	ASM2664447v1	Borreliella afzelii		PObf					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026571755.1	ASM2657175v1	Borreliella afzelii		JANAGAF1250						Complete Genome	2022-12-01		1
+GCF_026571755.1	ASM2657175v1	Borreliella afzelii		JANAGAF1250					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571875.1	ASM2657187v1	Borreliella afzelii		JANAGAF1163						Complete Genome	2022-12-01		1
+GCF_026571875.1	ASM2657187v1	Borreliella afzelii		JANAGAF1163					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571915.1	ASM2657191v1	Borreliella afzelii		JANAGAF1137						Complete Genome	2022-12-01		1
+GCF_026571915.1	ASM2657191v1	Borreliella afzelii		JANAGAF1137					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572915.1	ASM2657291v1	Borreliella afzelii		JANAGAF1392						Complete Genome	2022-12-01		1
+GCF_026572915.1	ASM2657291v1	Borreliella afzelii		JANAGAF1392					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571895.1	ASM2657189v1	Borreliella afzelii		JANAGAF1156						Complete Genome	2022-12-01		1
+GCF_026571895.1	ASM2657189v1	Borreliella afzelii		JANAGAF1156					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026571675.1	ASM2657167v1	Borreliella afzelii		JANAGAM1334						Complete Genome	2022-12-01		1
+GCF_026571675.1	ASM2657167v1	Borreliella afzelii		JANAGAM1334					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026644785.1	ASM2664478v1	Borreliella afzelii		PWat						Complete Genome	2022-12-05		1
+GCF_026644785.1	ASM2664478v1	Borreliella afzelii		PWat					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026571695.1	ASM2657169v1	Borreliella afzelii		JANAGAM1325						Complete Genome	2022-12-01		1
+GCF_026571695.1	ASM2657169v1	Borreliella afzelii		JANAGAM1325					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026644375.1	ASM2664437v1	Borreliella afzelii		PMel						Complete Genome	2022-12-05		1
+GCF_026644375.1	ASM2664437v1	Borreliella afzelii		PMel					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026643595.1	ASM2664359v1	Borreliella afzelii		PHam						Complete Genome	2022-12-05		1
+GCF_026643595.1	ASM2664359v1	Borreliella afzelii		PHam					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026644635.1	ASM2664463v1	Borreliella afzelii		PSto						Complete Genome	2022-12-05		1
+GCF_026644635.1	ASM2664463v1	Borreliella afzelii		PSto					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026643555.1	ASM2664355v1	Borreliella afzelii		PBec						Complete Genome	2022-12-05		1
+GCF_026643555.1	ASM2664355v1	Borreliella afzelii		PBec					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026643575.1	ASM2664357v1	Borreliella afzelii		PFes						Complete Genome	2022-12-05		1
+GCF_026643575.1	ASM2664357v1	Borreliella afzelii		PFes					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026571935.1	ASM2657193v1	Borreliella afzelii		JAASAAM1104						Complete Genome	2022-12-01		1
+GCF_026571935.1	ASM2657193v1	Borreliella afzelii		JAASAAM1104					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026644225.1	ASM2664422v1	Borreliella afzelii		PKr						Complete Genome	2022-12-05		1
+GCA_026571815.1	ASM2657181v1	Borreliella afzelii		JANAGAF1182						Complete Genome	2022-12-01		1
+GCF_026571815.1	ASM2657181v1	Borreliella afzelii		JANAGAF1182					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026644015.1	ASM2664401v1	Borreliella afzelii		PKL						Complete Genome	2022-12-05		1
+GCF_026644015.1	ASM2664401v1	Borreliella afzelii		PKL					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-05		1
+GCA_026571975.1	ASM2657197v1	Borreliella afzelii		JAASAAF1039						Complete Genome	2022-12-01		1
+GCA_026643615.1	ASM2664361v1	Borreliella afzelii		PJe						Complete Genome	2022-12-05		1
+GCA_000222835.1	ASM22283v1	Borreliella afzelii PKo		PKo					Annotation submitted by University of Maryland School of Medicine - Institute For Genome Sciences	Complete Genome	2011-08-05		18
+GCF_000222835.1	ASM22283v1	Borreliella afzelii PKo		PKo					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2011-08-05		18
+GCA_000304735.1	ASM30473v1	Borreliella afzelii HLJ01		HLJ01					Annotation submitted by Beijing Institute of Microbiology and Epidemiology	Complete Genome	2012-10-10		1
+GCF_000304735.1	ASM30473v1	Borreliella afzelii HLJ01		HLJ01					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2012-10-10		1
+GCA_026572815.1	ASM2657281v1	Borreliella bavariensis		JAASAAF1029						Complete Genome	2022-12-01		1
+GCF_026572815.1	ASM2657281v1	Borreliella bavariensis		JAASAAF1029					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572375.1	ASM2657237v1	Borreliella bavariensis		JANAGAM1369						Complete Genome	2022-12-01		1
+GCF_026572375.1	ASM2657237v1	Borreliella bavariensis		JANAGAM1369					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572675.1	ASM2657267v1	Borreliella bavariensis		JAASAAM1101						Complete Genome	2022-12-01		1
+GCF_026572675.1	ASM2657267v1	Borreliella bavariensis		JAASAAM1101					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572475.1	ASM2657247v1	Borreliella bavariensis		JANAGAM1305						Complete Genome	2022-12-01		1
+GCF_026572475.1	ASM2657247v1	Borreliella bavariensis		JANAGAM1305					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572835.1	ASM2657283v1	Borreliella bavariensis		JAASAAF1016						Complete Genome	2022-12-01		1
+GCF_026572835.1	ASM2657283v1	Borreliella bavariensis		JAASAAF1016					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572795.1	ASM2657279v1	Borreliella bavariensis		JAASAAM1091						Complete Genome	2022-12-01		1
+GCF_026572795.1	ASM2657279v1	Borreliella bavariensis		JAASAAM1091					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572855.1	ASM2657285v1	Borreliella bavariensis		JAASAAF1014						Complete Genome	2022-12-01		1
+GCF_026572855.1	ASM2657285v1	Borreliella bavariensis		JAASAAF1014					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572535.1	ASM2657253v1	Borreliella bavariensis		JAASAAM1114						Complete Genome	2022-12-01		1
+GCF_026572535.1	ASM2657253v1	Borreliella bavariensis		JAASAAM1114					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572455.1	ASM2657245v1	Borreliella bavariensis		JANAGAM1327						Complete Genome	2022-12-01		1
+GCF_026572455.1	ASM2657245v1	Borreliella bavariensis		JANAGAM1327					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_018831565.1	ASM1883156v1	Borreliella bavariensis		A104S						Complete Genome	2021-06-10		14
+GCA_026572395.1	ASM2657239v1	Borreliella bavariensis		JANAGAM1353						Complete Genome	2022-12-01		1
+GCF_026572395.1	ASM2657239v1	Borreliella bavariensis		JANAGAM1353					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572415.1	ASM2657241v1	Borreliella bavariensis		JANAGAM1352						Complete Genome	2022-12-01		1
+GCF_026572415.1	ASM2657241v1	Borreliella bavariensis		JANAGAM1352					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572515.1	ASM2657251v1	Borreliella bavariensis		JANAGAM1271						Complete Genome	2022-12-01		1
+GCF_026572515.1	ASM2657251v1	Borreliella bavariensis		JANAGAM1271					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-12-01		1
+GCA_026572495.1	ASM2657249v1	Borreliella bavariensis		JANAGAM1274						Complete Genome	2022-12-01		1
+GCA_030437035.1	ASM3043703v1	Borreliella valaisiana		100B40					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCF_030437035.1	ASM3043703v1	Borreliella valaisiana		100B40					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCA_030436405.1	ASM3043640v1	Borreliella valaisiana		Am501					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCF_030436405.1	ASM3043640v1	Borreliella valaisiana		Am501					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		4
+GCA_032595795.1	ASM3259579v1	Borreliella americana		SCW30h					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		4
+GCF_032595795.1	ASM3259579v1	Borreliella americana		SCW30h					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		4
+GCA_032597935.1	ASM3259793v1	Borreliella californiensis		CA446					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		4
+GCF_032597935.1	ASM3259793v1	Borreliella californiensis		CA446					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		4
+GCA_032595875.1	ASM3259587v1	Borreliella andersonii		21038					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		4
+GCF_032595875.1	ASM3259587v1	Borreliella andersonii		21038					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		4
+GCA_032595775.1	ASM3259577v1	Borreliella carolinensis		BUL-H-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		4
+GCF_032595775.1	ASM3259577v1	Borreliella carolinensis		BUL-H-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		4
+GCA_032595915.1	ASM3259591v1	Borreliella carolinensis		SCW-22					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		3
+GCF_032595915.1	ASM3259591v1	Borreliella carolinensis		SCW-22					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-10-12		3
+GCA_044941625.1	ASM4494162v1	Borreliella burgdorferi		217_5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-12		4
+GCA_032595515.1	ASM3259551v1	Borreliella burgdorferi		Bol29					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-12		4
+GCA_032595535.1	ASM3259553v1	Borreliella burgdorferi		SCW_9					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-12		4
+GCA_026643075.1	ASM2664307v1	Borreliella garinii		PMek						Chromosome	2022-12-05		1
+GCF_026643075.1	ASM2664307v1	Borreliella garinii		PMek					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2022-12-05		1
+GCA_026642715.1	ASM2664271v1	Borreliella garinii		U02						Chromosome	2022-12-05		1
+GCF_026642715.1	ASM2664271v1	Borreliella garinii		U02					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2022-12-05		1
+GCA_026643435.1	ASM2664343v1	Borreliella garinii		PFr						Chromosome	2022-12-05		1
+GCF_026643435.1	ASM2664343v1	Borreliella garinii		PFr					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2022-12-05		1
+GCA_026643255.1	ASM2664325v1	Borreliella garinii		PMe						Chromosome	2022-12-05		1
+GCF_026643255.1	ASM2664325v1	Borreliella garinii		PMe					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2022-12-05		1
+GCA_026571735.1	ASM2657173v1	Borreliella afzelii		JANAGAM1261						Chromosome	2022-12-01		1
+GCF_026571735.1	ASM2657173v1	Borreliella afzelii		JANAGAM1261					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2022-12-01		1
+GCA_026571615.1	ASM2657161v1	Borreliella afzelii		JANAGAF1390						Chromosome	2022-12-01		1
+GCF_026571615.1	ASM2657161v1	Borreliella afzelii		JANAGAF1390					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2022-12-01		1
+GCA_032595555.1	ASM3259555v1	Borreliella bissettiae		M7p					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-12		4
+GCF_032595555.1	ASM3259555v1	Borreliella bissettiae		M7p					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-10-12		4

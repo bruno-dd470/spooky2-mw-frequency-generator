@@ -1,0 +1,33 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_027936235.1	ASM2793623v1	Human alphaherpesvirus 2					HJ12			Complete Genome	2020-03-03		1
+GCA_027936265.1	ASM2793626v1	Human alphaherpesvirus 2		MS					Annotation submitted by Virology, Centro de Biologia Molecular Severo Ochoa	Complete Genome	2020-05-08		1
+GCA_027936275.1	ASM2793627v1	Human alphaherpesvirus 2					HSV2-H12212		Annotation submitted by Department of Biochemistry and Molecular Biology, Pennslyvania State University	Complete Genome	2017-09-22		1
+GCA_900379695.1	HSV-2 strain 333	Human alphaherpesvirus 2					333		Annotation submitted by CBMSO, C/Nicolas Cabrera 1, Spain	Complete Genome	2018-06-07		1
+GCA_027936325.1	ASM2793632v1	Human alphaherpesvirus 2		G					Annotation submitted by Laboratory of Human Retrovirology and Immunoinformatics, Frederick National Laboratory for Cancer Research	Complete Genome	2022-02-25		1
+GCA_027936455.1	ASM2793645v1	Human alphaherpesvirus 2					HSV2-H12211		Annotation submitted by Department of Biochemistry and Molecular Biology, Pennslyvania State University	Complete Genome	2017-09-22		1
+GCA_003052145.1	ASM305214v1	Human alphaherpesvirus 2		HG52					Annotation submitted by A. Dolan, MRC Virology Unit, Church Street,, Glasgow,, G11 5JR, UK	Complete Genome	1999-12-13		1
+GCA_027936545.1	ASM2793654v1	Human alphaherpesvirus 2		SD90e					Annotation submitted by Department of Microbiology and Immunobiology, Harvard Medical School	Complete Genome	2014-01-17		1
+GCA_027937075.1	ASM2793707v1	Human alphaherpesvirus 2					HSV2-H1226		Annotation submitted by Department of Biochemistry and Molecular Biology, Pennslyvania State University	Complete Genome	2017-09-22		1
+GCA_027937105.1	ASM2793710v1	Human alphaherpesvirus 2					HSV2-H1227		Annotation submitted by Department of Biochemistry and Molecular Biology, Pennslyvania State University	Complete Genome	2017-09-22		1
+GCA_027937255.1	ASM2793725v1	Human alphaherpesvirus 2		sample 08					Annotation submitted by Molecular Microbiology and Immunology, Saint Louis University	Complete Genome	2017-09-14		1
+GCA_027937305.1	ASM2793730v1	Human alphaherpesvirus 2		sample 14					Annotation submitted by Molecular Microbiology and Immunology, Saint Louis University	Complete Genome	2017-09-14		1
+GCA_027937335.1	ASM2793733v1	Human alphaherpesvirus 2		sample 16					Annotation submitted by Molecular Microbiology and Immunology, Saint Louis University	Complete Genome	2017-09-14		1
+GCA_027937345.1	ASM2793734v1	Human alphaherpesvirus 2		sample 19					Annotation submitted by Molecular Microbiology and Immunology, Saint Louis University	Complete Genome	2017-09-14		1
+GCA_900167665.1	HSV-2v13.1	Human alphaherpesvirus 2					13			Chromosome	2017-03-04		1
+GCA_900167805.1	HSV-2v15.1	Human alphaherpesvirus 2					15			Chromosome	2017-03-04		1
+GCA_900167785.1	HSV-2v17.1	Human alphaherpesvirus 2					17			Chromosome	2017-03-04		1
+GCA_900167735.1	HSV-2v7.1	Human alphaherpesvirus 2					7			Chromosome	2017-03-04		1
+GCA_900167685.1	HSV-2v10.1	Human alphaherpesvirus 2					10			Chromosome	2017-03-04		1
+GCA_900167675.1	HSV-2v5.1	Human alphaherpesvirus 2					5			Chromosome	2017-03-04		1
+GCA_900167705.1	HSV-2v2.1	Human alphaherpesvirus 2					2			Chromosome	2017-03-04		1
+GCA_900167795.1	HSV-2v3.1	Human alphaherpesvirus 2					3			Chromosome	2017-03-04		1
+GCA_900167745.1	HSV-2v1.1	Human alphaherpesvirus 2					1			Chromosome	2017-03-04		1
+GCA_900167645.1	HSV-2v18.1	Human alphaherpesvirus 2					18			Chromosome	2017-03-04		1
+GCA_900167655.1	HSV-2v8.1	Human alphaherpesvirus 2					8			Chromosome	2017-03-04		1
+GCA_900167755.1	HSV-2v14.1	Human alphaherpesvirus 2					14			Chromosome	2017-03-04		1
+GCA_900168245.1	HSV-2v9.1	Human alphaherpesvirus 2					9			Chromosome	2017-03-08		1
+GCA_900167715.1	HSV-2v16.1	Human alphaherpesvirus 2					16			Chromosome	2017-03-04		1
+GCA_900167695.1	HSV-2v6.1	Human alphaherpesvirus 2					6			Chromosome	2017-03-04		1
+GCA_900167775.1	HSV-2v12.1	Human alphaherpesvirus 2					12			Chromosome	2017-03-04		1
+GCA_900167765.1	HSV-2v11.1	Human alphaherpesvirus 2					11			Chromosome	2017-03-04		1
+GCA_900167725.1	HSV-2v4.1	Human alphaherpesvirus 2					4			Chromosome	2017-03-04		1

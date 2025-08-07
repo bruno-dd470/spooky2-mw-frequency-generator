@@ -1,0 +1,8 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_037074765.1	Mpe_Cam_1	Mansonella perstans					Mpe-Cam-1	pooled male and female		Scaffold	2024-03-08	JBAMDO01	580
+GCA_029876185.1	NEB_Moz_Venz_1	Mansonella ozzardi					Moz-Venz-1	pooled male and female		Scaffold	2023-04-19	JARVGP01	4555
+GCA_947561605.2	mperst1.1	Mansonella perstans					1			Scaffold	2023-02-03	CANNZR03	6191
+GCA_031470935.1	NEB_Mpe_Cam2	Mansonella perstans					Mpe1	pooled male and female		Scaffold	2023-09-14	JAVHUG01	6196
+GCA_044231725.1	NEB_Moz_Brazil_1	Mansonella ozzardi					Moz-Brazil-1	pooled male and female		Scaffold	2024-11-01	JBHFHP01	4772
+GCA_948294485.1	mdeux3.1	Mansonella sp. 'DEUX'					3			Scaffold	2023-01-24	CAOIUN01	7141
+GCA_947561635.1	mdeux2	Mansonella sp. 'DEUX'					2			Scaffold	2022-12-11	CANNZU01	14513

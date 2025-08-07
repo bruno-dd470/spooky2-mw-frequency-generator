@@ -1,0 +1,632 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000008725.1	ASM872v1	Chlamydia trachomatis D/UW-3/CX		D/UW-3/CX					Annotation submitted by ChGP	Complete Genome	2001-01-09		1
+GCF_000008725.1	ASM872v1	Chlamydia trachomatis D/UW-3/CX		D/UW-3/CX					Annotation submitted by NCBI RefSeq	Complete Genome	2001-01-09		1
+GCA_000012125.1	ASM1212v1	Chlamydia trachomatis A/HAR-13		A/HAR-13					Annotation submitted by Lab of Human Bacterial Pathogenesis	Complete Genome	2005-09-23		2
+GCF_000012125.1	ASM1212v1	Chlamydia trachomatis A/HAR-13		A/HAR-13					GCF_000012125.1-RS_2024_09_18	Complete Genome	2005-09-23		2
+GCA_004135145.1	ASM413514v1	Chlamydia trachomatis		tet9						Complete Genome	2019-02-03		1
+GCF_004135145.1	ASM413514v1	Chlamydia trachomatis		tet9					GCF_004135145.1-RS_2024_05_20	Complete Genome	2019-02-03		1
+GCA_047417355.1	ASM4741735v1	Chlamydia trachomatis		J/UW-36/Cx					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047417355.1	ASM4741735v1	Chlamydia trachomatis		J/UW-36/Cx					GCF_047417355.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_001655495.1	ASM165549v1	Chlamydia trachomatis		E-32931					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCF_001655495.1	ASM165549v1	Chlamydia trachomatis		E-32931					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCA_002777035.1	ASM277703v1	Chlamydia trachomatis		SQ01					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002777035.1	ASM277703v1	Chlamydia trachomatis		SQ01					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_002777055.1	ASM277705v1	Chlamydia trachomatis		SQ02					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002777055.1	ASM277705v1	Chlamydia trachomatis		SQ02					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_002777075.1	ASM277707v1	Chlamydia trachomatis		SQ05					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002777075.1	ASM277707v1	Chlamydia trachomatis		SQ05					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_002776885.1	ASM277688v1	Chlamydia trachomatis		SQ24					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002776885.1	ASM277688v1	Chlamydia trachomatis		SQ24					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_002776845.1	ASM277684v1	Chlamydia trachomatis		SQ20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002776845.1	ASM277684v1	Chlamydia trachomatis		SQ20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_002777135.1	ASM277713v1	Chlamydia trachomatis		SQ15					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002777135.1	ASM277713v1	Chlamydia trachomatis		SQ15					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_002777155.1	ASM277715v1	Chlamydia trachomatis		SQ19					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002777155.1	ASM277715v1	Chlamydia trachomatis		SQ19					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_001655535.1	ASM165553v1	Chlamydia trachomatis		E-DK-20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCF_001655535.1	ASM165553v1	Chlamydia trachomatis		E-DK-20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCA_039778305.1	ASM3977830v1	Chlamydia trachomatis		BQ05_F_6370					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-23		1
+GCF_039778305.1	ASM3977830v1	Chlamydia trachomatis		BQ05_F_6370					GCF_039778305.1-RS_2024_05_23	Complete Genome	2024-05-24		1
+GCA_039778315.1	ASM3977831v1	Chlamydia trachomatis		BQ05_M04431_F_6370					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-23		1
+GCF_039778315.1	ASM3977831v1	Chlamydia trachomatis		BQ05_M04431_F_6370					GCF_039778315.1-RS_2024_05_23	Complete Genome	2024-05-24		1
+GCA_002776745.1	ASM277674v1	Chlamydia trachomatis		SQ32					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002776745.1	ASM277674v1	Chlamydia trachomatis		SQ32					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_002776795.1	ASM277679v1	Chlamydia trachomatis		SQ29					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002776795.1	ASM277679v1	Chlamydia trachomatis		SQ29					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_047418515.1	ASM4741851v1	Chlamydia trachomatis		H/UW-4/Cx					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047418515.1	ASM4741851v1	Chlamydia trachomatis		H/UW-4/Cx					GCF_047418515.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_047420705.1	ASM4742070v1	Chlamydia trachomatis		Ba/Apache-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047420705.1	ASM4742070v1	Chlamydia trachomatis		Ba/Apache-2					GCF_047420705.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_047421435.1	ASM4742143v1	Chlamydia trachomatis		A/Sa-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047421435.1	ASM4742143v1	Chlamydia trachomatis		A/Sa-1					GCF_047421435.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_047417375.1	ASM4741737v1	Chlamydia trachomatis		Ja/UW-92					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047417375.1	ASM4741737v1	Chlamydia trachomatis		Ja/UW-92					GCF_047417375.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_047420695.1	ASM4742069v1	Chlamydia trachomatis		C/TW-3/OT					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047420695.1	ASM4742069v1	Chlamydia trachomatis		C/TW-3/OT					GCF_047420695.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_002777095.1	ASM277709v1	Chlamydia trachomatis		SQ25					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002777095.1	ASM277709v1	Chlamydia trachomatis		SQ25					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_000590755.1	ASM59075v1	Chlamydia trachomatis		J/31-98					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-08-21		1
+GCF_000590755.1	ASM59075v1	Chlamydia trachomatis		J/31-98					GCF_000590755.1-RS_2024_12_31	Complete Genome	2013-08-21		1
+GCA_047416065.1	ASM4741606v1	Chlamydia trachomatis		K/UW-31/Cx					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047416065.1	ASM4741606v1	Chlamydia trachomatis		K/UW-31/Cx					GCF_047416065.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_001183825.1	ASM118382v1	Chlamydia trachomatis		F/CS847/08					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-07-21		2
+GCF_001183825.1	ASM118382v1	Chlamydia trachomatis		F/CS847/08					GCF_001183825.1-RS_2024_05_07	Complete Genome	2015-07-21		2
+GCA_001183805.1	ASM118380v1	Chlamydia trachomatis		E/CS1025/11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-07-21		2
+GCF_001183805.1	ASM118380v1	Chlamydia trachomatis		E/CS1025/11					GCF_001183805.1-RS_2024_05_06	Complete Genome	2015-07-21		2
+GCA_001655335.1	ASM165533v1	Chlamydia trachomatis		E-103					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCF_001655335.1	ASM165533v1	Chlamydia trachomatis		E-103					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCA_001655375.1	ASM165537v1	Chlamydia trachomatis		E-160					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCF_001655375.1	ASM165537v1	Chlamydia trachomatis		E-160					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCA_001655415.1	ASM165541v1	Chlamydia trachomatis		E-547					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCF_001655415.1	ASM165541v1	Chlamydia trachomatis		E-547					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCA_047417365.1	ASM4741736v1	Chlamydia trachomatis		Ia/UW-202					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047417365.1	ASM4741736v1	Chlamydia trachomatis		Ia/UW-202					GCF_047417365.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_000590615.1	ASM59061v1	Chlamydia trachomatis		F/6-94					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-08-21		1
+GCF_000590615.1	ASM59061v1	Chlamydia trachomatis		F/6-94					GCF_000590615.1-RS_2024_12_31	Complete Genome	2013-08-21		1
+GCA_000590675.1	ASM59067v1	Chlamydia trachomatis		D/13-96					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-08-21		1
+GCF_000590675.1	ASM59067v1	Chlamydia trachomatis		D/13-96					GCF_000590675.1-RS_2024_12_31	Complete Genome	2013-08-21		1
+GCA_047419415.1	ASM4741941v1	Chlamydia trachomatis		F/IC-Cal-13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047419415.1	ASM4741941v1	Chlamydia trachomatis		F/IC-Cal-13					GCF_047419415.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_001655575.1	ASM165557v1	Chlamydia trachomatis		F-6068					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCF_001655575.1	ASM165557v1	Chlamydia trachomatis		F-6068					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCA_001655455.1	ASM165545v1	Chlamydia trachomatis		E-8873					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCF_001655455.1	ASM165545v1	Chlamydia trachomatis		E-8873					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-06-03		2
+GCA_039778335.1	ASM3977833v1	Chlamydia trachomatis		BQ06_K06160_J_p225					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-23		1
+GCF_039778335.1	ASM3977833v1	Chlamydia trachomatis		BQ06_K06160_J_p225					GCF_039778335.1-RS_2024_05_23	Complete Genome	2024-05-24		1
+GCA_039778345.1	ASM3977834v1	Chlamydia trachomatis		BQ06_L04117_J_p225					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-23		1
+GCF_039778345.1	ASM3977834v1	Chlamydia trachomatis		BQ06_L04117_J_p225					GCF_039778345.1-RS_2024_05_23	Complete Genome	2024-05-24		1
+GCA_039778325.1	ASM3977832v1	Chlamydia trachomatis		BQ06_D0_J_p225					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-23		1
+GCF_039778325.1	ASM3977832v1	Chlamydia trachomatis		BQ06_D0_J_p225					GCF_039778325.1-RS_2024_05_23	Complete Genome	2024-05-24		1
+GCA_047420685.1	ASM4742068v1	Chlamydia trachomatis		D/UW-3/Cx					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047420685.1	ASM4742068v1	Chlamydia trachomatis		D/UW-3/Cx					GCF_047420685.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_047419425.1	ASM4741942v1	Chlamydia trachomatis		E/bour					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047419425.1	ASM4741942v1	Chlamydia trachomatis		E/bour					GCF_047419425.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_000590575.1	ASM59057v1	Chlamydia trachomatis		F/1-93					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-08-21		1
+GCF_000590575.1	ASM59057v1	Chlamydia trachomatis		F/1-93					GCF_000590575.1-RS_2024_12_31	Complete Genome	2013-08-21		1
+GCA_002777015.1	ASM277701v1	Chlamydia trachomatis		SQ14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002777015.1	ASM277701v1	Chlamydia trachomatis		SQ14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_002776995.1	ASM277699v1	Chlamydia trachomatis		SQ12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002776995.1	ASM277699v1	Chlamydia trachomatis		SQ12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_002776975.1	ASM277697v1	Chlamydia trachomatis		SQ10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002776975.1	ASM277697v1	Chlamydia trachomatis		SQ10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_002776955.1	ASM277695v1	Chlamydia trachomatis		SQ09					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCF_002776955.1	ASM277695v1	Chlamydia trachomatis		SQ09					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-16		1
+GCA_047418505.1	ASM4741850v1	Chlamydia trachomatis		G/UW-57/Cx					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047418505.1	ASM4741850v1	Chlamydia trachomatis		G/UW-57/Cx					GCF_047418505.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_039778415.1	ASM3977841v1	Chlamydia trachomatis		BQ07_A11257_D_6319					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-23		1
+GCF_039778415.1	ASM3977841v1	Chlamydia trachomatis		BQ07_A11257_D_6319					GCF_039778415.1-RS_2024_05_23	Complete Genome	2024-05-24		1
+GCA_039778425.1	ASM3977842v1	Chlamydia trachomatis		BQ07_D0_D_6319					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-05-23		1
+GCF_039778425.1	ASM3977842v1	Chlamydia trachomatis		BQ07_D0_D_6319					GCF_039778425.1-RS_2024_05_23	Complete Genome	2024-05-24		1
+GCA_002088315.1	ASM208831v1	Chlamydia trachomatis		chxRP4F1						Complete Genome	2017-04-12		1
+GCF_002088315.1	ASM208831v1	Chlamydia trachomatis		chxRP4F1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-04-12		1
+GCA_002088355.1	ASM208835v1	Chlamydia trachomatis		chxRP1H1						Complete Genome	2017-04-12		1
+GCF_002088355.1	ASM208835v1	Chlamydia trachomatis		chxRP1H1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-04-12		1
+GCA_002088335.1	ASM208833v1	Chlamydia trachomatis		chxRP4D10						Complete Genome	2017-04-12		1
+GCF_002088335.1	ASM208833v1	Chlamydia trachomatis		chxRP4D10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-04-12		1
+GCA_047419435.1	ASM4741943v1	Chlamydia trachomatis		Da/TW-448					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047419435.1	ASM4741943v1	Chlamydia trachomatis		Da/TW-448					GCF_047419435.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_001183845.1	ASM118384v1	Chlamydia trachomatis		Ia/CS190/96					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-07-21		2
+GCF_001183845.1	ASM118384v1	Chlamydia trachomatis		Ia/CS190/96					GCF_001183845.1-RS_2024_05_06	Complete Genome	2015-07-21		2
+GCA_018336255.1	ASM1833625v1	Chlamydia trachomatis		L2/Hefty/ct350::Tn					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-11		1
+GCF_018336255.1	ASM1833625v1	Chlamydia trachomatis		L2/Hefty/ct350::Tn					GCF_018336255.1-RS_2024_06_11	Complete Genome	2021-05-11		1
+GCA_018336275.1	ASM1833627v1	Chlamydia trachomatis		L2/Hefty/ct732::Tn					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-11		1
+GCF_018336275.1	ASM1833627v1	Chlamydia trachomatis		L2/Hefty/ct732::Tn					GCF_018336275.1-RS_2024_06_11	Complete Genome	2021-05-11		1
+GCA_018336295.1	ASM1833629v1	Chlamydia trachomatis		L2/Hefty/ct054::Tn					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-11		1
+GCF_018336295.1	ASM1833629v1	Chlamydia trachomatis		L2/Hefty/ct054::Tn					GCF_018336295.1-RS_2024_06_11	Complete Genome	2021-05-11		1
+GCA_018336315.1	ASM1833631v1	Chlamydia trachomatis		L2/Hefty/ct404::Tn					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-11		1
+GCF_018336315.1	ASM1833631v1	Chlamydia trachomatis		L2/Hefty/ct404::Tn					GCF_018336315.1-RS_2024_06_11	Complete Genome	2021-05-11		1
+GCA_018337015.1	ASM1833701v1	Chlamydia trachomatis		L2/Hefty/ct590::Tn					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-05-11		1
+GCF_018337015.1	ASM1833701v1	Chlamydia trachomatis		L2/Hefty/ct590::Tn					GCF_018337015.1-RS_2024_06_11	Complete Genome	2021-05-11		1
+GCA_047416055.1	ASM4741605v1	Chlamydia trachomatis		L1/440/LN					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047416055.1	ASM4741605v1	Chlamydia trachomatis		L1/440/LN					GCF_047416055.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_047414635.1	ASM4741463v1	Chlamydia trachomatis		L3/404/LN					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047414635.1	ASM4741463v1	Chlamydia trachomatis		L3/404/LN					GCF_047414635.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_036285905.1	ASM3628590v1	Chlamydia trachomatis		LGV II 434						Complete Genome	2024-01-28		1
+GCF_036285905.1	ASM3628590v1	Chlamydia trachomatis		LGV II 434					GCF_036285905.1-RS_2025_03_12	Complete Genome	2024-01-28		1
+GCA_000971705.1	ASM97170v1	Chlamydia trachomatis		L2b/CS19/08					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-04-13		2
+GCF_000971705.1	ASM97170v1	Chlamydia trachomatis		L2b/CS19/08					GCF_000971705.1-RS_2024_03_21	Complete Genome	2015-04-13		2
+GCA_000971725.1	ASM97172v1	Chlamydia trachomatis		L2b/CS784/08					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-04-13		2
+GCF_000971725.1	ASM97172v1	Chlamydia trachomatis		L2b/CS784/08					GCF_000971725.1-RS_2024_03_21	Complete Genome	2015-04-13		2
+GCA_047416045.1	ASM4741604v1	Chlamydia trachomatis		L2-D/SF/L2c					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047416045.1	ASM4741604v1	Chlamydia trachomatis		L2-D/SF/L2c					GCF_047416045.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_025723025.1	ASM2572302v1	Chlamydia trachomatis		L2f					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-10-17		2
+GCF_025723025.1	ASM2572302v1	Chlamydia trachomatis		L2f					GCF_025723025.1-RS_2025_02_23	Complete Genome	2022-10-17		2
+GCA_047421445.1	ASM4742144v1	Chlamydia trachomatis		B/TW-5/OT					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047421445.1	ASM4742144v1	Chlamydia trachomatis		B/TW-5/OT					GCF_047421445.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_001885175.1	ASM188517v1	Chlamydia trachomatis		QH111L					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-11-22		2
+GCF_001885175.1	ASM188517v1	Chlamydia trachomatis		QH111L					GCF_001885175.1-RS_2024_12_28	Complete Genome	2016-11-22		2
+GCA_000068585.1	ASM6858v1	Chlamydia trachomatis L2/434/Bu		L2/434/Bu					Annotation submitted by Wellcome Trust Sanger Institute	Complete Genome	2008-01-17		1
+GCF_000068585.1	ASM6858v1	Chlamydia trachomatis L2/434/Bu		L2/434/Bu					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2008-01-17		1
+GCA_000226605.1	ASM22660v1	Chlamydia trachomatis A2497		A2497					Annotation submitted by Rocky Mountain Laboratory	Complete Genome	2011-09-28		2
+GCF_000226605.1	ASM22660v1	Chlamydia trachomatis A2497		A2497					GCF_000226605.1-RS_2024_05_27	Complete Genome	2011-09-28		2
+GCA_000284475.1	ASM28447v1	Chlamydia trachomatis A2497		A2497					Annotation submitted by Wellcome Trust Sanger Institute	Complete Genome	2012-01-11		1
+GCF_000284475.1	ASM28447v1	Chlamydia trachomatis A2497		A2497					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2012-01-11		1
+GCA_000318645.1	ASM31864v1	Chlamydia trachomatis E/Bour		E/Bour					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		2
+GCF_000318645.1	ASM31864v1	Chlamydia trachomatis E/Bour		E/Bour					GCF_000318645.1-RS_2024_06_24	Complete Genome	2012-03-13		2
+GCA_000026925.1	ASM2692v1	Chlamydia trachomatis B/Jali20/OT		Jali20					Annotation submitted by Wellcome Trust Sanger Institute	Complete Genome	2009-05-11		1
+GCF_000026925.1	ASM2692v1	Chlamydia trachomatis B/Jali20/OT		Jali20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2009-05-11		1
+GCA_000304495.1	Cm_ESW3	Chlamydia trachomatis E/SW3		E/SW3					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		1
+GCF_000304495.1	Cm_ESW3	Chlamydia trachomatis E/SW3		E/SW3					GCF_000304495.1-RS_2024_06_24	Complete Genome	2012-03-13		1
+GCA_000210495.1	ASM21049v1	Chlamydia trachomatis Sweden2		Sweden2					Annotation submitted by Wellcome Trust Sanger Institute	Complete Genome	2010-02-23		1
+GCF_000210495.1	ASM21049v1	Chlamydia trachomatis Sweden2		Sweden2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2010-02-23		1
+GCA_000304535.1	Cm_FSW5	Chlamydia trachomatis F/SW5		F/SW5					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		1
+GCF_000304535.1	Cm_FSW5	Chlamydia trachomatis F/SW5		F/SW5					GCF_000304535.1-RS_2024_06_24	Complete Genome	2012-03-13		1
+GCA_000304515.1	Cm_FSW4	Chlamydia trachomatis F/SW4		F/SW4					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		1
+GCF_000304515.1	Cm_FSW4	Chlamydia trachomatis F/SW4		F/SW4					GCF_000304515.1-RS_2024_06_24	Complete Genome	2012-03-13		1
+GCA_000092485.1	ASM9248v1	Chlamydia trachomatis D-EC		D-EC					Annotation submitted by Integrated Genomics, Inc.	Complete Genome	2010-06-09		2
+GCF_000092485.1	ASM9248v1	Chlamydia trachomatis D-EC		D-EC					GCF_000092485.1-RS_2024_03_27	Complete Genome	2010-06-09		2
+GCA_000441635.1	ASM44163v1	Chlamydia trachomatis RC-F(s)/852		RC-F(s)/852					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441635.1	ASM44163v1	Chlamydia trachomatis RC-F(s)/852		RC-F(s)/852					GCF_000441635.1-RS_2024_03_21	Complete Genome	2013-07-26		1
+GCA_000441715.1	ASM44171v1	Chlamydia trachomatis RC-F(s)/342		RC-F(s)/342					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441715.1	ASM44171v1	Chlamydia trachomatis RC-F(s)/342		RC-F(s)/342					GCF_000441715.1-RS_2024_03_21	Complete Genome	2013-07-26		1
+GCA_000441775.1	ASM44177v1	Chlamydia trachomatis J/6276tet1		J/6276tet1					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441775.1	ASM44177v1	Chlamydia trachomatis J/6276tet1		J/6276tet1					GCF_000441775.1-RS_2024_03_27	Complete Genome	2013-07-26		1
+GCA_000175515.1	ASM17551v1	Chlamydia trachomatis L2tet1		L2tet1						Complete Genome	2010-01-26	ACUI01	1
+GCF_000175515.1	ASM17551v1	Chlamydia trachomatis L2tet1		L2tet1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2010-01-26	ACUI01	1
+GCA_000441735.1	ASM44173v1	Chlamydia trachomatis RC-J(s)/122		RC-J(s)/122					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441735.1	ASM44173v1	Chlamydia trachomatis RC-J(s)/122		RC-J(s)/122					GCF_000441735.1-RS_2024_03_21	Complete Genome	2013-07-26		1
+GCA_000173515.1	ASM17351v1	Chlamydia trachomatis 70					70			Complete Genome	2009-01-30	ABYF01	1
+GCF_000173515.1	ASM17351v1	Chlamydia trachomatis 70					70		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2009-01-30	ABYF01	1
+GCA_000441695.1	ASM44169v1	Chlamydia trachomatis RC-L2(s)/3		RC-L2(s)/3					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441695.1	ASM44169v1	Chlamydia trachomatis RC-L2(s)/3		RC-L2(s)/3					GCF_000441695.1-RS_2024_03_27	Complete Genome	2013-07-26		1
+GCA_000441585.1	ASM44158v1	Chlamydia trachomatis RC-F/69		RC-F/69					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441585.1	ASM44158v1	Chlamydia trachomatis RC-F/69		RC-F/69					GCF_000441585.1-RS_2024_03_27	Complete Genome	2013-07-26		1
+GCA_000173535.1	ASM17353v1	Chlamydia trachomatis 70s					70s			Complete Genome	2009-01-30	ABYG01	1
+GCF_000173535.1	ASM17353v1	Chlamydia trachomatis 70s					70s		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2009-01-30	ABYG01	1
+GCA_000318565.1	ASM31856v1	Chlamydia trachomatis A/7249		A/7249					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		2
+GCF_000318565.1	ASM31856v1	Chlamydia trachomatis A/7249		A/7249					GCF_000318565.1-RS_2024_06_24	Complete Genome	2012-03-13		2
+GCA_000026905.1	ASM2690v1	Chlamydia trachomatis B/TZ1A828/OT		B/TZ1A828/OT					Annotation submitted by Wellcome Trust Sanger Institute	Complete Genome	2009-05-11		1
+GCF_000026905.1	ASM2690v1	Chlamydia trachomatis B/TZ1A828/OT		B/TZ1A828/OT					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2009-05-11		1
+GCA_000318525.2	ASM31852v2	Chlamydia trachomatis A/363		A/363					Annotation submitted by Sanger Institute	Complete Genome	2012-03-30		2
+GCF_000318525.1	ASM31852v2	Chlamydia trachomatis A/363		A/363					GCF_000318525.1-RS_2024_06_24	Complete Genome	2012-03-30		2
+GCA_000507225.1	ASM50722v1	Chlamydia trachomatis C/TW-3		C/TW-3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-12-13		2
+GCF_000507225.1	ASM50722v1	Chlamydia trachomatis C/TW-3		C/TW-3					GCF_000507225.1-RS_2025_03_11	Complete Genome	2013-12-13		2
+GCA_000173495.1	ASM17349v1	Chlamydia trachomatis 6276s					6276s			Complete Genome	2009-01-30	ABYE01	1
+GCF_000173495.1	ASM17349v1	Chlamydia trachomatis 6276s					6276s		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2009-01-30	ABYE01	1
+GCA_000173475.1	ASM17347v1	Chlamydia trachomatis 6276					6276			Complete Genome	2009-01-30	ABYD01	1
+GCF_000173475.1	ASM17347v1	Chlamydia trachomatis 6276					6276		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2009-01-30	ABYD01	1
+GCA_047418525.1	ASM4741852v1	Chlamydia trachomatis I/UW-12/UR		I/UW-12/UR					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2025-02-04		1
+GCF_047418525.1	ASM4741852v1	Chlamydia trachomatis I/UW-12/UR		I/UW-12/UR					GCF_047418525.1-RS_2025_02_05	Complete Genome	2025-02-05		1
+GCA_000092745.1	ASM9274v1	Chlamydia trachomatis E/11023		E/11023					Annotation submitted by Oregon State University	Complete Genome	2010-05-21		1
+GCF_000092745.1	ASM9274v1	Chlamydia trachomatis E/11023		E/11023					GCF_000092745.1-RS_2025_02_21	Complete Genome	2010-05-21		1
+GCA_000092665.1	ASM9266v1	Chlamydia trachomatis E/150		E/150					Annotation submitted by Oregon State University	Complete Genome	2010-05-21		1
+GCF_000092665.1	ASM9266v1	Chlamydia trachomatis E/150		E/150					GCF_000092665.1-RS_2024_03_27	Complete Genome	2010-05-21		1
+GCA_000092725.1	ASM9272v1	Chlamydia trachomatis G/11074		G/11074					Annotation submitted by Oregon State University	Complete Genome	2010-05-21		1
+GCF_000092725.1	ASM9272v1	Chlamydia trachomatis G/11074		G/11074					GCF_000092725.1-RS_2024_03_27	Complete Genome	2010-05-21		1
+GCA_000590635.1	ASM59063v1	Chlamydia trachomatis F/11-96		F/11-96					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-08-21		1
+GCF_000590635.1	ASM59063v1	Chlamydia trachomatis F/11-96		F/11-96					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-08-21		1
+GCA_000092805.1	ASM9280v1	Chlamydia trachomatis G/9301		G/9301					Annotation submitted by Oregon State University	Complete Genome	2010-05-28		1
+GCF_000092805.1	ASM9280v1	Chlamydia trachomatis G/9301		G/9301					GCF_000092805.1-RS_2025_02_26	Complete Genome	2010-05-28		1
+GCA_000092685.1	ASM9268v1	Chlamydia trachomatis G/9768		G/9768					Annotation submitted by Oregon State University	Complete Genome	2010-05-21		1
+GCF_000092685.1	ASM9268v1	Chlamydia trachomatis G/9768		G/9768					GCF_000092685.1-RS_2024_03_27	Complete Genome	2010-05-21		1
+GCA_000318785.1	ASM31878v1	Chlamydia trachomatis Ia/SotonIa3		Ia/SotonIa3					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		2
+GCF_000318785.1	ASM31878v1	Chlamydia trachomatis Ia/SotonIa3		Ia/SotonIa3					GCF_000318785.1-RS_2024_06_24	Complete Genome	2012-03-13		2
+GCA_000174055.1	ASM17405v1	Chlamydia trachomatis D(s)2923					2923			Complete Genome	2009-01-30	ACFJ01	1
+GCF_000174055.1	ASM17405v1	Chlamydia trachomatis D(s)2923					2923		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2009-01-30	ACFJ01	1
+GCA_001183765.1	ASM118376v1	Chlamydia trachomatis D/CS637/11		D/CS637/11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-07-21		2
+GCF_001183765.1	ASM118376v1	Chlamydia trachomatis D/CS637/11		D/CS637/11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2015-07-21		2
+GCA_000318765.1	ASM31876v1	Chlamydia trachomatis Ia/SotonIa1		Ia/SotonIa1					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		2
+GCF_000318765.1	ASM31876v1	Chlamydia trachomatis Ia/SotonIa1		Ia/SotonIa1					GCF_000318765.1-RS_2024_06_24	Complete Genome	2012-03-13		2
+GCA_000093005.1	ASM9300v1	Chlamydia trachomatis D-LC		D-LC					Annotation submitted by Integrated Genomics, Inc.	Complete Genome	2010-06-09		2
+GCF_000093005.1	ASM9300v1	Chlamydia trachomatis D-LC		D-LC					GCF_000093005.1-RS_2024_03_20	Complete Genome	2010-06-09		2
+GCA_000092705.1	ASM9270v1	Chlamydia trachomatis G/11222		G/11222					Annotation submitted by Oregon State University	Complete Genome	2010-05-21		1
+GCF_000092705.1	ASM9270v1	Chlamydia trachomatis G/11222		G/11222					GCF_000092705.1-RS_2024_03_27	Complete Genome	2010-05-21		1
+GCA_000318825.1	ASM31882v1	Chlamydia trachomatis L1/440/LN		L1/440/LN					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		1
+GCF_000318825.1	ASM31882v1	Chlamydia trachomatis L1/440/LN		L1/440/LN					GCF_000318825.1-RS_2024_06_24	Complete Genome	2012-03-13		1
+GCA_000319105.1	ASM31910v1	Chlamydia trachomatis L3/404/LN		L3/404/LN					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		2
+GCF_000319105.1	ASM31910v1	Chlamydia trachomatis L3/404/LN		L3/404/LN					GCF_000319105.1-RS_2024_06_24	Complete Genome	2012-03-13		2
+GCA_000318845.1	ASM31884v1	Chlamydia trachomatis L1/115		L1/115					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		2
+GCF_000318845.1	ASM31884v1	Chlamydia trachomatis L1/115		L1/115					GCF_000318845.1-RS_2024_06_24	Complete Genome	2012-03-13		2
+GCA_000441815.1	ASM44181v1	Chlamydia trachomatis RC-L2/55		RC-L2/55					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441815.1	ASM44181v1	Chlamydia trachomatis RC-L2/55		RC-L2/55					GCF_000441815.1-RS_2024_03_21	Complete Genome	2013-07-26		1
+GCA_000318905.1	ASM31890v1	Chlamydia trachomatis L2b/8200/07		L2b/8200/07					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		2
+GCF_000318905.1	ASM31890v1	Chlamydia trachomatis L2b/8200/07		L2b/8200/07					GCF_000318905.1-RS_2024_06_24	Complete Genome	2012-03-13		2
+GCA_000318925.1	ASM31892v1	Chlamydia trachomatis L2b/UCH-2		L2b/UCH-2					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		2
+GCF_000318925.1	ASM31892v1	Chlamydia trachomatis L2b/UCH-2		L2b/UCH-2					GCF_000318925.1-RS_2024_06_24	Complete Genome	2012-03-13		2
+GCA_000068525.2	ASM6852v2	Chlamydia trachomatis L2b/UCH-1/proctitis		UCH-1					Annotation submitted by Welcome Trust Sanger Institute	Complete Genome	2011-09-14		1
+GCF_000068525.2	ASM6852v2	Chlamydia trachomatis L2b/UCH-1/proctitis		UCH-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2011-09-14		1
+GCA_000364765.1	ASM36476v1	Chlamydia trachomatis L2/434/Bu(i)		L2/434/Bu(i)					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-04-15		2
+GCF_000364765.1	ASM36476v1	Chlamydia trachomatis L2/434/Bu(i)		L2/434/Bu(i)					GCF_000364765.1-RS_2024_03_21	Complete Genome	2013-04-15		2
+GCA_000364785.1	ASM36478v1	Chlamydia trachomatis L2/434/Bu(f)		L2/434/Bu(f)					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-04-15		2
+GCF_000364785.1	ASM36478v1	Chlamydia trachomatis L2/434/Bu(f)		L2/434/Bu(f)					GCF_000364785.1-RS_2024_03_21	Complete Genome	2013-04-15		2
+GCA_000318885.1	ASM31888v1	Chlamydia trachomatis L2/25667R		L2/25667R					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		1
+GCF_000318885.1	ASM31888v1	Chlamydia trachomatis L2/25667R		L2/25667R					GCF_000318885.1-RS_2024_06_24	Complete Genome	2012-03-13		1
+GCA_000441755.1	ASM44175v1	Chlamydia trachomatis RC-J/966		RC-J/966					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441755.1	ASM44175v1	Chlamydia trachomatis RC-J/966		RC-J/966					GCF_000441755.1-RS_2025_02_01	Complete Genome	2013-07-26		1
+GCA_000318865.1	ASM31886v1	Chlamydia trachomatis L1/224		L1/224					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		2
+GCF_000318865.1	ASM31886v1	Chlamydia trachomatis L1/224		L1/224					GCF_000318865.1-RS_2025_02_24	Complete Genome	2012-03-13		2
+GCA_000441615.1	ASM44161v1	Chlamydia trachomatis RC-L2(s)/46		RC-L2(s)/46					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441615.1	ASM44161v1	Chlamydia trachomatis RC-L2(s)/46		RC-L2(s)/46					GCF_000441615.1-RS_2024_03_21	Complete Genome	2013-07-26		1
+GCA_000441655.1	ASM44165v1	Chlamydia trachomatis RC-J/943		RC-J/943					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441655.1	ASM44165v1	Chlamydia trachomatis RC-J/943		RC-J/943					GCF_000441655.1-RS_2025_02_01	Complete Genome	2013-07-26		1
+GCA_000441675.1	ASM44167v1	Chlamydia trachomatis RC-J/953		RC-J/953					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441675.1	ASM44167v1	Chlamydia trachomatis RC-J/953		RC-J/953					GCF_000441675.1-RS_2024_03_27	Complete Genome	2013-07-26		1
+GCA_000318985.1	ASM31898v1	Chlamydia trachomatis L2b/795		L2b/795					Annotation submitted by Sanger Institute	Complete Genome	2012-03-13		2
+GCF_000318985.1	ASM31898v1	Chlamydia trachomatis L2b/795		L2b/795					GCF_000318985.1-RS_2024_06_24	Complete Genome	2012-03-13		2
+GCA_000441795.1	ASM44179v1	Chlamydia trachomatis RC-J/971		RC-J/971					Annotation submitted by Oregon State University	Complete Genome	2013-07-26		1
+GCF_000441795.1	ASM44179v1	Chlamydia trachomatis RC-J/971		RC-J/971					GCF_000441795.1-RS_2024_03_27	Complete Genome	2013-07-26		1
+GCA_000220105.1	ASM22010v1	Chlamydia trachomatis L2c		L2c					Annotation submitted by Emory University	Complete Genome	2011-07-06		1
+GCF_000220105.1	ASM22010v1	Chlamydia trachomatis L2c		L2c					GCF_000220105.1-RS_2025_02_25	Complete Genome	2011-07-06		1
+GCA_013341075.1	ASM1334107v1	Chlamydia trachomatis		CH1_mutant_L2/434/Bu(i)					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2020-06-13		2
+GCF_013341075.1	ASM1334107v1	Chlamydia trachomatis		CH1_mutant_L2/434/Bu(i)					GCF_013341075.1-RS_2024_07_27	Chromosome	2020-06-13		2
+GCA_013341095.1	ASM1334109v1	Chlamydia trachomatis		CH2_mutant_L2/434/Bu(i)					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2020-06-13		2
+GCF_013341095.1	ASM1334109v1	Chlamydia trachomatis		CH2_mutant_L2/434/Bu(i)					GCF_013341095.1-RS_2024_07_27	Chromosome	2020-06-13		2
+GCA_013341055.1	ASM1334105v1	Chlamydia trachomatis		CH3_mutant_L2/434/Bu(i)					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2020-06-13		2
+GCF_013341055.1	ASM1334105v1	Chlamydia trachomatis		CH3_mutant_L2/434/Bu(i)					GCF_013341055.1-RS_2024_07_27	Chromosome	2020-06-13		2
+GCA_013341035.1	ASM1334103v1	Chlamydia trachomatis		CH5_mutant_L2/434/Bu(i)					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2020-06-13		2
+GCF_013341035.1	ASM1334103v1	Chlamydia trachomatis		CH5_mutant_L2/434/Bu(i)					GCF_013341035.1-RS_2024_07_27	Chromosome	2020-06-13		2
+GCA_000590595.1	ASM59059v1	Chlamydia trachomatis		F/2-93					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2013-08-21		1
+GCF_000590595.1	ASM59059v1	Chlamydia trachomatis		F/2-93					GCF_000590595.1-RS_2024_12_31	Chromosome	2013-08-21		1
+GCA_000590695.1	ASM59069v1	Chlamydia trachomatis		D/14-96					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2013-08-21		1
+GCF_000590695.1	ASM59069v1	Chlamydia trachomatis		D/14-96					GCF_000590695.1-RS_2024_12_31	Chromosome	2013-08-21		1
+GCA_001729885.1	ASM172988v1	Chlamydia trachomatis		SB013112					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2016-09-16		2
+GCF_001729885.1	ASM172988v1	Chlamydia trachomatis		SB013112					GCF_001729885.1-RS_2025_03_12	Chromosome	2016-09-16		2
+GCA_002192565.1	ASM219256v1	Chlamydia trachomatis		434Bu			cdu1::Tn		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-06-13		1
+GCF_002192565.1	ASM219256v1	Chlamydia trachomatis		434Bu			cdu1::Tn		GCF_002192565.1-RS_2024_05_07	Chromosome	2017-06-13		1
+GCA_002192635.1	ASM219263v1	Chlamydia trachomatis		434Bu			383/384 IGR::Tn		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-06-13		1
+GCF_002192635.1	ASM219263v1	Chlamydia trachomatis		434Bu			383/384 IGR::Tn		GCF_002192635.1-RS_2024_05_07	Chromosome	2017-06-13		1
+GCA_002192615.1	ASM219261v1	Chlamydia trachomatis		434Bu			Hefty_Parental		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-06-13		1
+GCF_002192615.1	ASM219261v1	Chlamydia trachomatis		434Bu			Hefty_Parental		GCF_002192615.1-RS_2024_05_06	Chromosome	2017-06-13		1
+GCA_001729845.1	ASM172984v1	Chlamydia trachomatis		SB006930					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2016-09-16		2
+GCF_001729845.1	ASM172984v1	Chlamydia trachomatis		SB006930					GCF_001729845.1-RS_2025_03_12	Chromosome	2016-09-16		2
+GCA_002777115.1	ASM277711v1	Chlamydia trachomatis		SQ28					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-11-16		1
+GCF_002777115.1	ASM277711v1	Chlamydia trachomatis		SQ28					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-11-16		1
+GCA_002776935.1	ASM277693v1	Chlamydia trachomatis		SQ07					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-11-16		1
+GCF_002776935.1	ASM277693v1	Chlamydia trachomatis		SQ07					GCF_002776935.1-RS_2024_06_03	Chromosome	2017-11-16		1
+GCA_000590715.1	ASM59071v1	Chlamydia trachomatis		Ia20-97					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2013-08-21		1
+GCF_000590715.1	ASM59071v1	Chlamydia trachomatis		Ia20-97					GCF_000590715.1-RS_2024_12_31	Chromosome	2013-08-21		1
+GCA_002776915.1	ASM277691v1	Chlamydia trachomatis		SQ06					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-11-16		1
+GCF_002776915.1	ASM277691v1	Chlamydia trachomatis		SQ06					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-11-16		1
+GCA_000590655.1	ASM59065v1	Chlamydia trachomatis		E/12-94					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2013-08-21		1
+GCF_000590655.1	ASM59065v1	Chlamydia trachomatis		E/12-94					GCF_000590655.1-RS_2024_12_31	Chromosome	2013-08-21		1
+GCA_000590735.1	ASM59073v1	Chlamydia trachomatis		J/27-97					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2013-08-21		1
+GCF_000590735.1	ASM59073v1	Chlamydia trachomatis		J/27-97					GCF_000590735.1-RS_2024_12_31	Chromosome	2013-08-21		1
+GCA_001729905.1	ASM172990v1	Chlamydia trachomatis		SB013321					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2016-09-16		2
+GCF_001729905.1	ASM172990v1	Chlamydia trachomatis		SB013321					GCF_001729905.1-RS_2025_03_12	Chromosome	2016-09-16		2
+GCA_001729865.1	ASM172986v1	Chlamydia trachomatis		SB008107					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2016-09-16		2
+GCF_001729865.1	ASM172986v1	Chlamydia trachomatis		SB008107					GCF_001729865.1-RS_2025_03_12	Chromosome	2016-09-16		2
+GCA_000348825.1	ASM34882v1	Chlamydia trachomatis IU888		IU888					Annotation submitted by z	Chromosome	2013-03-15		2
+GCF_000348825.1	ASM34882v1	Chlamydia trachomatis IU888		IU888					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2013-03-15		2
+GCA_000348845.1	ASM34884v1	Chlamydia trachomatis IU824		IU824					Annotation submitted by z	Chromosome	2013-03-15		2
+GCF_000348845.1	ASM34884v1	Chlamydia trachomatis IU824		IU824					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2013-03-15		2
+GCA_000969805.1	ASM96980v1	Chlamydia trachomatis F/SWFPminus		F/SWFPminus					Annotation submitted by Wellcome Trust Genome Campus	Chromosome	2013-10-10		1
+GCF_000969805.1	ASM96980v1	Chlamydia trachomatis F/SWFPminus		F/SWFPminus					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2013-10-10		1
+GCA_000318665.1	ASM31866v1	Chlamydia trachomatis E/SotonE4		E/SotonE4					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000318665.1	ASM31866v1	Chlamydia trachomatis E/SotonE4		E/SotonE4					GCF_000318665.1-RS_2024_06_25	Chromosome	2012-03-13		2
+GCA_000969785.1	ASM96978v1	Chlamydia trachomatis E/C599		E/C599					Annotation submitted by Wellcome Trust Sanger Institute	Chromosome	2013-10-10		1
+GCF_000969785.1	ASM96978v1	Chlamydia trachomatis E/C599		E/C599					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2013-10-10		1
+GCA_000319165.1	ASM31916v1	Chlamydia trachomatis L1/1322/p2		L1/1322/p2					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000319165.1	ASM31916v1	Chlamydia trachomatis L1/1322/p2		L1/1322/p2					GCF_000319165.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000319005.1	ASM31900v1	Chlamydia trachomatis L2b/Ams1		L2b/Ams1					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000319005.1	ASM31900v1	Chlamydia trachomatis L2b/Ams1		L2b/Ams1					GCF_000319005.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000319145.1	ASM31914v1	Chlamydia trachomatis L2b/Canada2		L2b/Canada2					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000319145.1	ASM31914v1	Chlamydia trachomatis L2b/Canada2		L2b/Canada2					GCF_000319145.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000318625.1	ASM31862v1	Chlamydia trachomatis D/SotonD6		D/SotonD6					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000318625.1	ASM31862v1	Chlamydia trachomatis D/SotonD6		D/SotonD6					GCF_000318625.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000318545.1	ASM31854v1	Chlamydia trachomatis A/5291		A/5291					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000318545.1	ASM31854v1	Chlamydia trachomatis A/5291		A/5291					GCF_000318545.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000318685.1	ASM31868v1	Chlamydia trachomatis E/SotonE8		E/SotonE8					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000318685.1	ASM31868v1	Chlamydia trachomatis E/SotonE8		E/SotonE8					GCF_000318685.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000319045.1	ASM31904v1	Chlamydia trachomatis L2b/Ams3		L2b/Ams3					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000319045.1	ASM31904v1	Chlamydia trachomatis L2b/Ams3		L2b/Ams3					GCF_000319045.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000319125.1	ASM31912v1	Chlamydia trachomatis L2b/Canada1		L2b/Canada1					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000319125.1	ASM31912v1	Chlamydia trachomatis L2b/Canada1		L2b/Canada1					GCF_000319125.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000318585.1	ASM31858v1	Chlamydia trachomatis D/SotonD1		D/SotonD1					Annotation submitted by Sanger Institute	Chromosome	2012-03-15		2
+GCF_000318585.1	ASM31858v1	Chlamydia trachomatis D/SotonD1		D/SotonD1					GCF_000318585.1-RS_2024_06_24	Chromosome	2012-03-15		2
+GCA_000318705.1	ASM31870v1	Chlamydia trachomatis F/SotonF3		F/SotonF3					Annotation submitted by Sanger Institute	Chromosome	2012-03-15		2
+GCF_000318705.1	ASM31870v1	Chlamydia trachomatis F/SotonF3		F/SotonF3					GCF_000318705.1-RS_2024_06_24	Chromosome	2012-03-15		2
+GCA_000318805.1	ASM31880v1	Chlamydia trachomatis K/SotonK1		K/SotonK1					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000318805.1	ASM31880v1	Chlamydia trachomatis K/SotonK1		K/SotonK1					GCF_000318805.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000318745.1	ASM31874v1	Chlamydia trachomatis G/SotonG1		G/SotonG1					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000318745.1	ASM31874v1	Chlamydia trachomatis G/SotonG1		G/SotonG1					GCF_000318745.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000318605.1	ASM31860v1	Chlamydia trachomatis D/SotonD5		D/SotonD5					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000318605.1	ASM31860v1	Chlamydia trachomatis D/SotonD5		D/SotonD5					GCF_000318605.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000319065.1	ASM31906v1	Chlamydia trachomatis L2b/Ams4		L2b/Ams4					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000319065.1	ASM31906v1	Chlamydia trachomatis L2b/Ams4		L2b/Ams4					GCF_000319065.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000319085.1	ASM31908v1	Chlamydia trachomatis L2b/Ams5		L2b/Ams5					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000319085.1	ASM31908v1	Chlamydia trachomatis L2b/Ams5		L2b/Ams5					GCF_000319085.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000318965.1	ASM31896v1	Chlamydia trachomatis L2b/CV204		L2b/CV204					Annotation submitted by Sanger Institute	Chromosome	2012-03-15		2
+GCF_000318965.1	ASM31896v1	Chlamydia trachomatis L2b/CV204		L2b/CV204					GCF_000318965.1-RS_2024_06_24	Chromosome	2012-03-15		2
+GCA_000318945.1	ASM31894v1	Chlamydia trachomatis L2b/LST		L2b/LST					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000318945.1	ASM31894v1	Chlamydia trachomatis L2b/LST		L2b/LST					GCF_000318945.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_000319025.1	ASM31902v1	Chlamydia trachomatis L2b/Ams2		L2b/Ams2					Annotation submitted by Sanger Institute	Chromosome	2012-03-13		2
+GCF_000319025.1	ASM31902v1	Chlamydia trachomatis L2b/Ams2		L2b/Ams2					GCF_000319025.1-RS_2024_06_24	Chromosome	2012-03-13		2
+GCA_021055705.1	ASM2105570v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1201					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055705.1	ASM2105570v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1201					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053825.1	ASM2105382v1	Chlamydia trachomatis		KU2043c768-215					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053825.1	ASM2105382v1	Chlamydia trachomatis		KU2043c768-215					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055045.1	ASM2105504v1	Chlamydia trachomatis		KU2043c768-137					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055045.1	ASM2105504v1	Chlamydia trachomatis		KU2043c768-137					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021047745.1	ASM2104774v1	Chlamydia trachomatis		KU2043c259-8014					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021047745.1	ASM2104774v1	Chlamydia trachomatis		KU2043c259-8014					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054965.1	ASM2105496v1	Chlamydia trachomatis		KU2043c104-141					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054965.1	ASM2105496v1	Chlamydia trachomatis		KU2043c104-141					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021056245.1	ASM2105624v1	Chlamydia trachomatis		TC0411::TnxD/tetR-103					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021056245.1	ASM2105624v1	Chlamydia trachomatis		TC0411::TnxD/tetR-103					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021056065.1	ASM2105606v1	Chlamydia trachomatis		TC0411:TnxD/tetR-296					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021056065.1	ASM2105606v1	Chlamydia trachomatis		TC0411:TnxD/tetR-296					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021056165.1	ASM2105616v1	Chlamydia trachomatis		TC0431::TnxD/tetR-106					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021056165.1	ASM2105616v1	Chlamydia trachomatis		TC0431::TnxD/tetR-106					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049465.1	ASM2104946v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-768					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049465.1	ASM2104946v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-768					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049425.1	ASM2104942v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-821					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049425.1	ASM2104942v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-821					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050625.1	ASM2105062v1	Chlamydia trachomatis		TC0435::TncL2/tetR-427					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050625.1	ASM2105062v1	Chlamydia trachomatis		TC0435::TncL2/tetR-427					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055905.1	ASM2105590v1	Chlamydia trachomatis		TC0438::TncL2/tetR-101					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055905.1	ASM2105590v1	Chlamydia trachomatis		TC0438::TncL2/tetR-101					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055365.1	ASM2105536v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1306					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055365.1	ASM2105536v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1306					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055645.1	ASM2105564v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1219					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055645.1	ASM2105564v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1219					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053985.1	ASM2105398v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1705					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053985.1	ASM2105398v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1705					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055305.1	ASM2105530v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1323					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055305.1	ASM2105530v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1323					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049345.1	ASM2104934v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-269					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049345.1	ASM2104934v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-269					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049405.1	ASM2104940v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-826					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049405.1	ASM2104940v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-826					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050805.1	ASM2105080v1	Chlamydia trachomatis		TC0435::TncL2/tetR-39					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050805.1	ASM2105080v1	Chlamydia trachomatis		TC0435::TncL2/tetR-39					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053365.1	ASM2105336v1	Chlamydia trachomatis		TC0435::TncL2/tetR-228					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053365.1	ASM2105336v1	Chlamydia trachomatis		TC0435::TncL2/tetR-228					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054945.1	ASM2105494v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1420					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054945.1	ASM2105494v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1420					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055025.1	ASM2105502v1	Chlamydia trachomatis		TC0411::TncL2/tetR-138					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055025.1	ASM2105502v1	Chlamydia trachomatis		TC0411::TncL2/tetR-138					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055785.1	ASM2105578v1	Chlamydia trachomatis		TC0411::TncL2/tetR-109					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055785.1	ASM2105578v1	Chlamydia trachomatis		TC0411::TncL2/tetR-109					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055825.1	ASM2105582v1	Chlamydia trachomatis		TC0411::TncL2/tetR-104					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055825.1	ASM2105582v1	Chlamydia trachomatis		TC0411::TncL2/tetR-104					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021047645.1	ASM2104764v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-881					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021047645.1	ASM2104764v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-881					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021047725.1	ASM2104772v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-813					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021047725.1	ASM2104772v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-813					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050545.1	ASM2105054v1	Chlamydia trachomatis		TC0438::TncL2/tetR-49					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050545.1	ASM2105054v1	Chlamydia trachomatis		TC0438::TncL2/tetR-49					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053105.1	ASM2105310v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-259					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053105.1	ASM2105310v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-259					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053525.1	ASM2105352v1	Chlamydia trachomatis		TC0435::TncL2/tetR-225					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053525.1	ASM2105352v1	Chlamydia trachomatis		TC0435::TncL2/tetR-225					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054045.1	ASM2105404v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1673					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054045.1	ASM2105404v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1673					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054845.1	ASM2105484v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1560					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054845.1	ASM2105484v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1560					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054865.1	ASM2105486v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1557					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054865.1	ASM2105486v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1557					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055525.1	ASM2105552v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1224					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055525.1	ASM2105552v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1224					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021047685.1	ASM2104768v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-836					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021047685.1	ASM2104768v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-836					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049445.1	ASM2104944v1	Chlamydia trachomatis		KU2043c259-8001					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049445.1	ASM2104944v1	Chlamydia trachomatis		KU2043c259-8001					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049385.1	ASM2104938v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-831					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049385.1	ASM2104938v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-831					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049505.1	ASM2104950v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-734					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049505.1	ASM2104950v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-734					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051185.1	ASM2105118v1	Chlamydia trachomatis		TC0435::TncL2/tetR-376					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051185.1	ASM2105118v1	Chlamydia trachomatis		TC0435::TncL2/tetR-376					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054885.1	ASM2105488v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1540					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054885.1	ASM2105488v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-1540					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050605.1	ASM2105060v1	Chlamydia trachomatis		TC0435::TncL2/tetR-435					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050605.1	ASM2105060v1	Chlamydia trachomatis		TC0435::TncL2/tetR-435					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049485.1	ASM2104948v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-745					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049485.1	ASM2104948v1	Chlamydia trachomatis		TC0431::TnxL2/tetR-745					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053965.1	ASM2105396v1	Chlamydia trachomatis		KU2043					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053965.1	ASM2105396v1	Chlamydia trachomatis		KU2043					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052205.1	ASM2105220v1	Chlamydia trachomatis		KU3106					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052205.1	ASM2105220v1	Chlamydia trachomatis		KU3106					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052145.1	ASM2105214v1	Chlamydia trachomatis		KU3220					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052145.1	ASM2105214v1	Chlamydia trachomatis		KU3220					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051385.1	ASM2105138v1	Chlamydia trachomatis		TC0610::TnxL2/tetR-373					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051385.1	ASM2105138v1	Chlamydia trachomatis		TC0610::TnxL2/tetR-373					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054985.1	ASM2105498v1	Chlamydia trachomatis		TC0610::TnxL2/tetR-14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054985.1	ASM2105498v1	Chlamydia trachomatis		TC0610::TnxL2/tetR-14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055425.1	ASM2105542v1	Chlamydia trachomatis		TC0610::TnxL2/tetR-127					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055425.1	ASM2105542v1	Chlamydia trachomatis		TC0610::TnxL2/tetR-127					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050505.1	ASM2105050v1	Chlamydia trachomatis		TC0610::TnxL2/tetR-14xCM - 53					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050505.1	ASM2105050v1	Chlamydia trachomatis		TC0610::TnxL2/tetR-14xCM - 53					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053125.1	ASM2105312v1	Chlamydia trachomatis		TC0610::TnxL2/tetR-254					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053125.1	ASM2105312v1	Chlamydia trachomatis		TC0610::TnxL2/tetR-254					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050105.1	ASM2105010v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-658					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050105.1	ASM2105010v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-658					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053085.1	ASM2105308v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-26					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053085.1	ASM2105308v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-26					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050705.1	ASM2105070v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-415					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050705.1	ASM2105070v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-415					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021047525.1	ASM2104752v1	Chlamydia trachomatis		D_tet3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021047525.1	ASM2104752v1	Chlamydia trachomatis		D_tet3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053205.1	ASM2105320v1	Chlamydia trachomatis		TC0530::TncL2/tetR-2415					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053205.1	ASM2105320v1	Chlamydia trachomatis		TC0530::TncL2/tetR-2415					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053165.1	ASM2105316v1	Chlamydia trachomatis		TC0530::TncL2/tetR-2435					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053165.1	ASM2105316v1	Chlamydia trachomatis		TC0530::TncL2/tetR-2435					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053185.1	ASM2105318v1	Chlamydia trachomatis		TC0530::TncL2/tetR-2418					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053185.1	ASM2105318v1	Chlamydia trachomatis		TC0530::TncL2/tetR-2418					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021047765.1	ASM2104776v1	Chlamydia trachomatis		TC0259::TnxL2/tetR-744					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021047765.1	ASM2104776v1	Chlamydia trachomatis		TC0259::TnxL2/tetR-744					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050585.1	ASM2105058v1	Chlamydia trachomatis		TC0259::TnxL2/tetR-458					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050585.1	ASM2105058v1	Chlamydia trachomatis		TC0259::TnxL2/tetR-458					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055685.1	ASM2105568v1	Chlamydia trachomatis		TC0257::TnxL2/tetR-1203					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055685.1	ASM2105568v1	Chlamydia trachomatis		TC0257::TnxL2/tetR-1203					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053225.1	ASM2105322v1	Chlamydia trachomatis		TC0530::TncL2/tetR-2414					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053225.1	ASM2105322v1	Chlamydia trachomatis		TC0530::TncL2/tetR-2414					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050425.1	ASM2105042v1	Chlamydia trachomatis		TC0575::TncL2/tetR-6008					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050425.1	ASM2105042v1	Chlamydia trachomatis		TC0575::TncL2/tetR-6008					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050205.1	ASM2105020v1	Chlamydia trachomatis		TC0575::TncL2/tetR-6088					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050205.1	ASM2105020v1	Chlamydia trachomatis		TC0575::TncL2/tetR-6088					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050285.1	ASM2105028v1	Chlamydia trachomatis		TC0575::TncL2/tetR-6041					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050285.1	ASM2105028v1	Chlamydia trachomatis		TC0575::TncL2/tetR-6041					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053145.1	ASM2105314v1	Chlamydia trachomatis		TC0530::TncL2/tetR-2457					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053145.1	ASM2105314v1	Chlamydia trachomatis		TC0530::TncL2/tetR-2457					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052085.1	ASM2105208v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-347					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052085.1	ASM2105208v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-347					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050745.1	ASM2105074v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-412					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050745.1	ASM2105074v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-412					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051525.1	ASM2105152v1	Chlamydia trachomatis		TC0212::TncL2/tetR-3666					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051525.1	ASM2105152v1	Chlamydia trachomatis		TC0212::TncL2/tetR-3666					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055745.1	ASM2105574v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1121					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055745.1	ASM2105574v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1121					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055865.1	ASM2105586v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1029					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055865.1	ASM2105586v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1029					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050765.1	ASM2105076v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-4102					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050765.1	ASM2105076v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-4102					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050665.1	ASM2105066v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-4227					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050665.1	ASM2105066v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-4227					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050685.1	ASM2105068v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-4202					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050685.1	ASM2105068v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-4202					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050725.1	ASM2105072v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-4120					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050725.1	ASM2105072v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-4120					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055005.1	ASM2105500v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1393					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055005.1	ASM2105500v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1393					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055185.1	ASM2105518v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1324					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055185.1	ASM2105518v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1324					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055725.1	ASM2105572v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1123					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055725.1	ASM2105572v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1123					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055765.1	ASM2105576v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1113					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055765.1	ASM2105576v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1113					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055885.1	ASM2105588v1	Chlamydia trachomatis		TC0189::TncL2/tetR-102					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055885.1	ASM2105588v1	Chlamydia trachomatis		TC0189::TncL2/tetR-102					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053945.1	ASM2105394v1	Chlamydia trachomatis		TC0828::TncL2/tetR-2104					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053945.1	ASM2105394v1	Chlamydia trachomatis		TC0828::TncL2/tetR-2104					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054825.1	ASM2105482v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1645					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054825.1	ASM2105482v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1645					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055805.1	ASM2105580v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1046					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055805.1	ASM2105580v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1046					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055845.1	ASM2105584v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1034					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055845.1	ASM2105584v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1034					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055925.1	ASM2105592v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1005					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055925.1	ASM2105592v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-1005					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052125.1	ASM2105212v1	Chlamydia trachomatis		TC0878::TnxL2/tetR-336					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052125.1	ASM2105212v1	Chlamydia trachomatis		TC0878::TnxL2/tetR-336					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052745.1	ASM2105274v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-302					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052745.1	ASM2105274v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-302					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052105.1	ASM2105210v1	Chlamydia trachomatis		TC0189::TncL2/tetR-346					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052105.1	ASM2105210v1	Chlamydia trachomatis		TC0189::TncL2/tetR-346					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053245.1	ASM2105324v1	Chlamydia trachomatis		TC0189::TncL2/tetR-237					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053245.1	ASM2105324v1	Chlamydia trachomatis		TC0189::TncL2/tetR-237					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053445.1	ASM2105344v1	Chlamydia trachomatis		TC0189::TncL2/tetR-227					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053445.1	ASM2105344v1	Chlamydia trachomatis		TC0189::TncL2/tetR-227					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053585.1	ASM2105358v1	Chlamydia trachomatis		TC0828::TncL2/tetR-2246					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053585.1	ASM2105358v1	Chlamydia trachomatis		TC0828::TncL2/tetR-2246					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053925.1	ASM2105392v1	Chlamydia trachomatis		TC0828::TncL2/tetR-2112					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053925.1	ASM2105392v1	Chlamydia trachomatis		TC0828::TncL2/tetR-2112					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052945.1	ASM2105294v1	Chlamydia trachomatis		TC0189::TncL2/tetR-299					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052945.1	ASM2105294v1	Chlamydia trachomatis		TC0189::TncL2/tetR-299					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052225.1	ASM2105222v1	Chlamydia trachomatis		TC0189::TncL2/tetR-307					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052225.1	ASM2105222v1	Chlamydia trachomatis		TC0189::TncL2/tetR-307					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052165.1	ASM2105216v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-322					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052165.1	ASM2105216v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-322					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050565.1	ASM2105056v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-473					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050565.1	ASM2105056v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-473					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055065.1	ASM2105506v1	Chlamydia trachomatis		TC0189::TncL2/tetR-1343					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055065.1	ASM2105506v1	Chlamydia trachomatis		TC0189::TncL2/tetR-1343					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050525.1	ASM2105052v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-499					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050525.1	ASM2105052v1	Chlamydia trachomatis		TC0865-IGR-TC0866::TncL2/tetR-499					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050645.1	ASM2105064v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-4243					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050645.1	ASM2105064v1	Chlamydia trachomatis		TC0080-IGR-TC0081::TncL2/tetR-4243					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051505.1	ASM2105150v1	Chlamydia trachomatis		TC0212::TncL2/tetR-3686					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051505.1	ASM2105150v1	Chlamydia trachomatis		TC0212::TncL2/tetR-3686					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053065.1	ASM2105306v1	Chlamydia trachomatis		TC0212::TncL2/tetR-2649					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053065.1	ASM2105306v1	Chlamydia trachomatis		TC0212::TncL2/tetR-2649					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052185.1	ASM2105218v1	Chlamydia trachomatis		TC0189::TncL2/tetR-317					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052185.1	ASM2105218v1	Chlamydia trachomatis		TC0189::TncL2/tetR-317					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052865.1	ASM2105286v1	Chlamydia trachomatis		TC0257::TnxL2/tetR-301					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052865.1	ASM2105286v1	Chlamydia trachomatis		TC0257::TnxL2/tetR-301					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050865.1	ASM2105086v1	Chlamydia trachomatis		TC0019-IGR-TC0020::TncL2/tetR-3814					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050865.1	ASM2105086v1	Chlamydia trachomatis		TC0019-IGR-TC0020::TncL2/tetR-3814					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050125.1	ASM2105012v1	Chlamydia trachomatis		TC0913-IGR-TC0914::TncL2/tetR-6389					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050125.1	ASM2105012v1	Chlamydia trachomatis		TC0913-IGR-TC0914::TncL2/tetR-6389					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050185.1	ASM2105018v1	Chlamydia trachomatis		TC0913-IGR-TC0914::TncL2/tetR-6309					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050185.1	ASM2105018v1	Chlamydia trachomatis		TC0913-IGR-TC0914::TncL2/tetR-6309					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053665.1	ASM2105366v1	Chlamydia trachomatis		TC0828::TncL2/tetR-2220					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053665.1	ASM2105366v1	Chlamydia trachomatis		TC0828::TncL2/tetR-2220					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050165.1	ASM2105016v1	Chlamydia trachomatis		TC0913-IGR-TC0914::TncL2/tetR-6353					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050165.1	ASM2105016v1	Chlamydia trachomatis		TC0913-IGR-TC0914::TncL2/tetR-6353					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050145.1	ASM2105014v1	Chlamydia trachomatis		TC0913-IGR-TC0914::TncL2/tetR-6362					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050145.1	ASM2105014v1	Chlamydia trachomatis		TC0913-IGR-TC0914::TncL2/tetR-6362					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054905.1	ASM2105490v1	Chlamydia trachomatis		TC0189::TncL2/tetR-1503					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054905.1	ASM2105490v1	Chlamydia trachomatis		TC0189::TncL2/tetR-1503					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051725.1	ASM2105172v1	Chlamydia trachomatis		TC0212::TncL2/tetR-3539					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051725.1	ASM2105172v1	Chlamydia trachomatis		TC0212::TncL2/tetR-3539					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051485.1	ASM2105148v1	Chlamydia trachomatis		TC0212::TncL2/tetR-3694					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051485.1	ASM2105148v1	Chlamydia trachomatis		TC0212::TncL2/tetR-3694					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054925.1	ASM2105492v1	Chlamydia trachomatis		TC0189::TncL2/tetR-145					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054925.1	ASM2105492v1	Chlamydia trachomatis		TC0189::TncL2/tetR-145					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050845.1	ASM2105084v1	Chlamydia trachomatis		TC0019-IGR-TC0020::TncL2/tetR-3834					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050845.1	ASM2105084v1	Chlamydia trachomatis		TC0019-IGR-TC0020::TncL2/tetR-3834					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053005.1	ASM2105300v1	Chlamydia trachomatis		TC0302::TncL2/tetR-28					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053005.1	ASM2105300v1	Chlamydia trachomatis		TC0302::TncL2/tetR-28					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053265.1	ASM2105326v1	Chlamydia trachomatis		TC0302::TncL2/tetR-2343					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053265.1	ASM2105326v1	Chlamydia trachomatis		TC0302::TncL2/tetR-2343					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054025.1	ASM2105402v1	Chlamydia trachomatis		TC0189::TncL2/tetR-1692					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054025.1	ASM2105402v1	Chlamydia trachomatis		TC0189::TncL2/tetR-1692					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053905.1	ASM2105390v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-212					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053905.1	ASM2105390v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-212					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050785.1	ASM2105078v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-403					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050785.1	ASM2105078v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-403					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049365.1	ASM2104936v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-9					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049365.1	ASM2104936v1	Chlamydia trachomatis		TC0657::TnxL2/tetR-9					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051545.1	ASM2105154v1	Chlamydia trachomatis		TC0212::TncL2/tetR-3660					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051545.1	ASM2105154v1	Chlamydia trachomatis		TC0212::TncL2/tetR-3660					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052065.1	ASM2105206v1	Chlamydia trachomatis		TC0743::TncL2/tetR-348					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052065.1	ASM2105206v1	Chlamydia trachomatis		TC0743::TncL2/tetR-348					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053725.1	ASM2105372v1	Chlamydia trachomatis		TC0743::TncL2/tetR-2180					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053725.1	ASM2105372v1	Chlamydia trachomatis		TC0743::TncL2/tetR-2180					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054005.1	ASM2105400v1	Chlamydia trachomatis		TC0189::TncL2/tetR-1696					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054005.1	ASM2105400v1	Chlamydia trachomatis		TC0189::TncL2/tetR-1696					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021054805.1	ASM2105480v1	Chlamydia trachomatis		TC0189::TncL2/tetR-1650					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021054805.1	ASM2105480v1	Chlamydia trachomatis		TC0189::TncL2/tetR-1650					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021053045.1	ASM2105304v1	Chlamydia trachomatis		TC0326::TnxL2/tetR-27					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021053045.1	ASM2105304v1	Chlamydia trachomatis		TC0326::TnxL2/tetR-27					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051685.1	ASM2105168v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3549					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051685.1	ASM2105168v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3549					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050065.1	ASM2105006v1	Chlamydia trachomatis		TC0693::TncL2/tetR-6801					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050065.1	ASM2105006v1	Chlamydia trachomatis		TC0693::TncL2/tetR-6801					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051865.1	ASM2105186v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3516					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051865.1	ASM2105186v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3516					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049745.1	ASM2104974v1	Chlamydia trachomatis		TC0693::TncL2/tetR-6903					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049745.1	ASM2104974v1	Chlamydia trachomatis		TC0693::TncL2/tetR-6903					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051565.1	ASM2105156v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3594					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051565.1	ASM2105156v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3594					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050985.1	ASM2105098v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3796					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050985.1	ASM2105098v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3796					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051645.1	ASM2105164v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3566					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051645.1	ASM2105164v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3566					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051585.1	ASM2105158v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3583					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051585.1	ASM2105158v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3583					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051665.1	ASM2105166v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3557					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051665.1	ASM2105166v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3557					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051745.1	ASM2105174v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3536					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051745.1	ASM2105174v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3536					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051985.1	ASM2105198v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3509					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051985.1	ASM2105198v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3509					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021050825.1	ASM2105082v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3837					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021050825.1	ASM2105082v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3837					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051285.1	ASM2105128v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3750					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051285.1	ASM2105128v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3750					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051625.1	ASM2105162v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3572					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051625.1	ASM2105162v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3572					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049945.1	ASM2104994v1	Chlamydia trachomatis		TC0693::TncL2/tetR-6833					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049945.1	ASM2104994v1	Chlamydia trachomatis		TC0693::TncL2/tetR-6833					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051165.1	ASM2105116v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3767					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051165.1	ASM2105116v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3767					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051705.1	ASM2105170v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3543					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051705.1	ASM2105170v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3543					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021052045.1	ASM2105204v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3501					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021052045.1	ASM2105204v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3501					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051605.1	ASM2105160v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3580					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051605.1	ASM2105160v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3580					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049625.1	ASM2104962v1	Chlamydia trachomatis		TC0693::TncL2/tetR-6936					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049625.1	ASM2104962v1	Chlamydia trachomatis		TC0693::TncL2/tetR-6936					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021051105.1	ASM2105110v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3772					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021051105.1	ASM2105110v1	Chlamydia trachomatis		TC0693::TncL2/tetR-3772					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021049805.1	ASM2104980v1	Chlamydia trachomatis		TC0693::TncL2/tetR-6882					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021049805.1	ASM2104980v1	Chlamydia trachomatis		TC0693::TncL2/tetR-6882					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021055945.1	ASM2105594v1	Chlamydia trachomatis		TC0031::TnxL2/rifR-38					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021055945.1	ASM2105594v1	Chlamydia trachomatis		TC0031::TnxL2/rifR-38					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021047405.1	ASM2104740v1	Chlamydia trachomatis		L2_rif74					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021047405.1	ASM2104740v1	Chlamydia trachomatis		L2_rif74					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_021056265.1	ASM2105626v1	Chlamydia trachomatis		TC0350::TncL2/tetR-936					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCF_021056265.1	ASM2105626v1	Chlamydia trachomatis		TC0350::TncL2/tetR-936					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-12-06		1
+GCA_001729825.1	ASM172982v1	Chlamydia trachomatis		SB002739					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2016-09-16		2

@@ -1,0 +1,355 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_003013675.1	ASM301367v1	Prescottella equi		DSSKP-R-001					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-03-22		3
+GCF_003013675.1	ASM301367v1	Prescottella equi		DSSKP-R-001					GCF_003013675.1-RS_2024_10_23	Complete Genome	2018-03-22		3
+GCA_030324145.1	ASM3032414v1	Prescottella equi		WH99					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-06-22		3
+GCF_030324145.1	ASM3032414v1	Prescottella equi		WH99					GCF_030324145.1-RS_2024_06_22	Complete Genome	2023-06-22		3
+GCA_002094405.3	ASM209440v3	Prescottella equi		PAM2287					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-04-21		4
+GCF_002094405.3	ASM209440v3	Prescottella equi		PAM2287					GCF_002094405.3-RS_2024_05_11	Complete Genome	2022-04-21		4
+GCA_019704055.1	ASM1970405v1	Prescottella equi		JID03-46					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2021-07-12		2
+GCF_019704055.1	ASM1970405v1	Prescottella equi		JID03-46					GCF_019704055.1-RS_2025_03_23	Complete Genome	2021-07-12		2
+GCA_021654675.1	ASM2165467v1	Prescottella equi		ATCC 33701					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2021-11-19		2
+GCF_021654675.1	ASM2165467v1	Prescottella equi		ATCC 33701					GCF_021654675.1-RS_2025_02_07	Complete Genome	2021-11-19		2
+GCA_029220085.1	ASM2922008v1	Prescottella equi		BJ13						Complete Genome	2023-03-15		2
+GCF_029220085.1	ASM2922008v1	Prescottella equi		BJ13					GCF_029220085.1-RS_2025_04_03	Complete Genome	2023-03-15		2
+GCA_016025875.1	ASM1602587v1	Prescottella equi		FDAARGOS_952					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-12-14		1
+GCF_016025875.1	ASM1602587v1	Prescottella equi		FDAARGOS_952					GCF_016025875.1-RS_2025_02_07	Complete Genome	2020-12-14		1
+GCA_019703915.1	ASM1970391v1	Prescottella equi		JCM94-14					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2021-07-12		2
+GCF_019703915.1	ASM1970391v1	Prescottella equi		JCM94-14					GCF_019703915.1-RS_2025_02_07	Complete Genome	2021-07-12		2
+GCA_044865165.1	ASM4486516v1	Prescottella equi		YW-05					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2024-11-13		3
+GCF_044865165.1	ASM4486516v1	Prescottella equi		YW-05					GCF_044865165.1-RS_2024_11_14	Complete Genome	2024-11-20		3
+GCA_022691665.1	ASM2269166v1	Prescottella equi		P2120831					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-24		1
+GCF_022691665.1	ASM2269166v1	Prescottella equi		P2120831					GCF_022691665.1-RS_2024_04_30	Complete Genome	2022-03-24		1
+GCA_022691685.1	ASM2269168v1	Prescottella equi		P2117036					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-03-24		1
+GCF_022691685.1	ASM2269168v1	Prescottella equi		P2117036					GCF_022691685.1-RS_2024_04_30	Complete Genome	2022-03-24		1
+GCA_019704075.1	ASM1970407v1	Prescottella equi		JID03-56					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2021-07-12		2
+GCF_019704075.1	ASM1970407v1	Prescottella equi		JID03-56					GCF_019704075.1-RS_2025_03_23	Complete Genome	2021-07-12		2
+GCA_019703995.1	ASM1970399v1	Prescottella equi		JCM94-31					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2021-07-12		3
+GCF_019703995.1	ASM1970399v1	Prescottella equi		JCM94-31					GCF_019703995.1-RS_2025_03_23	Complete Genome	2021-07-12		3
+GCA_007197835.1	ASM719783v1	Prescottella equi		WY					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-07-21		2
+GCF_007197835.1	ASM719783v1	Prescottella equi		WY					GCF_007197835.1-RS_2025_03_13	Complete Genome	2019-07-21		2
+GCA_019703975.1	ASM1970397v1	Prescottella equi		JCM94-27					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2021-07-12		2
+GCF_019703975.1	ASM1970397v1	Prescottella equi		JCM94-27					GCF_019703975.1-RS_2025_02_07	Complete Genome	2021-07-12		2
+GCA_019704015.1	ASM1970401v1	Prescottella equi		JCM94-3					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2021-07-12		2
+GCF_019704015.1	ASM1970401v1	Prescottella equi		JCM94-3					GCF_019704015.1-RS_2025_02_07	Complete Genome	2021-07-12		2
+GCA_022179365.1	ASM2217936v1	Prescottella equi		U19					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2022-01-27		2
+GCF_022179365.1	ASM2217936v1	Prescottella equi		U19					GCF_022179365.1-RS_2025_03_23	Complete Genome	2022-01-27		2
+GCA_000196695.1	ASM19669v1	Prescottella equi 103S		103S					Annotation submitted by IREC (International Rhodococcus equi Genome Consortium)	Complete Genome	2010-11-11		1
+GCF_000196695.1	ASM19669v1	Prescottella equi 103S		103S					GCF_000196695.1-RS_2025_04_03	Complete Genome	2010-11-11		1
+GCA_000164155.2	ASM16415v2	Prescottella equi ATCC 33707		ATCC 33707					Annotation submitted by BCM	Chromosome	2011-03-15	ADNW02	1
+GCF_000164155.2	ASM16415v2	Prescottella equi ATCC 33707		ATCC 33707					GCF_000164155.2-RS_2025_02_02	Chromosome	2011-03-15	ADNW02	1
+GCA_900455845.1	47555_D02	Prescottella equi		NCTC1621					Annotation submitted by SC	Contig	2018-08-01	UGVJ01	3
+GCF_900455845.1	47555_D02	Prescottella equi		NCTC1621					GCF_900455845.1-RS_2025_02_07	Contig	2018-08-01	UGVJ01	3
+GCA_002094305.1	ASM209430v1	Prescottella equi		DSM 20307					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTX01	37
+GCF_002094305.1	ASM209430v1	Prescottella equi		DSM 20307					GCF_002094305.1-RS_2025_03_11	Contig	2017-04-17	LWTX01	37
+GCA_001646645.1	ASM164664v1	Prescottella equi		DSM 20295						Contig	2016-05-18	LRRF01	279
+GCF_001646645.1	ASM164664v1	Prescottella equi		DSM 20295					GCF_001646645.1-RS_2025_02_02	Contig	2016-05-18	LRRF01	279
+GCA_001552575.1	ASM155257v1	Prescottella equi NBRC 101255 = C 7		NBRC 101255						Contig	2016-02-06	BCRL01	48
+GCF_001552575.1	ASM155257v1	Prescottella equi NBRC 101255 = C 7		NBRC 101255					GCF_001552575.1-RS_2024_08_12	Contig	2016-02-06	BCRL01	48
+GCA_000473915.1	Prescottia equi Genome sequencing	Prescottella equi NBRC 101255 = C 7		C 7					Annotation submitted by University of Strathclyde	Contig	2013-10-09	APJC01	48
+GCF_000473915.1	Prescottia equi Genome sequencing	Prescottella equi NBRC 101255 = C 7		C 7					GCF_000473915.1-RS_2025_04_03	Contig	2013-10-09	APJC01	48
+GCA_900455885.1	52488_D09	Prescottella equi		NCTC5650					Annotation submitted by SC	Contig	2018-08-01	UGVG01	7
+GCF_900455885.1	52488_D09	Prescottella equi		NCTC5650					GCF_900455885.1-RS_2024_10_12	Contig	2018-08-01	UGVG01	7
+GCA_002094445.1	ASM209444v1	Prescottella equi		PAM2012					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTY01	31
+GCF_002094445.1	ASM209444v1	Prescottella equi		PAM2012					GCF_002094445.1-RS_2025_03_11	Contig	2017-04-17	LWTY01	31
+GCA_002095235.1	ASM209523v1	Prescottella equi		PAM1533					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWIA01	82
+GCF_002095235.1	ASM209523v1	Prescottella equi		PAM1533					GCF_002095235.1-RS_2025_03_11	Contig	2017-04-18	LWIA01	82
+GCA_017788775.1	ASM1778877v1	Prescottella equi		PAM2281					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-04-05	MULT01	38
+GCF_017788775.1	ASM1778877v1	Prescottella equi		PAM2281					GCF_017788775.1-RS_2024_08_29	Contig	2021-04-05	MULT01	38
+GCA_025612075.1	ASM2561207v1	Prescottella equi		PAM2578					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2022-10-06	JAJNNG01	29
+GCF_025612075.1	ASM2561207v1	Prescottella equi		PAM2578					GCF_025612075.1-RS_2024_12_02	Scaffold	2022-10-06	JAJNNG01	29
+GCA_002095125.1	ASM209512v1	Prescottella equi		PAM1357					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWHV01	24
+GCF_002095125.1	ASM209512v1	Prescottella equi		PAM1357					GCF_002095125.1-RS_2025_03_11	Contig	2017-04-18	LWHV01	24
+GCA_002095185.1	ASM209518v1	Prescottella equi		PAM1475					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWHY01	60
+GCF_002095185.1	ASM209518v1	Prescottella equi		PAM1475					GCF_002095185.1-RS_2025_03_11	Contig	2017-04-18	LWHY01	60
+GCA_002078535.1	ASM207853v1	Prescottella equi		PAM1572					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-04	LXFI01	29
+GCF_002078535.1	ASM207853v1	Prescottella equi		PAM1572					GCF_002078535.1-RS_2025_02_05	Contig	2017-04-04	LXFI01	29
+GCA_002095085.1	ASM209508v1	Prescottella equi		PAM1340					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWHT01	25
+GCF_002095085.1	ASM209508v1	Prescottella equi		PAM1340					GCF_002095085.1-RS_2025_03_11	Contig	2017-04-18	LWHT01	25
+GCA_022271395.1	ASM2227139v1	Prescottella equi		CHPC 1.8375						Scaffold	2022-02-16	JAJENO01	17
+GCF_022271395.1	ASM2227139v1	Prescottella equi		CHPC 1.8375					GCF_022271395.1-RS_2024_08_29	Scaffold	2022-02-16	JAJENO01	17
+GCA_040545015.1	ASM4054501v1	Prescottella equi		2018					Annotation submitted by DOE Joint Genome Institute	Contig	2024-07-08	JBEPLC01	22
+GCF_040545015.1	ASM4054501v1	Prescottella equi		2018					GCF_040545015.1-RS_2024_07_09	Contig	2024-07-08	JBEPLC01	22
+GCA_022271335.1	ASM2227133v1	Prescottella equi		CHPC 1.8384						Scaffold	2022-02-16	JAJENL01	10
+GCF_022271335.1	ASM2227133v1	Prescottella equi		CHPC 1.8384					GCF_022271335.1-RS_2024_08_29	Scaffold	2022-02-16	JAJENL01	10
+GCA_022271345.1	ASM2227134v1	Prescottella equi		CHPC 1.8383						Scaffold	2022-02-16	JAJENM01	16
+GCF_022271345.1	ASM2227134v1	Prescottella equi		CHPC 1.8383					GCF_022271345.1-RS_2024_08_29	Scaffold	2022-02-16	JAJENM01	16
+GCA_002095175.1	ASM209517v1	Prescottella equi		PAM1216					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWHS01	41
+GCF_002095175.1	ASM209517v1	Prescottella equi		PAM1216					GCF_002095175.1-RS_2025_03_11	Contig	2017-04-18	LWHS01	41
+GCA_002095195.1	ASM209519v1	Prescottella equi		PAM1422					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWHX01	41
+GCF_002095195.1	ASM209519v1	Prescottella equi		PAM1422					GCF_002095195.1-RS_2025_03_11	Contig	2017-04-18	LWHX01	41
+GCA_002095295.1	ASM209529v1	Prescottella equi		PAM1637					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWHR01	45
+GCF_002095295.1	ASM209529v1	Prescottella equi		PAM1637					GCF_002095295.1-RS_2025_03_11	Contig	2017-04-18	LWHR01	45
+GCA_002078515.1	ASM207851v1	Prescottella equi		PAM1600					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-04	LXFG01	41
+GCF_002078515.1	ASM207851v1	Prescottella equi		PAM1600					GCF_002078515.1-RS_2025_02_05	Contig	2017-04-04	LXFG01	41
+GCA_002078625.1	ASM207862v1	Prescottella equi		PAM1593					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-04	LXFH01	49
+GCF_002078625.1	ASM207862v1	Prescottella equi		PAM1593					GCF_002078625.1-RS_2025_02_05	Contig	2017-04-04	LXFH01	49
+GCA_002095045.1	ASM209504v1	Prescottella equi		PAM1271					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWIC01	41
+GCF_002095045.1	ASM209504v1	Prescottella equi		PAM1271					GCF_002095045.1-RS_2024_04_30	Contig	2017-04-18	LWIC01	41
+GCA_002094235.1	ASM209423v1	Prescottella equi		PAM1643					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTP01	31
+GCF_002094235.1	ASM209423v1	Prescottella equi		PAM1643					GCF_002094235.1-RS_2025_03_11	Contig	2017-04-17	LWTP01	31
+GCA_002094295.1	ASM209429v1	Prescottella equi		PAM2282					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTT01	41
+GCF_002094295.1	ASM209429v1	Prescottella equi		PAM2282					GCF_002094295.1-RS_2025_03_11	Contig	2017-04-17	LWTT01	41
+GCA_002078545.1	ASM207854v1	Prescottella equi		PAM1204					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-04	LWBN01	42
+GCF_002078545.1	ASM207854v1	Prescottella equi		PAM1204					GCF_002078545.1-RS_2025_02_05	Contig	2017-04-04	LWBN01	42
+GCA_017788825.1	ASM1778882v1	Prescottella equi		PAM2286					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-04-05	MULX01	70
+GCF_017788825.1	ASM1778882v1	Prescottella equi		PAM2286					GCF_017788825.1-RS_2024_08_29	Contig	2021-04-05	MULX01	70
+GCA_017788895.1	ASM1778889v1	Prescottella equi		PAM2283					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-04-05	MULY01	43
+GCF_017788895.1	ASM1778889v1	Prescottella equi		PAM2283					GCF_017788895.1-RS_2024_08_29	Contig	2021-04-05	MULY01	43
+GCA_002094225.1	ASM209422v1	Prescottella equi		PAM2274					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTQ01	44
+GCF_002094225.1	ASM209422v1	Prescottella equi		PAM2274					GCF_002094225.1-RS_2025_03_11	Contig	2017-04-17	LWTQ01	44
+GCA_002095255.1	ASM209525v1	Prescottella equi		PAM1557					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWIB01	34
+GCF_002095255.1	ASM209525v1	Prescottella equi		PAM1557					GCF_002095255.1-RS_2025_03_11	Contig	2017-04-18	LWIB01	34
+GCA_002095035.1	ASM209503v1	Prescottella equi		PAM1354					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWHU01	37
+GCF_002095035.1	ASM209503v1	Prescottella equi		PAM1354					GCF_002095035.1-RS_2025_03_11	Contig	2017-04-18	LWHU01	37
+GCA_002095155.1	ASM209515v1	Prescottella equi		PAM1496					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWHZ01	41
+GCF_002095155.1	ASM209515v1	Prescottella equi		PAM1496					GCF_002095155.1-RS_2025_03_11	Contig	2017-04-18	LWHZ01	41
+GCA_002094375.1	ASM209437v1	Prescottella equi		PAM2279					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTS01	32
+GCF_002094375.1	ASM209437v1	Prescottella equi		PAM2279					GCF_002094375.1-RS_2025_03_11	Contig	2017-04-17	LWTS01	32
+GCA_002095115.1	ASM209511v1	Prescottella equi		PAM1413					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-18	LWHW01	39
+GCF_002095115.1	ASM209511v1	Prescottella equi		PAM1413					GCF_002095115.1-RS_2025_03_11	Contig	2017-04-18	LWHW01	39
+GCA_017117015.1	ASM1711701v1	Prescottella equi		PAM2296						Contig	2021-03-01	MVDR01	46
+GCF_017117015.1	ASM1711701v1	Prescottella equi		PAM2296					GCF_017117015.1-RS_2024_08_29	Contig	2021-03-01	MVDR01	46
+GCA_017117085.1	ASM1711708v1	Prescottella equi		PAM2293						Contig	2021-03-01	MVDU01	47
+GCF_017117085.1	ASM1711708v1	Prescottella equi		PAM2293					GCF_017117085.1-RS_2024_08_29	Contig	2021-03-01	MVDU01	47
+GCA_017116965.1	ASM1711696v1	Prescottella equi		PAM2297						Contig	2021-03-01	MUXJ01	46
+GCF_017116965.1	ASM1711696v1	Prescottella equi		PAM2297					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-03-01	MUXJ01	46
+GCA_030756575.1	ASM3075657v1	Prescottella equi		NHVDL-23-2349					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-08-16	JAVBWU01	29
+GCF_030756575.1	ASM3075657v1	Prescottella equi		NHVDL-23-2349					GCF_030756575.1-RS_2024_08_16	Contig	2023-08-16	JAVBWU01	29
+GCA_017117065.1	ASM1711706v1	Prescottella equi		PAM2292						Contig	2021-03-01	MVDT01	50
+GCF_017117065.1	ASM1711706v1	Prescottella equi		PAM2292					GCF_017117065.1-RS_2024_08_29	Contig	2021-03-01	MVDT01	50
+GCA_017788765.1	ASM1778876v1	Prescottella equi		PAM2275					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-04-05	MULU01	56
+GCF_017788765.1	ASM1778876v1	Prescottella equi		PAM2275					GCF_017788765.1-RS_2024_08_29	Contig	2021-04-05	MULU01	56
+GCA_017788885.1	ASM1778888v1	Prescottella equi		PAM2277					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-04-05	MUMB01	63
+GCF_017788885.1	ASM1778888v1	Prescottella equi		PAM2277					GCF_017788885.1-RS_2024_08_29	Contig	2021-04-05	MUMB01	63
+GCA_048957755.1	ASM4895775v1	Prescottella equi		As16					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-03-25	JARCRP01	45
+GCF_048957755.1	ASM4895775v1	Prescottella equi		As16					GCF_048957755.1-RS_2025_03_28	Contig	2025-03-25	JARCRP01	45
+GCA_002094395.1	ASM209439v1	Prescottella equi		PAM2285					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTU01	40
+GCF_002094395.1	ASM209439v1	Prescottella equi		PAM2285					GCF_002094395.1-RS_2025_03_11	Contig	2017-04-17	LWTU01	40
+GCA_017117025.1	ASM1711702v1	Prescottella equi		PAM2291						Contig	2021-03-01	MVDS01	45
+GCF_017117025.1	ASM1711702v1	Prescottella equi		PAM2291					GCF_017117025.1-RS_2024_08_29	Contig	2021-03-01	MVDS01	45
+GCA_017788865.1	ASM1778886v1	Prescottella equi		PAM2284					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-04-05	MULZ01	55
+GCF_017788865.1	ASM1778886v1	Prescottella equi		PAM2284					GCF_017788865.1-RS_2024_08_29	Contig	2021-04-05	MULZ01	55
+GCA_017116975.1	ASM1711697v1	Prescottella equi		PAM2289						Contig	2021-03-01	MUXK01	45
+GCF_017116975.1	ASM1711697v1	Prescottella equi		PAM2289					GCF_017116975.1-RS_2024_08_29	Contig	2021-03-01	MUXK01	45
+GCA_017117005.1	ASM1711700v1	Prescottella equi		PAM2295						Contig	2021-03-01	MVDQ01	93
+GCF_017117005.1	ASM1711700v1	Prescottella equi		PAM2295					GCF_017117005.1-RS_2024_08_29	Contig	2021-03-01	MVDQ01	93
+GCA_017788845.1	ASM1778884v1	Prescottella equi		PAM2280					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-04-05	MULW01	42
+GCF_017788845.1	ASM1778884v1	Prescottella equi		PAM2280					GCF_017788845.1-RS_2024_08_29	Contig	2021-04-05	MULW01	42
+GCA_002094325.1	ASM209432v1	Prescottella equi		PAM2288					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTW01	182
+GCF_002094325.1	ASM209432v1	Prescottella equi		PAM2288					GCF_002094325.1-RS_2025_03_11	Contig	2017-04-17	LWTW01	182
+GCA_002094265.1	ASM209426v1	Prescottella equi		PAM1571					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTO01	61
+GCF_002094265.1	ASM209426v1	Prescottella equi		PAM1571					GCF_002094265.1-RS_2025_03_11	Contig	2017-04-17	LWTO01	61
+GCA_022271375.1	ASM2227137v1	Prescottella equi		CHPC 1.8376						Scaffold	2022-02-16	JAJENN01	19
+GCF_022271375.1	ASM2227137v1	Prescottella equi		CHPC 1.8376					GCF_022271375.1-RS_2024_08_29	Scaffold	2022-02-16	JAJENN01	19
+GCA_001646885.1	re11	Prescottella equi		N1288						Contig	2016-05-18	LRQY01	47
+GCF_001646885.1	re11	Prescottella equi		N1288					GCF_001646885.1-RS_2024_10_12	Contig	2016-05-18	LRQY01	47
+GCA_001646925.1	re13	Prescottella equi		N1301						Contig	2016-05-18	LRRA01	61
+GCF_001646925.1	re13	Prescottella equi		N1301					GCF_001646925.1-RS_2024_10_12	Contig	2016-05-18	LRRA01	61
+GCA_016921075.1	ASM1692107v1	Prescottella equi		ATCC 13557					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-23	JAFFSZ01	173
+GCF_016921075.1	ASM1692107v1	Prescottella equi		ATCC 13557					GCF_016921075.1-RS_2024_08_29	Contig	2021-02-23	JAFFSZ01	173
+GCA_022134875.1	ASM2213487v1	Prescottella equi		ATCC 13557						Contig	2022-02-09	JAHWLY01	67
+GCF_022134875.1	ASM2213487v1	Prescottella equi		ATCC 13557					GCF_022134875.1-RS_2024_08_29	Contig	2022-02-09	JAHWLY01	67
+GCA_025612085.1	ASM2561208v1	Prescottella equi		PAM2528					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2022-10-06	JAJNNF01	130
+GCF_025612085.1	ASM2561208v1	Prescottella equi		PAM2528					GCF_025612085.1-RS_2024_10_26	Scaffold	2022-10-06	JAJNNF01	130
+GCA_037173225.1	ASM3717322v1	Prescottella equi		No.17						Scaffold	2024-03-14	JBAOXE01	134
+GCF_037173225.1	ASM3717322v1	Prescottella equi		No.17					GCF_037173225.1-RS_2025_03_15	Scaffold	2024-03-14	JBAOXE01	134
+GCA_001646905.1	re12	Prescottella equi		N1295						Contig	2016-05-18	LRQZ01	156
+GCF_001646905.1	re12	Prescottella equi		N1295					GCF_001646905.1-RS_2024_10_12	Contig	2016-05-18	LRQZ01	156
+GCA_017117125.1	ASM1711712v1	Prescottella equi		PAM2294						Scaffold	2021-03-01	MVDV01	89
+GCF_017117125.1	ASM1711712v1	Prescottella equi		PAM2294					GCF_017117125.1-RS_2024_08_29	Scaffold	2021-03-01	MVDV01	89
+GCA_007679075.1	ASM767907v1	Prescottella equi 103S		DE0128						Scaffold	2019-07-30	VEFT01	211
+GCF_007679075.1	ASM767907v1	Prescottella equi 103S		DE0128					GCF_007679075.1-RS_2024_08_03	Scaffold	2019-07-30	VEFT01	211
+GCA_007672705.1	ASM767270v1	Prescottella equi 103S		DE0411						Scaffold	2019-07-30	VDTB01	28
+GCF_007672705.1	ASM767270v1	Prescottella equi 103S		DE0411					GCF_007672705.1-RS_2024_10_12	Scaffold	2019-07-30	VDTB01	28
+GCA_016879575.2	ASM1687957v2	Prescottella equi		lh_12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-04-21		4
+GCA_019703955.1	ASM1970395v1	Prescottella equi		JCM94-25					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2021-07-12		2
+GCA_019704035.1	ASM1970403v1	Prescottella equi		JID03-27					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2021-07-12		2
+GCA_019703935.1	ASM1970393v1	Prescottella equi		JCM94-16					Annotation submitted by Animal Hygiene, Kitasato University School of Veterinary Medicine	Complete Genome	2021-07-12		2
+GCA_034421555.1	ASM3442155v1	Prescottella equi		134979_2019					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2023-12-16		2
+GCA_012443715.1	ASM1244371v1	Prescottella equi		lh_102_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-16	WVDP01	83
+GCA_012394505.1	ASM1239450v1	Prescottella equi		lh_127_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAW01	19
+GCA_012394935.1	ASM1239493v1	Prescottella equi		lh_86_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBS01	10
+GCA_012395135.1	ASM1239513v1	Prescottella equi		lh_62_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCG01	24
+GCA_012393485.1	ASM1239348v1	Prescottella equi		lh_144_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUYY01	14
+GCA_012394825.1	ASM1239482v1	Prescottella equi		lh_98_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBL01	21
+GCA_012393585.1	ASM1239358v1	Prescottella equi		lh_132_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZB01	11
+GCA_012443815.1	ASM1244381v1	Prescottella equi		lh_41_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-16	WVEI01	139
+GCA_012394865.1	ASM1239486v1	Prescottella equi		lh_94_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBN01	38
+GCA_012393895.1	ASM1239389v1	Prescottella equi		lh_69_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZP01	5
+GCA_012393865.1	ASM1239386v1	Prescottella equi		lh_63_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZR01	23
+GCA_012394555.1	ASM1239455v1	Prescottella equi		lh_122_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAZ01	38
+GCA_016879595.1	ASM1687959v1	Prescottella equi		lh_10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXY01	44
+GCA_012393925.1	ASM1239392v1	Prescottella equi		lh_57_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZS01	3
+GCA_012394405.1	ASM1239440v1	Prescottella equi		lh_136_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAQ01	8
+GCA_012396985.1	ASM1239698v1	Prescottella equi		lh_44_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCR01	44
+GCA_012396705.1	ASM1239670v1	Prescottella equi		lh_68_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCC01	16
+GCA_012396795.1	ASM1239679v1	Prescottella equi		lh_61_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCH01	9
+GCA_012393965.1	ASM1239396v1	Prescottella equi		lh_51_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZU01	26
+GCA_012394465.1	ASM1239446v1	Prescottella equi		lh_133_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAS01	22
+GCA_012394615.1	ASM1239461v1	Prescottella equi		lh_121_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBA01	27
+GCA_012394645.1	ASM1239464v1	Prescottella equi		lh_115_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBD01	25
+GCA_012394385.1	ASM1239438v1	Prescottella equi		lh_139_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAP01	22
+GCA_012396875.1	ASM1239687v1	Prescottella equi		lh_55_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCL01	4
+GCA_012393665.1	ASM1239366v1	Prescottella equi		lh_108_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZG01	49
+GCA_016879055.1	ASM1687905v1	Prescottella equi		lh_45					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUWZ01	62
+GCA_016879555.1	ASM1687955v1	Prescottella equi		lh_8					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXZ01	20
+GCA_012395055.1	ASM1239505v1	Prescottella equi		lh_79_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBX01	13
+GCA_012394335.1	ASM1239433v1	Prescottella equi		lh_140_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAO01	25
+GCA_012394805.1	ASM1239480v1	Prescottella equi		lh_103_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBK01	43
+GCA_012396835.1	ASM1239683v1	Prescottella equi		lh_58_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCJ01	8
+GCA_012393625.1	ASM1239362v1	Prescottella equi		lh_120_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZD01	60
+GCA_012393545.1	ASM1239354v1	Prescottella equi		lh_135_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZA01	23
+GCA_012394545.1	ASM1239454v1	Prescottella equi		lh_125_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAX01	88
+GCA_012394515.1	ASM1239451v1	Prescottella equi		lh_128_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAV01	33
+GCA_012395025.1	ASM1239502v1	Prescottella equi		lh_82_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBV01	12
+GCA_012394445.1	ASM1239444v1	Prescottella equi		lh_131_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAT01	27
+GCA_016879455.1	ASM1687945v1	Prescottella equi		lh_15					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXT01	32
+GCA_012394715.1	ASM1239471v1	Prescottella equi		lh_110_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBF01	77
+GCA_016879515.1	ASM1687951v1	Prescottella equi		lh_16					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXS01	31
+GCA_012393595.1	ASM1239359v1	Prescottella equi		lh_126_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZC01	21
+GCA_016879615.1	ASM1687961v1	Prescottella equi		lh_7					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYA01	30
+GCA_016879695.1	ASM1687969v1	Prescottella equi		lh_3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYE01	29
+GCA_012393685.1	ASM1239368v1	Prescottella equi		lh_99_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZH01	35
+GCA_012396935.1	ASM1239693v1	Prescottella equi		lh_47_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCQ01	18
+GCA_012394475.1	ASM1239447v1	Prescottella equi		lh_130_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAU01	16
+GCA_012396995.1	ASM1239699v1	Prescottella equi		lh_49_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCP01	7
+GCA_016879535.1	ASM1687953v1	Prescottella equi		lh_11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXX01	27
+GCA_012393745.1	ASM1239374v1	Prescottella equi		lh_96_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZI01	34
+GCA_012394845.1	ASM1239484v1	Prescottella equi		lh_95_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBM01	77
+GCA_016879015.1	ASM1687901v1	Prescottella equi		lh_48					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYI01	164
+GCA_012393835.1	ASM1239383v1	Prescottella equi		lh_72_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZO01	63
+GCA_012396855.1	ASM1239685v1	Prescottella equi		lh_56_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCK01	8
+GCA_012393935.1	ASM1239393v1	Prescottella equi		lh_54_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZT01	12
+GCA_012396715.1	ASM1239671v1	Prescottella equi		lh_71_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCB01	16
+GCA_012395165.1	ASM1239516v1	Prescottella equi		lh_67_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCD01	10
+GCA_012396885.1	ASM1239688v1	Prescottella equi		lh_53_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCM01	29
+GCA_012393885.1	ASM1239388v1	Prescottella equi		lh_65_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZQ01	9
+GCA_016879495.1	ASM1687949v1	Prescottella equi		lh_14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXU01	11
+GCA_012396785.1	ASM1239678v1	Prescottella equi		lh_65_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCE01	22
+GCA_012396755.1	ASM1239675v1	Prescottella equi		lh_64_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCF01	11
+GCA_012393985.1	ASM1239398v1	Prescottella equi		lh_45_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZV01	28
+GCA_012396955.1	ASM1239695v1	Prescottella equi		lh_52_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCN01	14
+GCA_012393635.1	ASM1239363v1	Prescottella equi		lh_117_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZE01	53
+GCA_016879035.1	ASM1687903v1	Prescottella equi		lh_46					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUWY01	75
+GCA_012394655.1	ASM1239465v1	Prescottella equi		lh_112_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBE01	29
+GCA_012394765.1	ASM1239476v1	Prescottella equi		lh_106_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBI01	49
+GCA_016879675.1	ASM1687967v1	Prescottella equi		lh_5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYC01	15
+GCA_012443735.1	ASM1244373v1	Prescottella equi		lh_48_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-16	WVDT01	161
+GCA_016874515.1	ASM1687451v1	Prescottella equi		lh_23					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXM01	26
+GCA_012397175.1	ASM1239717v1	Prescottella equi		lh_18_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVDB01	23
+GCA_012394415.1	ASM1239441v1	Prescottella equi		lh_134_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAR01	28
+GCA_012394745.1	ASM1239474v1	Prescottella equi		lh_104_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBJ01	35
+GCA_016874395.1	ASM1687439v1	Prescottella equi		lh_34					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYQ01	90
+GCA_012394665.1	ASM1239466v1	Prescottella equi		lh_116_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBC01	46
+GCA_016879475.1	ASM1687947v1	Prescottella equi		lh_13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXV01	12
+GCA_012397245.1	ASM1239724v1	Prescottella equi		lh_10_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVDF01	27
+GCA_016879715.1	ASM1687971v1	Prescottella equi		lh_2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYF01	27
+GCA_016879635.1	ASM1687963v1	Prescottella equi		lh_6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYB01	20
+GCA_016879295.1	ASM1687929v1	Prescottella equi		lh_22					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXN01	120
+GCA_012394775.1	ASM1239477v1	Prescottella equi		lh_107_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBH01	54
+GCA_012394605.1	ASM1239460v1	Prescottella equi		lh_118_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBB01	45
+GCA_016879335.1	ASM1687933v1	Prescottella equi		lh_20					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXO01	46
+GCA_012397335.1	ASM1239733v1	Prescottella equi		lh_6_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVDH01	25
+GCA_012394575.1	ASM1239457v1	Prescottella equi		lh_124_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAY01	45
+GCA_012393675.1	ASM1239367v1	Prescottella equi		lh_114_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZF01	45
+GCA_012397035.1	ASM1239703v1	Prescottella equi		lh_43_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCS01	39
+GCA_012394995.1	ASM1239499v1	Prescottella equi		lh_85_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBT01	50
+GCA_016874495.1	ASM1687449v1	Prescottella equi		lh_24					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXL01	41
+GCA_012396925.1	ASM1239692v1	Prescottella equi		lh_50_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCO01	22
+GCA_012394705.1	ASM1239470v1	Prescottella equi		lh_109_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBG01	42
+GCA_012394205.1	ASM1239420v1	Prescottella equi		lh_21_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAG01	25
+GCA_012443785.1	ASM1244378v1	Prescottella equi		lh_113_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-16	WVEB01	111
+GCA_012395045.1	ASM1239504v1	Prescottella equi		lh_80_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBW01	24
+GCA_012393785.1	ASM1239378v1	Prescottella equi		lh_81_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZM01	91
+GCA_012394365.1	ASM1239436v1	Prescottella equi		lh_142_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAN01	47
+GCA_012443725.1	ASM1244372v1	Prescottella equi		lh_123_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-16	WVDM01	145
+GCA_012397255.1	ASM1239725v1	Prescottella equi		lh_16_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVDC01	28
+GCA_012393725.1	ASM1239372v1	Prescottella equi		lh_90_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZJ01	48
+GCA_012394985.1	ASM1239498v1	Prescottella equi		lh_83_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBU01	16
+GCA_012395085.1	ASM1239508v1	Prescottella equi		lh_77_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBY01	28
+GCA_012393825.1	ASM1239382v1	Prescottella equi		lh_78_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZN01	26
+GCA_012394245.1	ASM1239424v1	Prescottella equi		lh_15_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAJ01	31
+GCA_016879355.1	ASM1687935v1	Prescottella equi		lh_47					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYJ01	130
+GCA_016879235.1	ASM1687923v1	Prescottella equi		lh_37					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYN01	102
+GCA_016879125.1	ASM1687912v1	Prescottella equi		lh_38					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXD01	97
+GCA_012394025.1	ASM1239402v1	Prescottella equi		lh_37_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZY01	23
+GCA_012396825.1	ASM1239682v1	Prescottella equi		lh_59_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCI01	28
+GCA_016874355.1	ASM1687435v1	Prescottella equi		lh_33					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXE01	107
+GCA_016879375.1	ASM1687937v1	Prescottella equi		lh_19					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXP01	44
+GCA_012393775.1	ASM1239377v1	Prescottella equi		lh_84_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZL01	24
+GCA_012397275.1	ASM1239727v1	Prescottella equi		lh_8_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVDG01	26
+GCA_012393535.1	ASM1239353v1	Prescottella equi		lh_141_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUYZ01	59
+GCA_016874335.1	ASM1687433v1	Prescottella equi		lh_35					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYP01	172
+GCA_012397065.1	ASM1239706v1	Prescottella equi		lh_30_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCW01	32
+GCA_012394925.1	ASM1239492v1	Prescottella equi		lh_91_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBP01	43
+GCA_012395125.1	ASM1239512v1	Prescottella equi		lh_73_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCA01	28
+GCA_016879435.1	ASM1687943v1	Prescottella equi		lh_17					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXR01	31
+GCA_012394905.1	ASM1239490v1	Prescottella equi		lh_89_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBQ01	37
+GCA_012394955.1	ASM1239495v1	Prescottella equi		lh_88_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBR01	82
+GCA_016878985.1	ASM1687898v1	Prescottella equi		lh_49					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUWX01	37
+GCA_016879095.1	ASM1687909v1	Prescottella equi		lh_43					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXA01	124
+GCA_016879275.1	ASM1687927v1	Prescottella equi		lh_36					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYO01	263
+GCA_012394015.1	ASM1239401v1	Prescottella equi		lh_39_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZX01	34
+GCA_012394285.1	ASM1239428v1	Prescottella equi		lh_4_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAK01	50
+GCA_016879135.1	ASM1687913v1	Prescottella equi		lh_41					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYL01	193
+GCA_016879195.1	ASM1687919v1	Prescottella equi		lh_40					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYM01	145
+GCA_016879115.1	ASM1687911v1	Prescottella equi		lh_42					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXB01	77
+GCA_016878955.1	ASM1687895v1	Prescottella equi		lh_50					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYH01	129
+GCA_012394885.1	ASM1239488v1	Prescottella equi		lh_92_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBO01	47
+GCA_012397055.1	ASM1239705v1	Prescottella equi		lh_34_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCV01	53
+GCA_016879655.1	ASM1687965v1	Prescottella equi		lh_4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYD01	52
+GCA_012397345.1	ASM1239734v1	Prescottella equi		lh_1_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVDI01	59
+GCA_020171745.1	ASM2017174v1	Prescottella equi		AcN21-7					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-09-28	JAIVAH01	47
+GCF_020171745.1	ASM2017174v1	Prescottella equi		AcN21-7					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-09-28	JAIVAH01	47
+GCA_012394305.1	ASM1239430v1	Prescottella equi		lh_5_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAL01	59
+GCA_012394325.1	ASM1239432v1	Prescottella equi		lh_3_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAM01	58
+GCA_012397125.1	ASM1239712v1	Prescottella equi		lh_24_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCZ01	67
+GCA_012397225.1	ASM1239722v1	Prescottella equi		lh_14_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVDD01	78
+GCA_001687425.1	ASM168742v1	Prescottella equi		MET					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2016-07-19	LNIU01	30
+GCF_001687425.1	ASM168742v1	Prescottella equi		MET					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2016-07-19	LNIU01	30
+GCA_012397155.1	ASM1239715v1	Prescottella equi		lh_22_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVDA01	121
+GCA_016879735.1	ASM1687973v1	Prescottella equi		lh_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYG01	44
+GCA_937923765.1	L4_Bin_Bin_164_1	Prescottella equi					L4_Bin_Bin_164_1			Contig	2023-01-30	CALDUI01	56
+GCA_012394005.1	ASM1239400v1	Prescottella equi		lh_42_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZW01	71
+GCA_012397325.1	ASM1239732v1	Prescottella equi		lh_2_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVDJ01	71
+GCA_012397145.1	ASM1239714v1	Prescottella equi		lh_28_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCX01	74
+GCA_016879415.1	ASM1687941v1	Prescottella equi		lh_18					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXQ01	91
+GCA_012394255.1	ASM1239425v1	Prescottella equi		lh_17_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAI01	194
+GCA_012443705.1	ASM1244370v1	Prescottella equi		lh_7_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-16	WVDW01	169
+GCA_016879075.1	ASM1687907v1	Prescottella equi		lh_44					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYK01	244
+GCA_012443835.1	ASM1244383v1	Prescottella equi		lh_9_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-16	WVEL01	207
+GCA_012397045.1	ASM1239704v1	Prescottella equi		lh_36_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCU01	100
+GCA_012397165.1	ASM1239716v1	Prescottella equi		lh_26_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCY01	101
+GCA_016879175.1	ASM1687917v1	Prescottella equi		lh_39					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXC01	92
+GCA_012394135.1	ASM1239413v1	Prescottella equi		lh_25_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAE01	94
+GCA_012397235.1	ASM1239723v1	Prescottella equi		lh_12_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVDE01	104
+GCA_938082525.1	S4_Bin_METABAT__356_1	Prescottella equi					S4_Bin_METABAT__356_1			Contig	2023-01-30	CALLLC01	82
+GCA_012394065.1	ASM1239406v1	Prescottella equi		lh_35_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZZ01	109
+GCA_012395095.1	ASM1239509v1	Prescottella equi		lh_76_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVBZ01	112
+GCA_012393765.1	ASM1239376v1	Prescottella equi		lh_87_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WUZK01	175
+GCA_012394085.1	ASM1239408v1	Prescottella equi		lh_33_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAA01	146
+GCA_012394185.1	ASM1239418v1	Prescottella equi		lh_23_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAF01	123
+GCA_937944265.1	H4_Bin_Bin_82_1_1	Prescottella equi					H4_Bin_Bin_82_1_1			Contig	2023-01-30	CALDZR01	108
+GCA_012397025.1	ASM1239702v1	Prescottella equi		lh_40_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVCT01	148
+GCA_016879315.1	ASM1687931v1	Prescottella equi		lh_25					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXK01	154
+GCA_031989205.1	ASM3198920v1	Prescottella equi					CTOTU47850			Scaffold	2023-09-26	DALZXR01	164
+GCA_012394115.1	ASM1239411v1	Prescottella equi		lh_27_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAD01	180
+GCA_016874375.1	ASM1687437v1	Prescottella equi		lh_31					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXF01	192
+GCA_002455495.1	ASM245549v1	Prescottella equi					UBA6654			Scaffold	2017-10-05	DKKY01	194
+GCA_012394215.1	ASM1239421v1	Prescottella equi		lh_19_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAH01	256
+GCA_016879215.1	ASM1687921v1	Prescottella equi		lh_28					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXI01	200
+GCA_016874415.1	ASM1687441v1	Prescottella equi		lh_30					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXG01	236
+GCA_002094315.1	ASM209431v1	Prescottella equi		PAM2276					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTR01	840
+GCF_002094315.1	ASM209431v1	Prescottella equi		PAM2276					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-04-17	LWTR01	840
+GCA_016874455.1	ASM1687445v1	Prescottella equi		lh_29					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXH01	196
+GCA_012394105.1	ASM1239410v1	Prescottella equi		lh_31_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAB01	233
+GCA_012394155.1	ASM1239415v1	Prescottella equi		lh_29_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-15	WVAC01	247
+GCA_016874475.1	ASM1687447v1	Prescottella equi		lh_26					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUXJ01	242
+GCA_016874435.1	ASM1687443v1	Prescottella equi		lh_27					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYS01	252
+GCA_012443685.1	ASM1244368v1	Prescottella equi		lh_143_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-16	WVDY01	273
+GCA_012443805.1	ASM1244380v1	Prescottella equi		lh_20_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2020-04-16	WVEK01	273
+GCA_016879255.1	ASM1687925v1	Prescottella equi		lh_32					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYR01	228
+GCA_016879395.1	ASM1687939v1	Prescottella equi		lh_21					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2021-02-11	WUYT01	256
+GCA_022712135.1	ASM2271213v1	Prescottella equi					feces_ps_bin.6			Contig	2022-03-28	JALAHC01	503
+GCA_937980105.1	N4_Bin_Bin_135_1	Prescottella equi					N4_Bin_Bin_135_1			Contig	2023-01-30	CALJQK01	587
+GCA_032061485.1	ASM3206148v1	Prescottella equi					CTOTU48829			Scaffold	2023-09-27	DAMBFE01	1336

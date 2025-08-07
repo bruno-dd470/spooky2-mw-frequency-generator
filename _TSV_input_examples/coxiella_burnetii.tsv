@@ -1,0 +1,312 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000007765.2	ASM776v2	Coxiella burnetii RSA 493		RSA 493					Annotation submitted by TIGR	Complete Genome	2016-11-10		2
+GCF_000007765.2	ASM776v2	Coxiella burnetii RSA 493		RSA 493					Annotation submitted by NCBI RefSeq	Complete Genome	2016-11-10		2
+GCA_005280755.1	ASM528075v1	Coxiella burnetii		RSA439					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-05-12		2
+GCF_005280755.1	ASM528075v1	Coxiella burnetii		RSA439					GCF_005280755.1-RS_2024_07_28	Complete Genome	2019-05-12		2
+GCA_001572745.1	ASM157274v1	Coxiella burnetii		3262					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-02-25		2
+GCF_001572745.1	ASM157274v1	Coxiella burnetii		3262					GCF_001572745.1-RS_2024_06_30	Complete Genome	2016-02-25		2
+GCA_004006195.1	ASM400619v1	Coxiella burnetii		2014-PE-15890					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2019-01-09		1
+GCF_004006195.1	ASM400619v1	Coxiella burnetii		2014-PE-15890					GCF_004006195.1-RS_2024_06_19	Complete Genome	2019-01-09		1
+GCA_027627535.1	ASM2762753v1	Coxiella burnetii		RMSFV						Complete Genome	2023-01-11		2
+GCF_027627535.1	ASM2762753v1	Coxiella burnetii		RMSFV					GCF_027627535.1-RS_2024_06_03	Complete Genome	2023-01-11		2
+GCA_027943605.1	ASM2794360v1	Coxiella burnetii		VS42					Annotation submitted by Laboratory of Bacterial Genomics, Pathogen Genomics Center, National Institute of Infectious Diseases	Complete Genome	2022-12-21		2
+GCF_027943605.1	ASM2794360v1	Coxiella burnetii		VS42					GCF_027943605.1-RS_2024_06_05	Complete Genome	2022-12-21		2
+GCA_027943585.1	ASM2794358v1	Coxiella burnetii		406					Annotation submitted by Laboratory of Bacterial Genomics, Pathogen Genomics Center, National Institute of Infectious Diseases	Complete Genome	2022-12-21		2
+GCF_027943585.1	ASM2794358v1	Coxiella burnetii		406					GCF_027943585.1-RS_2024_06_06	Complete Genome	2022-12-21		2
+GCA_004087735.1	ASM408773v1	Coxiella burnetii		nine mile phase II						Complete Genome	2019-01-21		2
+GCF_004087735.1	ASM408773v1	Coxiella burnetii		nine mile phase II					GCF_004087735.1-RS_2024_07_20	Complete Genome	2019-01-21		2
+GCA_046844605.1	ASM4684460v1	Coxiella burnetii		Nine Mile Q						Complete Genome	2025-01-21		1
+GCF_046844605.1	ASM4684460v1	Coxiella burnetii		Nine Mile Q					GCF_046844605.1-RS_2025_01_22	Complete Genome	2025-01-22		1
+GCA_002109345.1	ASM210934v1	Coxiella burnetii		RSA439					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-04-25		2
+GCF_002109345.1	ASM210934v1	Coxiella burnetii		RSA439					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-04-25		2
+GCA_002094935.1	ASM209493v1	Coxiella burnetii		RSA 439					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-04-18		2
+GCF_002094935.1	ASM209493v1	Coxiella burnetii		RSA 439					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-04-18		2
+GCA_025765755.1	ASM2576575v1	Coxiella burnetii		KZQ3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-10-20		2
+GCF_025765755.1	ASM2576575v1	Coxiella burnetii		KZQ3					GCF_025765755.1-RS_2024_06_30	Complete Genome	2022-10-20		2
+GCA_025790825.1	ASM2579082v1	Coxiella burnetii		KZQ2						Complete Genome	2022-10-22		2
+GCF_025790825.1	ASM2579082v1	Coxiella burnetii		KZQ2					GCF_025790825.1-RS_2024_06_30	Complete Genome	2022-10-22		2
+GCA_000017105.1	ASM1710v1	Coxiella burnetii Dugway 5J108-111		Dugway 5J108-111					Annotation submitted by J. Craig Venter Institute	Complete Genome	2007-08-01		2
+GCF_000017105.1	ASM1710v1	Coxiella burnetii Dugway 5J108-111		Dugway 5J108-111					GCF_000017105.1-RS_2024_03_20	Complete Genome	2007-08-01		2
+GCA_000019885.1	ASM1988v1	Coxiella burnetii CbuK_Q154		CbuK_Q154					Annotation submitted by Rocky Mountain Laboratories	Complete Genome	2008-11-06		2
+GCF_000019885.1	ASM1988v1	Coxiella burnetii CbuK_Q154		CbuK_Q154					GCF_000019885.1-RS_2024_03_20	Complete Genome	2008-11-06		2
+GCA_000168875.3	ASM16887v3	Coxiella burnetii 'MSU Goat Q177'		MSU Goat Q177					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2016-12-27		2
+GCF_000168875.3	ASM16887v3	Coxiella burnetii 'MSU Goat Q177'		MSU Goat Q177					GCF_000168875.3-RS_2024_06_24	Complete Genome	2016-12-27		2
+GCA_000018745.1	ASM1874v1	Coxiella burnetii RSA 331		RSA 331					Annotation submitted by TIGR	Complete Genome	2007-12-05		2
+GCF_000018745.1	ASM1874v1	Coxiella burnetii RSA 331		RSA 331					GCF_000018745.1-RS_2024_06_24	Complete Genome	2007-12-05		2
+GCA_000019865.1	ASM1986v1	Coxiella burnetii CbuG_Q212		CbuG_Q212					Annotation submitted by Rocky Mountain Laboratories	Complete Genome	2008-11-06		1
+GCF_000019865.1	ASM1986v1	Coxiella burnetii CbuG_Q212		CbuG_Q212					GCF_000019865.1-RS_2024_03_20	Complete Genome	2008-11-06		1
+GCA_000367725.3	Z3055	Coxiella burnetii Z3055		Z3055						Complete Genome	2014-07-14		1
+GCF_000367725.2	Z3055	Coxiella burnetii Z3055		Z3055					GCF_000367725.2-RS_2024_06_19	Complete Genome	2014-07-14		1
+GCA_002634005.1	ASM263400v1	Coxiella burnetii		18430					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		2
+GCF_002634005.1	ASM263400v1	Coxiella burnetii		18430					GCF_002634005.1-RS_2024_05_08	Chromosome	2017-10-23		2
+GCA_002633985.1	ASM263398v1	Coxiella burnetii		2574					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		2
+GCF_002633985.1	ASM263398v1	Coxiella burnetii		2574					GCF_002633985.1-RS_2024_05_08	Chromosome	2017-10-23		2
+GCA_002633965.1	ASM263396v1	Coxiella burnetii		701CbB1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		2
+GCF_002633965.1	ASM263396v1	Coxiella burnetii		701CbB1					GCF_002633965.1-RS_2024_05_08	Chromosome	2017-10-23		2
+GCA_002633945.1	ASM263394v1	Coxiella burnetii		14160-001					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		2
+GCF_002633945.1	ASM263394v1	Coxiella burnetii		14160-001					GCF_002633945.1-RS_2024_05_08	Chromosome	2017-10-23		2
+GCA_002633885.1	ASM263388v1	Coxiella burnetii		Scurry_Q217					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		1
+GCF_002633885.1	ASM263388v1	Coxiella burnetii		Scurry_Q217					GCF_002633885.1-RS_2024_05_08	Chromosome	2017-10-23		1
+GCA_024918635.1	ASM2491863v1	Coxiella burnetii		BRASOV						Chromosome	2022-09-04		1
+GCF_024918635.1	ASM2491863v1	Coxiella burnetii		BRASOV					GCF_024918635.1-RS_2024_12_26	Chromosome	2022-09-04		1
+GCA_002634025.1	ASM263402v1	Coxiella burnetii		Henzerling					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		2
+GCF_002634025.1	ASM263402v1	Coxiella burnetii		Henzerling					GCF_002634025.1-RS_2024_05_08	Chromosome	2017-10-23		2
+GCA_002634045.1	ASM263404v1	Coxiella burnetii		Heizberg					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		2
+GCF_002634045.1	ASM263404v1	Coxiella burnetii		Heizberg					GCF_002634045.1-RS_2024_05_08	Chromosome	2017-10-23		2
+GCA_024918515.1	ASM2491851v1	Coxiella burnetii		DogUtad						Chromosome	2022-09-04		1
+GCF_024918515.1	ASM2491851v1	Coxiella burnetii		DogUtad					GCF_024918515.1-RS_2024_06_25	Chromosome	2022-09-04		1
+GCA_024918695.1	ASM2491869v1	Coxiella burnetii		CB180						Chromosome	2022-09-04		1
+GCF_024918695.1	ASM2491869v1	Coxiella burnetii		CB180					GCF_024918695.1-RS_2024_12_26	Chromosome	2022-09-04		1
+GCA_024918655.1	ASM2491865v1	Coxiella burnetii		CB149						Chromosome	2022-09-04		1
+GCF_024918655.1	ASM2491865v1	Coxiella burnetii		CB149					GCF_024918655.1-RS_2024_12_18	Chromosome	2022-09-04		1
+GCA_024918495.1	ASM2491849v1	Coxiella burnetii		CB132						Chromosome	2022-09-04		1
+GCF_024918495.1	ASM2491849v1	Coxiella burnetii		CB132					GCF_024918495.1-RS_2024_12_18	Chromosome	2022-09-04		1
+GCA_024918675.1	ASM2491867v1	Coxiella burnetii		CB170						Chromosome	2022-09-04		1
+GCF_024918675.1	ASM2491867v1	Coxiella burnetii		CB170					GCF_024918675.1-RS_2024_06_24	Chromosome	2022-09-04		1
+GCA_024918555.1	ASM2491855v1	Coxiella burnetii		CB68						Chromosome	2022-09-04		1
+GCF_024918555.1	ASM2491855v1	Coxiella burnetii		CB68					GCF_024918555.1-RS_2024_06_24	Chromosome	2022-09-04		1
+GCA_024918575.1	ASM2491857v1	Coxiella burnetii		CB155						Chromosome	2022-09-04		1
+GCF_024918575.1	ASM2491857v1	Coxiella burnetii		CB155					GCF_024918575.1-RS_2024_06_19	Chromosome	2022-09-04		1
+GCA_024918615.1	ASM2491861v1	Coxiella burnetii		CB13						Chromosome	2022-09-04		1
+GCF_024918615.1	ASM2491861v1	Coxiella burnetii		CB13					GCF_024918615.1-RS_2024_12_18	Chromosome	2022-09-04		1
+GCA_002633925.1	ASM263392v1	Coxiella burnetii		CbCVIC1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		2
+GCF_002633925.1	ASM263392v1	Coxiella burnetii		CbCVIC1					GCF_002633925.1-RS_2024_06_30	Chromosome	2017-10-23		2
+GCA_002633905.1	ASM263390v1	Coxiella burnetii		42785537					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		2
+GCF_002633905.1	ASM263390v1	Coxiella burnetii		42785537					GCF_002633905.1-RS_2024_06_30	Chromosome	2017-10-23		2
+GCA_001572765.1	ASM157276v1	Coxiella burnetii		3345937					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2016-02-25		2
+GCF_001572765.1	ASM157276v1	Coxiella burnetii		3345937					GCF_001572765.1-RS_2024_05_30	Chromosome	2016-02-25		2
+GCA_024918595.1	ASM2491859v1	Coxiella burnetii		CB121						Chromosome	2022-09-04		1
+GCF_024918595.1	ASM2491859v1	Coxiella burnetii		CB121					GCF_024918595.1-RS_2024_06_19	Chromosome	2022-09-04		1
+GCA_002634085.1	ASM263408v1	Coxiella burnetii		14160-002					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		2
+GCF_002634085.1	ASM263408v1	Coxiella burnetii		14160-002					GCF_002634085.1-RS_2024_06_30	Chromosome	2017-10-23		2
+GCA_024918535.1	ASM2491853v1	Coxiella burnetii		CB80						Chromosome	2022-09-04		1
+GCF_024918535.1	ASM2491853v1	Coxiella burnetii		CB80					GCF_024918535.1-RS_2024_12_18	Chromosome	2022-09-04		1
+GCA_002634065.1	ASM263406v1	Coxiella burnetii str. Schperling		Schperling					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2017-10-23		2
+GCF_002634065.1	ASM263406v1	Coxiella burnetii str. Schperling		Schperling					GCF_002634065.1-RS_2024_05_08	Chromosome	2017-10-23		2
+GCA_000767035.1	ASM76703v1	Coxiella burnetii str. Namibia		Namibia					Annotation submitted by Coxiella Genome Sequencing Consortium (CGSC)	Chromosome	2014-10-16		2
+GCF_000767035.1	ASM76703v1	Coxiella burnetii str. Namibia		Namibia					GCF_000767035.1-RS_2024_06_30	Chromosome	2014-10-16		2
+GCA_000967075.1	ASM96707v1	Coxiella burnetii		NL-Limburg					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2015-03-31	JZWL01	
+GCF_000967075.1	ASM96707v1	Coxiella burnetii		NL-Limburg					GCF_000967075.1-RS_2024_06_30	Contig	2015-03-31	JZWL01	
+GCA_002247545.1	ASM224754v1	Coxiella burnetii		Dugway 7D77-80					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-08-11	NOLN01	33
+GCF_002247545.1	ASM224754v1	Coxiella burnetii		Dugway 7D77-80					GCF_002247545.1-RS_2024_05_26	Scaffold	2017-08-11	NOLN01	33
+GCA_002247155.1	ASM224715v1	Coxiella burnetii		Dugway 7E65-68					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-08-11	NOLM01	35
+GCF_002247155.1	ASM224715v1	Coxiella burnetii		Dugway 7E65-68					GCF_002247155.1-RS_2024_05_26	Scaffold	2017-08-11	NOLM01	35
+GCA_025990435.1	ASM2599043v1	Coxiella burnetii		CB211						Contig	2022-11-04	JAOXEH01	
+GCF_025990435.1	ASM2599043v1	Coxiella burnetii		CB211					GCF_025990435.1-RS_2025_02_01	Contig	2022-11-04	JAOXEH01	
+GCA_025234745.1	ASM2523474v1	Coxiella burnetii		CB181						Contig	2022-09-16	JANTNR01	
+GCF_025234745.1	ASM2523474v1	Coxiella burnetii		CB181					GCF_025234745.1-RS_2024_12_26	Contig	2022-09-16	JANTNR01	
+GCA_025990645.1	ASM2599064v1	Coxiella burnetii		CB176						Contig	2022-11-04	JAOXES01	
+GCF_025990645.1	ASM2599064v1	Coxiella burnetii		CB176					GCF_025990645.1-RS_2025_02_01	Contig	2022-11-04	JAOXES01	
+GCA_025990275.1	ASM2599027v1	Coxiella burnetii		CB221						Contig	2022-11-04	JAOXDY01	
+GCF_025990275.1	ASM2599027v1	Coxiella burnetii		CB221					GCF_025990275.1-RS_2025_02_01	Contig	2022-11-04	JAOXDY01	
+GCA_025990295.1	ASM2599029v1	Coxiella burnetii		CB218						Contig	2022-11-04	JAOXEA01	
+GCF_025990295.1	ASM2599029v1	Coxiella burnetii		CB218					GCF_025990295.1-RS_2024_06_24	Contig	2022-11-04	JAOXEA01	
+GCA_025990235.1	ASM2599023v1	Coxiella burnetii		CB220						Contig	2022-11-04	JAOXDZ01	
+GCF_025990235.1	ASM2599023v1	Coxiella burnetii		CB220					GCF_025990235.1-RS_2024_06_24	Contig	2022-11-04	JAOXDZ01	
+GCA_025990755.1	ASM2599075v1	Coxiella burnetii		CB152						Contig	2022-11-04	JAOXEX01	
+GCF_025990755.1	ASM2599075v1	Coxiella burnetii		CB152					GCF_025990755.1-RS_2025_02_01	Contig	2022-11-04	JAOXEX01	
+GCA_002896835.1	ASM289683v1	Coxiella burnetii		Q559					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-01-24	PPFM01	
+GCF_002896835.1	ASM289683v1	Coxiella burnetii		Q559					GCF_002896835.1-RS_2024_06_25	Contig	2018-01-24	PPFM01	
+GCA_000613025.1	Cb-B1	Coxiella burnetii		Cb_B1						Contig	2014-03-25	CCAH01	
+GCF_000613025.1	Cb-B1	Coxiella burnetii		Cb_B1					GCF_000613025.1-RS_2024_06_24	Contig	2014-03-25	CCAH01	
+GCA_000723305.1	Cb-B18	Coxiella burnetii		Cb_B18						Contig	2014-03-25	CCAI01	
+GCF_000723305.1	Cb-B18	Coxiella burnetii		Cb_B18					GCF_000723305.1-RS_2024_06_24	Contig	2014-03-25	CCAI01	
+GCA_025990455.1	ASM2599045v1	Coxiella burnetii		CB212A						Scaffold	2022-11-04	JAOXEG01	67
+GCF_025990455.1	ASM2599045v1	Coxiella burnetii		CB212A					GCF_025990455.1-RS_2025_02_01	Scaffold	2022-11-04	JAOXEG01	67
+GCA_002924395.1	ASM292439v1	Coxiella burnetii		Nine Mile RSA514					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-02-07	NOVG01	33
+GCF_002924395.1	ASM292439v1	Coxiella burnetii		Nine Mile RSA514					GCF_002924395.1-RS_2024_05_26	Scaffold	2018-02-07	NOVG01	33
+GCA_002247185.1	ASM224718v1	Coxiella burnetii		Idaho Goat Q195					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-08-11	NOLR01	39
+GCF_002247185.1	ASM224718v1	Coxiella burnetii		Idaho Goat Q195					GCF_002247185.1-RS_2024_05_26	Scaffold	2017-08-11	NOLR01	39
+GCA_025990395.1	ASM2599039v1	Coxiella burnetii		CB212B						Contig	2022-11-04	JAOXEF01	
+GCF_025990395.1	ASM2599039v1	Coxiella burnetii		CB212B					GCF_025990395.1-RS_2024_06_24	Contig	2022-11-04	JAOXEF01	
+GCA_002896735.1	ASM289673v1	Coxiella burnetii		Q532					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-01-24	PPFQ01	
+GCF_002896735.1	ASM289673v1	Coxiella burnetii		Q532					GCF_002896735.1-RS_2024_06_25	Contig	2018-01-24	PPFQ01	
+GCA_002896755.1	ASM289675v1	Coxiella burnetii		Q545					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-01-24	PPFO01	
+GCF_002896755.1	ASM289675v1	Coxiella burnetii		Q545					GCF_002896755.1-RS_2024_06_25	Contig	2018-01-24	PPFO01	
+GCA_002896775.1	ASM289677v1	Coxiella burnetii		Q556					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-01-24	PPFN01	
+GCF_002896775.1	ASM289677v1	Coxiella burnetii		Q556					GCF_002896775.1-RS_2024_06_25	Contig	2018-01-24	PPFN01	
+GCA_002247265.1	ASM224726v1	Coxiella burnetii		Dyer RSA345					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-08-11	NOLQ01	34
+GCF_002247265.1	ASM224726v1	Coxiella burnetii		Dyer RSA345					GCF_002247265.1-RS_2024_05_26	Scaffold	2017-08-11	NOLQ01	34
+GCA_002247205.1	ASM224720v1	Coxiella burnetii		Turkey RSA315					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-08-11	NOLO01	33
+GCF_002247205.1	ASM224720v1	Coxiella burnetii		Turkey RSA315					GCF_002247205.1-RS_2024_05_26	Scaffold	2017-08-11	NOLO01	33
+GCA_002924305.1	ASM292430v1	Coxiella burnetii		Australia RSA297					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-02-07	NOVK01	34
+GCF_002924305.1	ASM292430v1	Coxiella burnetii		Australia RSA297					GCF_002924305.1-RS_2024_05_26	Scaffold	2018-02-07	NOVK01	34
+GCA_002924345.1	ASM292434v1	Coxiella burnetii		Nine Mile RSA363					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-02-07	NOVH01	35
+GCF_002924345.1	ASM292434v1	Coxiella burnetii		Nine Mile RSA363					GCF_002924345.1-RS_2024_05_26	Scaffold	2018-02-07	NOVH01	35
+GCA_002924425.1	ASM292442v1	Coxiella burnetii		Australia RSA425					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-02-07	NOVJ01	34
+GCF_002924425.1	ASM292442v1	Coxiella burnetii		Australia RSA425					GCF_002924425.1-RS_2024_05_26	Scaffold	2018-02-07	NOVJ01	34
+GCA_000723245.1	EV-Cb-BK10	Coxiella burnetii		EV-Cb_BK10						Contig	2014-03-25	CCAL01	
+GCF_000723245.1	EV-Cb-BK10	Coxiella burnetii		EV-Cb_BK10					GCF_000723245.1-RS_2024_06_25	Contig	2014-03-25	CCAL01	
+GCA_002247285.1	ASM224728v1	Coxiella burnetii		Ohio 314 RSA270					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-08-11	NOLT01	34
+GCF_002247285.1	ASM224728v1	Coxiella burnetii		Ohio 314 RSA270					GCF_002247285.1-RS_2024_05_26	Scaffold	2017-08-11	NOLT01	34
+GCA_002247305.1	ASM224730v1	Coxiella burnetii		California 16 RSA350					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-08-11	NOLU01	34
+GCF_002247305.1	ASM224730v1	Coxiella burnetii		California 16 RSA350					GCF_002247305.1-RS_2024_05_26	Scaffold	2017-08-11	NOLU01	34
+GCA_002247335.1	ASM224733v1	Coxiella burnetii		California 33 RSA329					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-08-11	NOLV01	34
+GCF_002247335.1	ASM224733v1	Coxiella burnetii		California 33 RSA329					GCF_002247335.1-RS_2024_05_26	Scaffold	2017-08-11	NOLV01	34
+GCA_002249845.1	ASM224984v1	Coxiella burnetii		Ohio 314 RSA338					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-08-11	NOLS01	34
+GCF_002249845.1	ASM224984v1	Coxiella burnetii		Ohio 314 RSA338					GCF_002249845.1-RS_2024_05_26	Scaffold	2017-08-11	NOLS01	34
+GCA_002924325.1	ASM292432v1	Coxiella burnetii		California 16 RSA350 clone 2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-02-07	NOVF01	34
+GCF_002924325.1	ASM292432v1	Coxiella burnetii		California 16 RSA350 clone 2					GCF_002924325.1-RS_2024_05_26	Scaffold	2018-02-07	NOVF01	34
+GCA_003849965.1	ASM384996v1	Coxiella burnetii		DSTL_1R					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-11-28	RQJU01	
+GCF_003849965.1	ASM384996v1	Coxiella burnetii		DSTL_1R					GCF_003849965.1-RS_2024_06_24	Contig	2018-11-28	RQJU01	
+GCA_025989935.1	ASM2598993v1	Coxiella burnetii		CB220B						Contig	2022-11-04	JAOXDK01	
+GCF_025989935.1	ASM2598993v1	Coxiella burnetii		CB220B					GCF_025989935.1-RS_2024_06_24	Contig	2022-11-04	JAOXDK01	
+GCA_002247225.1	ASM224722v1	Coxiella burnetii		Ko Q229					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-08-11	NOLP01	
+GCF_002247225.1	ASM224722v1	Coxiella burnetii		Ko Q229					GCF_002247225.1-RS_2024_06_24	Contig	2017-08-11	NOLP01	
+GCA_025989955.1	ASM2598995v1	Coxiella burnetii		Q229						Contig	2022-11-04	JAOXDH01	
+GCF_025989955.1	ASM2598995v1	Coxiella burnetii		Q229					GCF_025989955.1-RS_2024_06_25	Contig	2022-11-04	JAOXDH01	
+GCA_032463305.1	ASM3246330v1	Coxiella burnetii		CBI_2022						Contig	2023-10-07	JASNNV01	
+GCF_032463305.1	ASM3246330v1	Coxiella burnetii		CBI_2022					GCF_032463305.1-RS_2024_12_31	Contig	2023-10-07	JASNNV01	
+GCA_025989905.1	ASM2598990v1	Coxiella burnetii		PokerCat						Contig	2022-11-04	JAOXDI01	
+GCF_025989905.1	ASM2598990v1	Coxiella burnetii		PokerCat					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-11-04	JAOXDI01	
+GCA_002896795.1	ASM289679v1	Coxiella burnetii		Cb3506					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-01-24	PPFR01	
+GCF_002896795.1	ASM289679v1	Coxiella burnetii		Cb3506					GCF_002896795.1-RS_2024_06_25	Contig	2018-01-24	PPFR01	
+GCA_025990205.1	ASM2599020v1	Coxiella burnetii		CB4						Contig	2022-11-04	JAOXDV01	
+GCF_025990205.1	ASM2599020v1	Coxiella burnetii		CB4					GCF_025990205.1-RS_2024_12_21	Contig	2022-11-04	JAOXDV01	
+GCA_021494865.1	ASM2149486v1	Coxiella burnetii		Cb NMII RSA 439 passage 21					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBH01	
+GCF_021494865.1	ASM2149486v1	Coxiella burnetii		Cb NMII RSA 439 passage 21					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBH01	
+GCA_021493545.1	ASM2149354v1	Coxiella burnetii		Cb NMII RSA 439 passage 31					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBG01	
+GCF_021493545.1	ASM2149354v1	Coxiella burnetii		Cb NMII RSA 439 passage 31					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBG01	
+GCA_021493925.1	ASM2149392v1	Coxiella burnetii		Cb NMII RSA 439 passage 13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBJ01	
+GCF_021493925.1	ASM2149392v1	Coxiella burnetii		Cb NMII RSA 439 passage 13					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBJ01	
+GCA_021494895.1	ASM2149489v1	Coxiella burnetii		Cb NMII RSA 439 passage 16					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBI01	
+GCF_021494895.1	ASM2149489v1	Coxiella burnetii		Cb NMII RSA 439 passage 16					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBI01	
+GCA_025990815.1	ASM2599081v1	Coxiella burnetii		CB119						Contig	2022-11-04	JAOXFA01	
+GCF_025990815.1	ASM2599081v1	Coxiella burnetii		CB119					GCF_025990815.1-RS_2025_02_01	Contig	2022-11-04	JAOXFA01	
+GCA_021494885.1	ASM2149488v1	Coxiella burnetii		Cb NMII RSA 439 passage 05					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBL01	
+GCF_021494885.1	ASM2149488v1	Coxiella burnetii		Cb NMII RSA 439 passage 05					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBL01	
+GCA_021494905.1	ASM2149490v1	Coxiella burnetii		Cb NMII RSA 439 passage 01					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBN01	
+GCF_021494905.1	ASM2149490v1	Coxiella burnetii		Cb NMII RSA 439 passage 01					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBN01	
+GCA_021493505.1	ASM2149350v1	Coxiella burnetii		Cb NMII RSA 439 passage 03					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBM01	
+GCF_021493505.1	ASM2149350v1	Coxiella burnetii		Cb NMII RSA 439 passage 03					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBM01	
+GCA_021493525.1	ASM2149352v1	Coxiella burnetii		Cb NMII RSA 439 passage 42					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBF01	
+GCF_021493525.1	ASM2149352v1	Coxiella burnetii		Cb NMII RSA 439 passage 42					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBF01	
+GCA_021493985.1	ASM2149398v1	Coxiella burnetii		Cb NMII RSA 439 passage 67					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBC01	
+GCF_021493985.1	ASM2149398v1	Coxiella burnetii		Cb NMII RSA 439 passage 67					GCF_021493985.1-RS_2024_09_13	Contig	2022-01-17	JAKFBC01	
+GCA_021494915.1	ASM2149491v1	Coxiella burnetii		Cb NMII RSA 439 passage 61					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBD01	
+GCF_021494915.1	ASM2149491v1	Coxiella burnetii		Cb NMII RSA 439 passage 61					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBD01	
+GCA_002924385.1	ASM292438v1	Coxiella burnetii		M44 RSA461					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-02-07	NOVI01	66
+GCF_002924385.1	ASM292438v1	Coxiella burnetii		M44 RSA461					GCF_002924385.1-RS_2024_05_26	Scaffold	2018-02-07	NOVI01	66
+GCA_025990695.1	ASM2599069v1	Coxiella burnetii		CB162						Contig	2022-11-04	JAOXEU01	
+GCF_025990695.1	ASM2599069v1	Coxiella burnetii		CB162					GCF_025990695.1-RS_2024_06_24	Contig	2022-11-04	JAOXEU01	
+GCA_026571115.1	ASM2657111v1	Coxiella burnetii		Nine mile (Phase II)						Contig	2022-12-01	JANUQQ01	
+GCF_026571115.1	ASM2657111v1	Coxiella burnetii		Nine mile (Phase II)					GCF_026571115.1-RS_2025_03_08	Contig	2022-12-01	JANUQQ01	
+GCA_022138585.1	ASM2213858v1	Coxiella burnetii		KZQ2						Contig	2022-02-09	JAFCIU01	
+GCF_022138585.1	ASM2213858v1	Coxiella burnetii		KZQ2					GCF_022138585.1-RS_2024_03_23	Contig	2022-02-09	JAFCIU01	
+GCA_025990545.1	ASM2599054v1	Coxiella burnetii		CB193						Contig	2022-11-04	JAOXEO01	
+GCF_025990545.1	ASM2599054v1	Coxiella burnetii		CB193					GCF_025990545.1-RS_2024_06_25	Contig	2022-11-04	JAOXEO01	
+GCA_022138565.1	ASM2213856v1	Coxiella burnetii		KZQ3						Contig	2022-02-09	JAFCIT01	
+GCF_022138565.1	ASM2213856v1	Coxiella burnetii		KZQ3					GCF_022138565.1-RS_2024_03_23	Contig	2022-02-09	JAFCIT01	
+GCA_025989925.1	ASM2598992v1	Coxiella burnetii		CB224						Contig	2022-11-04	JAOXDJ01	
+GCF_025989925.1	ASM2598992v1	Coxiella burnetii		CB224					GCF_025989925.1-RS_2024_06_25	Contig	2022-11-04	JAOXDJ01	
+GCA_025989995.1	ASM2598999v1	Coxiella burnetii		CB9						Contig	2022-11-04	JAOXDO01	
+GCF_025989995.1	ASM2598999v1	Coxiella burnetii		CB9					GCF_025989995.1-RS_2024_06_24	Contig	2022-11-04	JAOXDO01	
+GCA_025990175.1	ASM2599017v1	Coxiella burnetii		CB65						Contig	2022-11-04	JAOXDS01	
+GCF_025990175.1	ASM2599017v1	Coxiella burnetii		CB65					GCF_025990175.1-RS_2024_06_24	Contig	2022-11-04	JAOXDS01	
+GCA_025990595.1	ASM2599059v1	Coxiella burnetii		CB190						Contig	2022-11-04	JAOXEQ01	
+GCF_025990595.1	ASM2599059v1	Coxiella burnetii		CB190					GCF_025990595.1-RS_2024_06_24	Contig	2022-11-04	JAOXEQ01	
+GCA_025990615.1	ASM2599061v1	Coxiella burnetii		CB192						Contig	2022-11-04	JAOXEP01	
+GCF_025990615.1	ASM2599061v1	Coxiella burnetii		CB192					GCF_025990615.1-RS_2024_06_24	Contig	2022-11-04	JAOXEP01	
+GCA_025990795.1	ASM2599079v1	Coxiella burnetii		CB125						Contig	2022-11-04	JAOXEZ01	
+GCF_025990795.1	ASM2599079v1	Coxiella burnetii		CB125					GCF_025990795.1-RS_2024_06_24	Contig	2022-11-04	JAOXEZ01	
+GCA_025990835.1	ASM2599083v1	Coxiella burnetii		CB10						Contig	2022-11-04	JAOXFD01	
+GCF_025990835.1	ASM2599083v1	Coxiella burnetii		CB10					GCF_025990835.1-RS_2024_06_24	Contig	2022-11-04	JAOXFD01	
+GCA_021494005.1	ASM2149400v1	Coxiella burnetii		Cb NMII RSA 439 passage 51					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBE01	
+GCF_021494005.1	ASM2149400v1	Coxiella burnetii		Cb NMII RSA 439 passage 51					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBE01	
+GCA_025990055.1	ASM2599005v1	Coxiella burnetii		IXO						Contig	2022-11-04	JAOXDM01	
+GCF_025990055.1	ASM2599005v1	Coxiella burnetii		IXO					GCF_025990055.1-RS_2024_06_24	Contig	2022-11-04	JAOXDM01	
+GCA_021493565.1	ASM2149356v1	Coxiella burnetii		Cb NMII RSA 439 passage 10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBK01	
+GCF_021493565.1	ASM2149356v1	Coxiella burnetii		Cb NMII RSA 439 passage 10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-17	JAKFBK01	
+GCA_025990895.1	ASM2599089v1	Coxiella burnetii		CB1						Contig	2022-11-04	JAOXFE01	
+GCF_025990895.1	ASM2599089v1	Coxiella burnetii		CB1					GCF_025990895.1-RS_2024_06_24	Contig	2022-11-04	JAOXFE01	
+GCA_025990865.1	ASM2599086v1	Coxiella burnetii		CB118						Contig	2022-11-04	JAOXFB01	
+GCF_025990865.1	ASM2599086v1	Coxiella burnetii		CB118					GCF_025990865.1-RS_2024_06_24	Contig	2022-11-04	JAOXFB01	
+GCA_025990195.1	ASM2599019v1	Coxiella burnetii		CB3						Contig	2022-11-04	JAOXDW01	
+GCF_025990195.1	ASM2599019v1	Coxiella burnetii		CB3					GCF_025990195.1-RS_2024_06_24	Contig	2022-11-04	JAOXDW01	
+GCA_000756325.1	CoxAra	Coxiella burnetii		AuQ01						Contig	2014-08-26	JPVV01	
+GCF_000756325.1	CoxAra	Coxiella burnetii		AuQ01					GCF_000756325.1-RS_2024_06_25	Contig	2014-08-26	JPVV01	
+GCA_025990015.1	ASM2599001v1	Coxiella burnetii		CB225						Contig	2022-11-04	JAOXDL01	
+GCF_025990015.1	ASM2599001v1	Coxiella burnetii		CB225					GCF_025990015.1-RS_2024_06_24	Contig	2022-11-04	JAOXDL01	
+GCA_025990565.1	ASM2599056v1	Coxiella burnetii		CB201						Contig	2022-11-04	JAOXEL01	
+GCF_025990565.1	ASM2599056v1	Coxiella burnetii		CB201					GCF_025990565.1-RS_2024_06_24	Contig	2022-11-04	JAOXEL01	
+GCA_025990715.1	ASM2599071v1	Coxiella burnetii		CB156						Contig	2022-11-04	JAOXEW01	
+GCF_025990715.1	ASM2599071v1	Coxiella burnetii		CB156					GCF_025990715.1-RS_2024_06_24	Contig	2022-11-04	JAOXEW01	
+GCA_025990405.1	ASM2599040v1	Coxiella burnetii		CB204						Contig	2022-11-04	JAOXEJ01	
+GCF_025990405.1	ASM2599040v1	Coxiella burnetii		CB204					GCF_025990405.1-RS_2024_06_24	Contig	2022-11-04	JAOXEJ01	
+GCA_025990535.1	ASM2599053v1	Coxiella burnetii		CB198						Contig	2022-11-04	JAOXEN01	
+GCF_025990535.1	ASM2599053v1	Coxiella burnetii		CB198					GCF_025990535.1-RS_2024_06_24	Contig	2022-11-04	JAOXEN01	
+GCA_025990625.1	ASM2599062v1	Coxiella burnetii		CB171						Contig	2022-11-04	JAOXET01	
+GCF_025990625.1	ASM2599062v1	Coxiella burnetii		CB171					GCF_025990625.1-RS_2024_06_24	Contig	2022-11-04	JAOXET01	
+GCA_025990855.1	ASM2599085v1	Coxiella burnetii		CB111						Contig	2022-11-04	JAOXFC01	
+GCF_025990855.1	ASM2599085v1	Coxiella burnetii		CB111					GCF_025990855.1-RS_2024_06_24	Contig	2022-11-04	JAOXFC01	
+GCA_000612785.1	Cb-C2	Coxiella burnetii		Cb_C2						Contig	2014-03-25	CCAJ01	
+GCF_000612785.1	Cb-C2	Coxiella burnetii		Cb_C2					GCF_000612785.1-RS_2025_03_12	Contig	2014-03-25	CCAJ01	
+GCA_025990245.1	ASM2599024v1	Coxiella burnetii		CB222						Contig	2022-11-04	JAOXDX01	
+GCF_025990245.1	ASM2599024v1	Coxiella burnetii		CB222					GCF_025990245.1-RS_2024_06_19	Contig	2022-11-04	JAOXDX01	
+GCA_025990495.1	ASM2599049v1	Coxiella burnetii		CB202						Contig	2022-11-04	JAOXEK01	
+GCF_025990495.1	ASM2599049v1	Coxiella burnetii		CB202					GCF_025990495.1-RS_2024_06_19	Contig	2022-11-04	JAOXEK01	
+GCA_002591355.1	ASM259135v1	Coxiella burnetii		Leningrad-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-10-18	PDLP01	93
+GCF_002591355.1	ASM259135v1	Coxiella burnetii		Leningrad-2					GCF_002591355.1-RS_2024_05_26	Scaffold	2017-10-18	PDLP01	93
+GCA_025990065.1	ASM2599006v1	Coxiella burnetii		CB94						Scaffold	2022-11-04	JAOXDN01	162
+GCF_025990065.1	ASM2599006v1	Coxiella burnetii		CB94					GCF_025990065.1-RS_2025_02_01	Scaffold	2022-11-04	JAOXDN01	162
+GCA_025990465.1	ASM2599046v1	Coxiella burnetii		CB207						Scaffold	2022-11-04	JAOXEI01	249
+GCF_025990465.1	ASM2599046v1	Coxiella burnetii		CB207					GCF_025990465.1-RS_2025_02_01	Scaffold	2022-11-04	JAOXEI01	249
+GCA_025990505.1	ASM2599050v1	Coxiella burnetii		CB2						Contig	2022-11-04	JAOXEM01	
+GCF_025990505.1	ASM2599050v1	Coxiella burnetii		CB2					GCF_025990505.1-RS_2024_06_19	Contig	2022-11-04	JAOXEM01	
+GCA_025990735.1	ASM2599073v1	Coxiella burnetii		CB157						Contig	2022-11-04	JAOXEV01	
+GCF_025990735.1	ASM2599073v1	Coxiella burnetii		CB157					GCF_025990735.1-RS_2024_12_21	Contig	2022-11-04	JAOXEV01	
+GCA_025990115.1	ASM2599011v1	Coxiella burnetii		CB5						Contig	2022-11-04	JAOXDU01	
+GCF_025990115.1	ASM2599011v1	Coxiella burnetii		CB5					GCF_025990115.1-RS_2024_06_19	Contig	2022-11-04	JAOXDU01	
+GCA_025990655.1	ASM2599065v1	Coxiella burnetii		CB184						Contig	2022-11-04	JAOXER01	
+GCF_025990655.1	ASM2599065v1	Coxiella burnetii		CB184					GCF_025990655.1-RS_2024_06_19	Contig	2022-11-04	JAOXER01	
+GCA_025990315.1	ASM2599031v1	Coxiella burnetii		CB215						Contig	2022-11-04	JAOXED01	
+GCF_025990315.1	ASM2599031v1	Coxiella burnetii		CB215					GCF_025990315.1-RS_2024_06_19	Contig	2022-11-04	JAOXED01	
+GCA_025990305.1	ASM2599030v1	Coxiella burnetii		CB217						Contig	2022-11-04	JAOXEB01	
+GCF_025990305.1	ASM2599030v1	Coxiella burnetii		CB217					GCF_025990305.1-RS_2024_12_21	Contig	2022-11-04	JAOXEB01	
+GCA_025989895.1	ASM2598989v1	Coxiella burnetii		Z2534						Contig	2022-11-04	JAOXDG01	
+GCF_025989895.1	ASM2598989v1	Coxiella burnetii		Z2534					GCF_025989895.1-RS_2024_12_21	Contig	2022-11-04	JAOXDG01	
+GCA_025990095.1	ASM2599009v1	Coxiella burnetii		CB69						Contig	2022-11-04	JAOXDR01	
+GCF_025990095.1	ASM2599009v1	Coxiella burnetii		CB69					GCF_025990095.1-RS_2024_06_19	Contig	2022-11-04	JAOXDR01	
+GCA_025990355.1	ASM2599035v1	Coxiella burnetii		CB216						Contig	2022-11-04	JAOXEC01	
+GCF_025990355.1	ASM2599035v1	Coxiella burnetii		CB216					GCF_025990355.1-RS_2024_06_19	Contig	2022-11-04	JAOXEC01	
+GCA_025990375.1	ASM2599037v1	Coxiella burnetii		CB213						Contig	2022-11-04	JAOXEE01	
+GCF_025990375.1	ASM2599037v1	Coxiella burnetii		CB213					GCF_025990375.1-RS_2024_12_21	Contig	2022-11-04	JAOXEE01	
+GCA_025990125.1	ASM2599012v1	Coxiella burnetii		CB6						Contig	2022-11-04	JAOXDT01	
+GCF_025990125.1	ASM2599012v1	Coxiella burnetii		CB6					GCF_025990125.1-RS_2024_08_03	Contig	2022-11-04	JAOXDT01	
+GCA_000723285.1	EV-Cb-C13	Coxiella burnetii		EV-Cb_C13						Contig	2014-03-25	CCAM01	
+GCF_000723285.1	EV-Cb-C13	Coxiella burnetii		EV-Cb_C13					GCF_000723285.1-RS_2024_06_19	Contig	2014-03-25	CCAM01	
+GCA_025990145.1	ASM2599014v1	Coxiella burnetii		CB74						Contig	2022-11-04	JAOXDQ01	
+GCF_025990145.1	ASM2599014v1	Coxiella burnetii		CB74					GCF_025990145.1-RS_2024_06_19	Contig	2022-11-04	JAOXDQ01	
+GCA_002896815.1	ASM289681v1	Coxiella burnetii		Q540					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-01-24	PPFP01	
+GCF_002896815.1	ASM289681v1	Coxiella burnetii		Q540					GCF_002896815.1-RS_2024_12_22	Contig	2018-01-24	PPFP01	
+GCA_003849885.1	ASM384988v1	Coxiella burnetii		DSTL_8					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-11-28	RQJS01	
+GCF_003849885.1	ASM384988v1	Coxiella burnetii		DSTL_8					GCF_003849885.1-RS_2024_06_24	Contig	2018-11-28	RQJS01	
+GCA_003849875.1	ASM384987v1	Coxiella burnetii		DSTL_10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-11-28	RQJR01	
+GCF_003849875.1	ASM384987v1	Coxiella burnetii		DSTL_10					GCF_003849875.1-RS_2024_06_24	Contig	2018-11-28	RQJR01	
+GCA_003849785.1	ASM384978v1	Coxiella burnetii		DSTL_2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-11-28	RQJT01	
+GCF_003849785.1	ASM384978v1	Coxiella burnetii		DSTL_2					GCF_003849785.1-RS_2024_06_19	Contig	2018-11-28	RQJT01	
+GCA_025990765.1	ASM2599076v1	Coxiella burnetii		CB144						Scaffold	2022-11-04	JAOXEY01	119
+GCF_025990765.1	ASM2599076v1	Coxiella burnetii		CB144					GCF_025990765.1-RS_2024_06_19	Scaffold	2022-11-04	JAOXEY01	119
+GCA_025990005.1	ASM2599000v1	Coxiella burnetii		CB85						Scaffold	2022-11-04	JAOXDP01	117
+GCF_025990005.1	ASM2599000v1	Coxiella burnetii		CB85					GCF_025990005.1-RS_2024_06_19	Scaffold	2022-11-04	JAOXDP01	117
+GCA_046763485.1	ASM4676348v1	Coxiella burnetii		Cimex1-Luga					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2025-01-18	JBKOHN01	
+GCF_046763485.1	ASM4676348v1	Coxiella burnetii		Cimex1-Luga					GCF_046763485.1-RS_2025_01_19	Contig	2025-01-18	JBKOHN01	
+GCA_000723265.1	Cb-O184	Coxiella burnetii		Cb_O184						Contig	2014-03-25	CCAK01	
+GCF_000723265.1	Cb-O184	Coxiella burnetii		Cb_O184					GCF_000723265.1-RS_2024_06_25	Contig	2014-03-25	CCAK01	
+GCA_000826165.2	Coxiella burnetii Cb171_QLYMPHOMA	Coxiella burnetii RSA 493		Cb171_QLYMPHOMA						Contig	2014-11-04	CDBG01	
+GCF_000826165.1	Coxiella burnetii Cb171_QLYMPHOMA	Coxiella burnetii RSA 493		Cb171_QLYMPHOMA					GCF_000826165.1-RS_2024_06_24	Contig	2014-11-04	CDBG01	
+GCA_000820825.1	Coxiella burnetii Dog Utad	Coxiella burnetii RSA 493		RSA 493						Contig	2014-10-09	CCYB01	
+GCF_000820825.1	Coxiella burnetii Dog Utad	Coxiella burnetii RSA 493		RSA 493					GCF_000820825.1-RS_2024_06_24	Contig	2014-10-09	CCYB01	
+GCA_000820465.1	Coxiella burnetii	Coxiella burnetii CbuK_Q154		Cb196_Saudi_Arabia						Contig	2014-09-27	CCXO01	
+GCF_000820465.1	Coxiella burnetii	Coxiella burnetii CbuK_Q154		Cb196_Saudi_Arabia					GCF_000820465.1-RS_2024_03_27	Contig	2014-09-27	CCXO01	
+GCA_000470495.1	Cb185	Coxiella burnetii Cb185		Cb185			Cb 185			Scaffold	2013-09-17	CBTH01	1
+GCF_000470495.1	Cb185	Coxiella burnetii Cb185		Cb185			Cb 185		GCF_000470495.1-RS_2024_06_24	Scaffold	2013-09-17	CBTH01	1
+GCA_000169495.2	ASM16949v2	Coxiella burnetii Q321		Q321					Annotation submitted by TIGR	Contig	2012-07-27	AAYJ01	
+GCF_000169495.2	ASM16949v2	Coxiella burnetii Q321		Q321					GCF_000169495.2-RS_2025_03_12	Contig	2012-07-27	AAYJ01	
+GCA_000359545.5	G255_GS	Coxiella burnetii Cb175_Guyana		Cb175_Guyana						Complete Genome	2015-04-03		2
+GCA_028882305.1	ASM2888230v1	Coxiella burnetii					SR2021		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-02-27	JARBIR01	
+GCA_044902025.1	ASM4490202v1	Coxiella burnetii		134					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2024-11-13	JBJCIS01	
+GCA_000751935.2	Coxiella burnetii	Coxiella burnetii RSA 493								Scaffold	2014-08-22	CCNR01	1
+GCF_000751935.2	Coxiella burnetii	Coxiella burnetii RSA 493							NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2014-08-22	CCNR01	1
+GCA_000300315.1	ASM30031v1	Coxiella burnetii cb109		cb109						Contig	2012-09-28	AKYP01	
+GCF_000300315.1	ASM30031v1	Coxiella burnetii cb109		cb109					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2012-09-28	AKYP01	

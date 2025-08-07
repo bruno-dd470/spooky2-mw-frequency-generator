@@ -1,0 +1,9 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000006565.2	TGA4	Toxoplasma gondii ME49		ME49					Annotation submitted by J. Craig Venter Institute	Chromosome	2013-08-02	ABPA02	2276
+GCF_000006565.2	TGA4	Toxoplasma gondii ME49		ME49					Annotation submitted by NCBI RefSeq	Chromosome	2013-08-02	ABPA02	2276
+GCA_016808245.1	ASM1680824v1	Toxoplasma gondii		CTG						Chromosome	2021-02-04	JACGUD01	25
+GCA_019455585.1	ASM1945558v1	Toxoplasma gondii		ME49			B7			Chromosome	2021-08-09	JACEHA01	35
+GCA_019455545.1	UPITT_Tgon_RH88_1.0	Toxoplasma gondii		RH88						Chromosome	2021-08-09	JADBJC01	18
+GCA_033216535.1	TgRH_pasteur	Toxoplasma gondii		delta Ku80			RH			Chromosome	2023-11-02	JAVJAM01	46
+GCA_013099955.1	tgrh88	Toxoplasma gondii		RH-88					Annotation submitted by The J. Craig Venter Institute	Chromosome	2020-05-15	JAAUHK01	196
+GCA_009761385.1	ASM976138v1	Toxoplasma gondii		TR01						Chromosome	2019-12-17	WOEV01	444

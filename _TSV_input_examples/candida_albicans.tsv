@@ -1,0 +1,14 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000182965.3	ASM18296v3	Candida albicans SC5314		SC5314					CGD A22-s07-m01-r01	Chromosome	2016-10-12		8
+GCF_000182965.3	ASM18296v3	Candida albicans SC5314		SC5314					CGD A22-s07-m01-r01	Chromosome	2016-10-12		8
+GCA_041438225.1	C.albicans_101_pri1.0	Candida albicans		101					Annotation submitted by SIB Swiss Institute of Bioinformatics	Complete Genome	2024-08-23	JBEPJV01	8
+GCA_032688725.1	ASM3268872v1	Candida albicans		SC5314						Complete Genome	2023-10-16		8
+GCA_003454735.1	ASM345473v1	Candida albicans		TIMM 1768						Chromosome	2018-09-05		8
+GCA_002837675.1	ASM283767v1	Candida albicans		SC5314-P0						Chromosome	2017-12-13		8
+GCA_002835845.1	ASM283584v1	Candida albicans		SC5314-GTH12						Chromosome	2017-12-12		8
+GCA_005890765.1	ASM589076v1	Candida albicans		NCYC 4144						Chromosome	2019-05-31	VBUV01	8
+GCA_041438215.1	C.albicans_101_alt1.0	Candida albicans		101					Annotation submitted by SIB Swiss Institute of Bioinformatics	Chromosome	2024-08-23	JBEPJU01	10
+GCA_005890775.1	ASM589077v1	Candida albicans		NCYC 4145						Chromosome	2019-05-31	VBUX01	8
+GCA_005890745.1	ASM589074v1	Candida albicans		NCYC 4146						Chromosome	2019-05-31	VBUZ01	8
+GCA_017309835.1	UM_Calb_Chn1	Candida albicans CHN1		CHN1						Chromosome	2021-03-10	JAFFGX01	20
+GCA_000149445.2	ASM14944v2	Candida albicans WO-1		WO-1					Annotation submitted by Broad Institute	Chromosome	2009-06-03	AAFO01	16

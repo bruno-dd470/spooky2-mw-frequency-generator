@@ -1,0 +1,94 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000026005.1	ASM2600v1	Ehrlichia ruminantium str. Welgevonden		Welgevonden					Annotation submitted by University of Pretoria, South Africa	Complete Genome	2005-01-05		1
+GCF_000026005.1	ASM2600v1	Ehrlichia ruminantium str. Welgevonden		Welgevonden					GCF_000026005.1-RS_2025_01_08	Complete Genome	2005-01-05		1
+GCA_000013145.1	ASM1314v1	Ehrlichia chaffeensis str. Arkansas		Arkansas					Annotation submitted by TIGR	Complete Genome	2006-02-21		1
+GCF_000013145.1	ASM1314v1	Ehrlichia chaffeensis str. Arkansas		Arkansas					GCF_000013145.1-RS_2025_01_08	Complete Genome	2006-02-21		1
+GCA_000508225.1	ASM50822v1	Ehrlichia muris AS145		AS145					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2013-12-16		1
+GCF_000508225.1	ASM50822v1	Ehrlichia muris AS145		AS145					GCF_000508225.1-RS_2025_01_08	Complete Genome	2013-12-16		1
+GCA_000632845.1	ASM63284v1	Ehrlichia japonica		HF					Annotation submitted by IGS	Complete Genome	2014-04-17		1
+GCF_000632845.1	ASM63284v1	Ehrlichia japonica		HF					GCF_000632845.1-RS_2025_01_08	Complete Genome	2014-04-17		1
+GCA_000012565.1	ASM1256v1	Ehrlichia canis str. Jake		Jake					Annotation submitted by DOE Joint Genome Institute	Complete Genome	2005-08-12		1
+GCF_000012565.1	ASM1256v1	Ehrlichia canis str. Jake		Jake					GCF_000012565.1-RS_2025_01_08	Complete Genome	2005-08-12		1
+GCA_004181775.1	ASM418177v1	Ehrlichia minasensis		B11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2019-02-12	QOHL01	
+GCF_004181775.1	ASM418177v1	Ehrlichia minasensis		B11					GCF_004181775.1-RS_2025_01_08	Contig	2019-02-12	QOHL01	
+GCA_000050425.1	ASM5042v1	Ehrlichia ruminantium str. Welgevonden		Welgevonden					Annotation submitted by CIRAD, France	Complete Genome	2005-02-01		1
+GCF_000050425.1	ASM5042v1	Ehrlichia ruminantium str. Welgevonden		Welgevonden					GCF_000050425.1-RS_2025_01_08	Complete Genome	2005-02-01		1
+GCA_022814825.1	ASM2281482v1	Ehrlichia ruminantium					Attenuated Welgevonden		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-04-04		1
+GCF_022814825.1	ASM2281482v1	Ehrlichia ruminantium					Attenuated Welgevonden		GCF_022814825.1-RS_2025_01_08	Complete Genome	2022-04-04		1
+GCA_013461095.1	ASM1346109v1	Ehrlichia ruminantium		Springbokfontein4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-07-22		1
+GCF_013461095.1	ASM1346109v1	Ehrlichia ruminantium		Springbokfontein4					GCF_013461095.1-RS_2025_01_08	Complete Genome	2020-07-22		1
+GCA_013462075.1	ASM1346207v1	Ehrlichia ruminantium		Grootvallei					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-07-22		1
+GCF_013462075.1	ASM1346207v1	Ehrlichia ruminantium		Grootvallei					GCF_013462075.1-RS_2025_01_08	Complete Genome	2020-07-22		1
+GCA_013461585.1	ASM1346158v1	Ehrlichia ruminantium		Nonile					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-07-22		1
+GCF_013461585.1	ASM1346158v1	Ehrlichia ruminantium		Nonile					GCF_013461585.1-RS_2025_01_08	Complete Genome	2020-07-22		1
+GCA_013460375.1	ASM1346037v1	Ehrlichia ruminantium		Springbokfontein7					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-07-22		1
+GCF_013460375.1	ASM1346037v1	Ehrlichia ruminantium		Springbokfontein7					GCF_013460375.1-RS_2025_01_08	Complete Genome	2020-07-22		1
+GCA_013461435.1	ASM1346143v1	Ehrlichia ruminantium		Springbokfontein1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-07-22		1
+GCF_013461435.1	ASM1346143v1	Ehrlichia ruminantium		Springbokfontein1					GCF_013461435.1-RS_2025_01_08	Complete Genome	2020-07-22		1
+GCA_013460855.1	ASM1346085v1	Ehrlichia ruminantium		Springbokfontein5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2020-07-22		1
+GCF_013460855.1	ASM1346085v1	Ehrlichia ruminantium		Springbokfontein5					GCF_013460855.1-RS_2025_01_08	Complete Genome	2020-07-22		1
+GCA_000050405.1	ASM5040v1	Ehrlichia ruminantium str. Gardel		Gardel					Annotation submitted by CIRAD, France	Complete Genome	2005-02-01		1
+GCF_000050405.1	ASM5040v1	Ehrlichia ruminantium str. Gardel		Gardel					GCF_000050405.1-RS_2025_01_08	Complete Genome	2005-02-01		1
+GCA_000632865.1	ASM63286v1	Ehrlichia chaffeensis str. Jax		Jax					Annotation submitted by IGS	Complete Genome	2014-04-17		1
+GCF_000632865.1	ASM63286v1	Ehrlichia chaffeensis str. Jax		Jax					GCF_000632865.1-RS_2025_01_08	Complete Genome	2014-04-17		1
+GCA_000632885.1	ASM63288v1	Ehrlichia chaffeensis str. Liberty		Liberty					Annotation submitted by IGS	Complete Genome	2014-04-17		1
+GCF_000632885.1	ASM63288v1	Ehrlichia chaffeensis str. Liberty		Liberty					GCF_000632885.1-RS_2025_01_08	Complete Genome	2014-04-17		1
+GCA_000632905.1	ASM63290v1	Ehrlichia chaffeensis str. Osceola		Osceola					Annotation submitted by IGS	Complete Genome	2014-04-17		1
+GCF_000632905.1	ASM63290v1	Ehrlichia chaffeensis str. Osceola		Osceola					GCF_000632905.1-RS_2025_01_08	Complete Genome	2014-04-17		1
+GCA_000632945.1	ASM63294v1	Ehrlichia chaffeensis str. Wakulla		Wakulla					Annotation submitted by IGS	Complete Genome	2014-04-17		1
+GCF_000632945.1	ASM63294v1	Ehrlichia chaffeensis str. Wakulla		Wakulla					GCF_000632945.1-RS_2025_01_08	Complete Genome	2014-04-17		1
+GCA_000632925.1	ASM63292v1	Ehrlichia chaffeensis str. Saint Vincent		Saint Vincent					Annotation submitted by IGS	Complete Genome	2014-04-17		1
+GCF_000632925.1	ASM63292v1	Ehrlichia chaffeensis str. Saint Vincent		Saint Vincent					GCF_000632925.1-RS_2025_01_08	Complete Genome	2014-04-17		1
+GCA_000632815.1	ASM63281v1	Ehrlichia chaffeensis str. Heartland		Heartland					Annotation submitted by IGS	Complete Genome	2014-04-17		1
+GCF_000632815.1	ASM63281v1	Ehrlichia chaffeensis str. Heartland		Heartland					GCF_000632815.1-RS_2025_01_08	Complete Genome	2014-04-17		1
+GCA_000632965.1	ASM63296v1	Ehrlichia chaffeensis str. West Paces		West Paces					Annotation submitted by IGS	Complete Genome	2014-04-17		1
+GCF_000632965.1	ASM63296v1	Ehrlichia chaffeensis str. West Paces		West Paces					GCF_000632965.1-RS_2025_01_08	Complete Genome	2014-04-17		1
+GCA_002879995.1	ASM287999v1	Ehrlichia canis		YZ-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2018-01-15		1
+GCF_002879995.1	ASM287999v1	Ehrlichia canis		YZ-1					GCF_002879995.1-RS_2025_01_08	Complete Genome	2018-01-15		1
+GCA_021869995.1	ASM2186999v1	Ehrlichia canis		21-00950-0007					Annotation submitted by CSIRO	Complete Genome	2022-02-02		1
+GCF_021869995.1	ASM2186999v1	Ehrlichia canis		21-00950-0007					GCF_021869995.1-RS_2025_01_08	Complete Genome	2022-02-02		1
+GCA_021870015.1	ASM2187001v1	Ehrlichia canis		20-02677-0001					Annotation submitted by CSIRO	Complete Genome	2022-02-02		1
+GCF_021870015.1	ASM2187001v1	Ehrlichia canis		20-02677-0001					GCF_021870015.1-RS_2025_01_08	Complete Genome	2022-02-02		1
+GCA_021870035.1	ASM2187003v1	Ehrlichia canis		20-01904-0002					Annotation submitted by CSIRO	Complete Genome	2022-02-02		1
+GCF_021870035.1	ASM2187003v1	Ehrlichia canis		20-01904-0002					GCF_021870035.1-RS_2025_01_08	Complete Genome	2022-02-02		1
+GCA_028752135.1	ASM2875213v1	Ehrlichia sp. JZT12		JZT12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-02-21		1
+GCA_013461265.1	ASM1346126v1	Ehrlichia ruminantium		Springbokfontein2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2020-07-22		1
+GCF_013461265.1	ASM1346126v1	Ehrlichia ruminantium		Springbokfontein2					GCF_013461265.1-RS_2025_01_08	Chromosome	2020-07-22		1
+GCA_013461855.1	ASM1346185v1	Ehrlichia ruminantium		Kwanyanga					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2020-07-22		1
+GCF_013461855.1	ASM1346185v1	Ehrlichia ruminantium		Kwanyanga					GCF_013461855.1-RS_2025_01_08	Chromosome	2020-07-22		1
+GCA_013461715.1	ASM1346171v1	Ehrlichia ruminantium		Mara87-7					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2020-07-22		1
+GCF_013461715.1	ASM1346171v1	Ehrlichia ruminantium		Mara87-7					GCF_013461715.1-RS_2025_01_08	Chromosome	2020-07-22		1
+GCA_009728835.1	ASM972883v1	Ehrlichia ruminantium		Omatjenne					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2019-12-04		1
+GCF_009728835.1	ASM972883v1	Ehrlichia ruminantium		Omatjenne					GCF_009728835.1-RS_2025_01_08	Chromosome	2019-12-04		1
+GCA_009728815.1	ASM972881v1	Ehrlichia ruminantium		Riverside					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2019-12-04		1
+GCF_009728815.1	ASM972881v1	Ehrlichia ruminantium		Riverside					GCF_009728815.1-RS_2025_01_08	Chromosome	2019-12-04		1
+GCA_013460615.1	ASM1346061v1	Ehrlichia ruminantium		Springbokfontein6					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2020-07-22		1
+GCF_013460615.1	ASM1346061v1	Ehrlichia ruminantium		Springbokfontein6					GCF_013460615.1-RS_2025_01_08	Chromosome	2020-07-22		1
+GCA_022814805.1	ASM2281480v1	Ehrlichia ruminantium		Um Banein					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2022-04-04		1
+GCF_022814805.1	ASM2281480v1	Ehrlichia ruminantium		Um Banein					GCF_022814805.1-RS_2025_01_08	Chromosome	2022-04-04		1
+GCA_009728855.1	ASM972885v1	Ehrlichia ruminantium		Kumm2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2019-12-04		1
+GCF_009728855.1	ASM972885v1	Ehrlichia ruminantium		Kumm2					GCF_009728855.1-RS_2025_01_08	Chromosome	2019-12-04		1
+GCA_022833055.1	ASM2283305v1	Ehrlichia ruminantium		Blaauwkrans					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2022-04-07		1
+GCF_022833055.1	ASM2283305v1	Ehrlichia ruminantium		Blaauwkrans					GCF_022833055.1-RS_2025_01_08	Chromosome	2022-04-07		1
+GCA_002019755.1	ASM201975v1	Ehrlichia ruminantium		Senegal virulent						Scaffold	2017-03-06	MQUJ01	1
+GCF_002019755.1	ASM201975v1	Ehrlichia ruminantium		Senegal virulent					GCF_002019755.1-RS_2025_01_08	Scaffold	2017-03-06	MQUJ01	1
+GCA_002189655.1	ASM218965v1	Ehrlichia ruminantium		Senegalp63						Scaffold	2017-06-12	MRDC01	1
+GCF_002189655.1	ASM218965v1	Ehrlichia ruminantium		Senegalp63					GCF_002189655.1-RS_2025_01_08	Scaffold	2017-06-12	MRDC01	1
+GCA_001686265.1	ER_CSP_1.0	Ehrlichia ruminantium		Crystal Springs					Annotation submitted by Graduate School of Veterinary Medicine Hokkaido University	Contig	2016-05-03	BDDK01	
+GCF_001686265.1	ER_CSP_1.0	Ehrlichia ruminantium		Crystal Springs					GCF_001686265.1-RS_2025_01_08	Contig	2016-05-03	BDDK01	
+GCA_001686285.1	ER_KSE_1.0	Ehrlichia ruminantium		Kerr Seringe					Annotation submitted by Graduate School of Veterinary Medicine Hokkaido University	Contig	2016-05-03	BDDL01	
+GCF_001686285.1	ER_KSE_1.0	Ehrlichia ruminantium		Kerr Seringe					GCF_001686285.1-RS_2025_01_08	Contig	2016-05-03	BDDL01	
+GCA_001686325.1	ER_SAN_1.0	Ehrlichia ruminantium		Sankat 430					Annotation submitted by Graduate School of Veterinary Medicine Hokkaido University	Contig	2016-05-03	BDDN01	
+GCF_001686325.1	ER_SAN_1.0	Ehrlichia ruminantium		Sankat 430					GCF_001686325.1-RS_2025_01_08	Contig	2016-05-03	BDDN01	
+GCA_001608495.1	ERUM001-SEQ-1-ASM-1	Ehrlichia ruminantium		Palm River					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2016-04-04	LUFS01	
+GCF_001608495.1	ERUM001-SEQ-1-ASM-1	Ehrlichia ruminantium		Palm River					GCF_001608495.1-RS_2025_01_08	Contig	2016-04-04	LUFS01	
+GCA_001686305.1	ER_POK_1.0	Ehrlichia ruminantium		Pokoase 417					Annotation submitted by Graduate School of Veterinary Medicine Hokkaido University	Contig	2016-05-03	BDDM01	
+GCF_001686305.1	ER_POK_1.0	Ehrlichia ruminantium		Pokoase 417					GCF_001686305.1-RS_2025_01_08	Contig	2016-05-03	BDDM01	
+GCA_000964755.1	ASM96475v1	Ehrlichia cf. muris str. EmCRT		EmCRT					Annotation submitted by IGS	Contig	2015-03-27	LANU01	
+GCF_000964755.1	ASM96475v1	Ehrlichia cf. muris str. EmCRT		EmCRT					GCF_000964755.1-RS_2025_01_08	Contig	2015-03-27	LANU01	
+GCA_044467345.1	ASM4446734v1	Ehrlichia muris		SM						Contig	2024-11-05	JBFUOI01	
+GCF_044467345.1	ASM4446734v1	Ehrlichia muris		SM					GCF_044467345.1-RS_2025_01_08	Contig	2024-11-05	JBFUOI01	
+GCA_002148345.1	ASM214834v1	Ehrlichia sp. Wisconsin_h		Wisconsin_h					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-05-17	JHOH01	
+GCF_002148345.1	ASM214834v1	Ehrlichia sp. Wisconsin_h		Wisconsin_h					GCF_002148345.1-RS_2025_01_08	Contig	2017-05-17	JHOH01	
+GCA_000825765.1	Assembly of Ehrlichia mineirensis	Ehrlichia minasensis		UFMG-EV					Annotation submitted by ERA7	Contig	2014-12-01	CDGH01	
+GCF_000825765.1	Assembly of Ehrlichia mineirensis	Ehrlichia minasensis		UFMG-EV					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2014-12-01	CDGH01	

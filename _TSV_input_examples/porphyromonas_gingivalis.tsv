@@ -1,0 +1,216 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000010505.1	ASM1050v1	Porphyromonas gingivalis ATCC 33277		ATCC 33277					Annotation submitted by Kitasato University	Complete Genome	2008-05-20		1
+GCF_000010505.1	ASM1050v1	Porphyromonas gingivalis ATCC 33277		ATCC 33277					GCF_000010505.1-RS_2024_12_09	Complete Genome	2008-05-20		1
+GCA_002892575.1	ASM289257v1	Porphyromonas gingivalis ATCC 33277		ATCC 33277					Annotation submitted by CNRS - Universite de Rennes 1	Complete Genome	2018-01-19		1
+GCF_002892575.1	ASM289257v1	Porphyromonas gingivalis ATCC 33277		ATCC 33277					GCF_002892575.1-RS_2024_12_23	Complete Genome	2018-01-19		1
+GCA_028335085.1	ASM2833508v1	Porphyromonas gingivalis		HG1691old					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		1
+GCF_028335085.1	ASM2833508v1	Porphyromonas gingivalis		HG1691old					GCF_028335085.1-RS_2025_03_01	Complete Genome	2023-01-31		1
+GCA_028335125.1	ASM2833512v1	Porphyromonas gingivalis		ATCC 49417					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		1
+GCF_028335125.1	ASM2833512v1	Porphyromonas gingivalis		ATCC 49417					GCF_028335125.1-RS_2025_03_01	Complete Genome	2023-01-31		1
+GCA_030440495.1	ASM3044049v1	Porphyromonas gingivalis		grey					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		1
+GCF_030440495.1	ASM3044049v1	Porphyromonas gingivalis		grey					GCF_030440495.1-RS_2024_07_13	Complete Genome	2023-07-12		1
+GCA_030440475.1	ASM3044047v1	Porphyromonas gingivalis		yellow					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-07-12		1
+GCF_030440475.1	ASM3044047v1	Porphyromonas gingivalis		yellow					GCF_030440475.1-RS_2024_07_13	Complete Genome	2023-07-12		1
+GCA_002754075.1	ASM275407v1	Porphyromonas gingivalis		KCOM 2805					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002754075.1	ASM275407v1	Porphyromonas gingivalis		KCOM 2805					GCF_002754075.1-RS_2024_12_11	Complete Genome	2017-11-06		1
+GCA_002753975.1	ASM275397v1	Porphyromonas gingivalis		KCOM 2801					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002753975.1	ASM275397v1	Porphyromonas gingivalis		KCOM 2801					GCF_002753975.1-RS_2024_10_25	Complete Genome	2017-11-06		1
+GCA_002754115.1	ASM275411v1	Porphyromonas gingivalis		KCOM 2796					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002754115.1	ASM275411v1	Porphyromonas gingivalis		KCOM 2796					GCF_002754115.1-RS_2024_10_25	Complete Genome	2017-11-06		1
+GCA_002753955.1	ASM275395v1	Porphyromonas gingivalis		KCOM 2799					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002753955.1	ASM275395v1	Porphyromonas gingivalis		KCOM 2799					GCF_002753955.1-RS_2024_10_25	Complete Genome	2017-11-06		1
+GCA_002754055.1	ASM275405v1	Porphyromonas gingivalis		KCOM 2804					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002754055.1	ASM275405v1	Porphyromonas gingivalis		KCOM 2804					GCF_002754055.1-RS_2024_12_11	Complete Genome	2017-11-06		1
+GCA_018141745.1	ASM1814174v1	Porphyromonas gingivalis		LyG-2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-28		1
+GCF_018141745.1	ASM1814174v1	Porphyromonas gingivalis		LyG-2					GCF_018141745.1-RS_2024_05_17	Complete Genome	2021-04-28		1
+GCA_018141765.1	ASM1814176v1	Porphyromonas gingivalis		LyG-1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2021-04-28		1
+GCF_018141765.1	ASM1814176v1	Porphyromonas gingivalis		LyG-1					GCF_018141765.1-RS_2024_05_17	Complete Genome	2021-04-28		1
+GCA_002754135.1	ASM275413v1	Porphyromonas gingivalis		KCOM 2798					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002754135.1	ASM275413v1	Porphyromonas gingivalis		KCOM 2798					GCF_002754135.1-RS_2024_10_23	Complete Genome	2017-11-06		1
+GCA_030144345.1	ASM3014434v1	Porphyromonas gingivalis		LyEC01						Complete Genome	2023-06-01		1
+GCF_030144345.1	ASM3014434v1	Porphyromonas gingivalis		LyEC01					GCF_030144345.1-RS_2024_05_31	Complete Genome	2023-06-01		1
+GCA_030252365.1	ASM3025236v1	Porphyromonas gingivalis		LyEC02					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-06-11		1
+GCF_030252365.1	ASM3025236v1	Porphyromonas gingivalis		LyEC02					GCF_030252365.1-RS_2024_06_10	Complete Genome	2023-06-11		1
+GCA_028335105.1	ASM2833510v1	Porphyromonas gingivalis		A7436-C					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2023-01-31		1
+GCF_028335105.1	ASM2833510v1	Porphyromonas gingivalis		A7436-C					GCF_028335105.1-RS_2025_03_01	Complete Genome	2023-01-31		1
+GCA_018141805.1	ASM1814180v1	Porphyromonas gingivalis		GMU202011						Complete Genome	2021-04-28		1
+GCF_018141805.1	ASM1814180v1	Porphyromonas gingivalis		GMU202011					GCF_018141805.1-RS_2024_05_17	Complete Genome	2021-04-28		1
+GCA_002754015.1	ASM275401v1	Porphyromonas gingivalis		KCOM 2802					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002754015.1	ASM275401v1	Porphyromonas gingivalis		KCOM 2802					GCF_002754015.1-RS_2024_10_23	Complete Genome	2017-11-06		1
+GCA_001263815.1	ASM126381v1	Porphyromonas gingivalis		A7436					Annotation submitted by University of Florida	Complete Genome	2015-08-11		1
+GCF_001263815.1	ASM126381v1	Porphyromonas gingivalis		A7436					GCF_001263815.1-RS_2024_10_23	Complete Genome	2015-08-11		1
+GCA_002753935.1	ASM275393v1	Porphyromonas gingivalis		KCOM 3131					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002753935.1	ASM275393v1	Porphyromonas gingivalis		KCOM 3131					GCF_002753935.1-RS_2024_10_23	Complete Genome	2017-11-06		1
+GCA_002754035.1	ASM275403v1	Porphyromonas gingivalis		KCOM 2803					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002754035.1	ASM275403v1	Porphyromonas gingivalis		KCOM 2803					GCF_002754035.1-RS_2024_10_23	Complete Genome	2017-11-06		1
+GCA_002754095.1	ASM275409v1	Porphyromonas gingivalis		KCOM 3001					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002754095.1	ASM275409v1	Porphyromonas gingivalis		KCOM 3001					GCF_002754095.1-RS_2024_10_23	Complete Genome	2017-11-06		1
+GCA_023822425.1	ASM2382242v1	Porphyromonas gingivalis		W50					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-21		1
+GCF_023822425.1	ASM2382242v1	Porphyromonas gingivalis		W50					GCF_023822425.1-RS_2024_08_09	Complete Genome	2022-06-21		1
+GCA_002892595.1	ASM289259v1	Porphyromonas gingivalis		W83					Annotation submitted by CNRS - Universite de Rennes 1	Complete Genome	2018-01-19		1
+GCF_002892595.1	ASM289259v1	Porphyromonas gingivalis		W83					GCF_002892595.1-RS_2024_03_31	Complete Genome	2018-01-19		1
+GCA_002892555.1	ASM289255v1	Porphyromonas gingivalis		TDC 60					Annotation submitted by CNRS - Universite de Rennes 1	Complete Genome	2018-01-19		1
+GCF_002892555.1	ASM289255v1	Porphyromonas gingivalis		TDC 60					GCF_002892555.1-RS_2024_03_29	Complete Genome	2018-01-19		1
+GCA_023822445.1	ASM2382244v1	Porphyromonas gingivalis		W50/BE1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-21		1
+GCF_023822445.1	ASM2382244v1	Porphyromonas gingivalis		W50/BE1					GCF_023822445.1-RS_2024_11_06	Complete Genome	2022-06-21		1
+GCA_023822465.1	ASM2382246v1	Porphyromonas gingivalis		W50/BR1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2022-06-21		1
+GCF_023822465.1	ASM2382246v1	Porphyromonas gingivalis		W50/BR1					GCF_023822465.1-RS_2024_08_09	Complete Genome	2022-06-21		1
+GCA_002754155.1	ASM275415v1	Porphyromonas gingivalis		KCOM 2800					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Complete Genome	2017-11-06		1
+GCF_002754155.1	ASM275415v1	Porphyromonas gingivalis		KCOM 2800					GCF_002754155.1-RS_2024_10_25	Complete Genome	2017-11-06		1
+GCA_000007585.1	ASM758v1	Porphyromonas gingivalis W83		W83					Annotation submitted by Porphyromonas gingivalis Genome Project	Complete Genome	2003-09-02		1
+GCF_000007585.1	ASM758v1	Porphyromonas gingivalis W83		W83					GCF_000007585.1-RS_2024_10_23	Complete Genome	2003-09-02		1
+GCA_001314265.1	ASM131426v1	Porphyromonas gingivalis 381		381					Annotation submitted by University of Florida	Complete Genome	2015-10-14		1
+GCF_001314265.1	ASM131426v1	Porphyromonas gingivalis 381		381					GCF_001314265.1-RS_2025_03_03	Complete Genome	2015-10-14		1
+GCA_001274615.1	ASM127461v1	Porphyromonas gingivalis AJW4		AJW4					Annotation submitted by University of Florida	Complete Genome	2015-08-26		1
+GCF_001274615.1	ASM127461v1	Porphyromonas gingivalis AJW4		AJW4					GCF_001274615.1-RS_2024_10_23	Complete Genome	2015-08-26		1
+GCA_000270225.1	ASM27022v1	Porphyromonas gingivalis TDC60		TDC60					Annotation submitted by Tokyo Medical and Dental University	Complete Genome	2011-05-23		1
+GCF_000270225.1	ASM27022v1	Porphyromonas gingivalis TDC60		TDC60					GCF_000270225.1-RS_2024_10_23	Complete Genome	2011-05-23		1
+GCA_001444325.1	ASM144432v1	Porphyromonas gingivalis A7A1-28		A7A1-28					Annotation submitted by University of Florida	Complete Genome	2015-11-17		1
+GCF_001444325.1	ASM144432v1	Porphyromonas gingivalis A7A1-28		A7A1-28					GCF_001444325.1-RS_2025_03_03	Complete Genome	2015-11-17		1
+GCA_000739415.1	ASM73941v1	Porphyromonas gingivalis		HG66					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Chromosome	2014-08-14		1
+GCF_000739415.1	ASM73941v1	Porphyromonas gingivalis		HG66					GCF_000739415.1-RS_2024_10_25	Chromosome	2014-08-14		1
+GCA_031323855.1	ASM3132385v1	Porphyromonas gingivalis		DSM 20709					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-09-10	JAVIVL01	
+GCF_031323855.1	ASM3132385v1	Porphyromonas gingivalis		DSM 20709					GCF_031323855.1-RS_2024_12_23	Contig	2023-09-10	JAVIVL01	
+GCA_028993465.1	ASM2899346v1	Porphyromonas gingivalis		ATCC 49417						Contig	2023-03-03	JARFMC01	
+GCF_028993465.1	ASM2899346v1	Porphyromonas gingivalis		ATCC 49417					GCF_028993465.1-RS_2024_04_02	Contig	2023-03-03	JARFMC01	
+GCA_029911295.1	ASM2991129v1	Porphyromonas gingivalis		Bg4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2023-05-01	JARYSV01	
+GCF_029911295.1	ASM2991129v1	Porphyromonas gingivalis		Bg4					GCF_029911295.1-RS_2024_12_11	Contig	2023-05-01	JARYSV01	
+GCA_002529375.1	ASM252937v1	Porphyromonas gingivalis		WW2842					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLW01	
+GCF_002529375.1	ASM252937v1	Porphyromonas gingivalis		WW2842					GCF_002529375.1-RS_2024_08_23	Contig	2017-10-11	NSLW01	
+GCA_900157325.1	3A1	Porphyromonas gingivalis		3A1			3A1		Annotation submitted by Melbourne Dental School, University of Melbourne	Contig	2017-02-02	FUFC01	
+GCF_900157325.1	3A1	Porphyromonas gingivalis		3A1			3A1		GCF_900157325.1-RS_2024_08_17	Contig	2017-02-02	FUFC01	
+GCA_002204455.1	ASM220445v1	Porphyromonas gingivalis		KCOM 2797					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-06-21	NHRU01	44
+GCF_002204455.1	ASM220445v1	Porphyromonas gingivalis		KCOM 2797					GCF_002204455.1-RS_2024_08_21	Scaffold	2017-06-21	NHRU01	44
+GCA_040364375.1	ASM4036437v1	Porphyromonas gingivalis		NBRC 115150					Annotation submitted by Biological Resource Center, National Institute of Technology and Evaluation (NBRC)	Contig	2024-03-26	BAABSJ01	
+GCF_040364375.1	ASM4036437v1	Porphyromonas gingivalis		NBRC 115150					GCF_040364375.1-RS_2024_06_30	Contig	2024-03-26	BAABSJ01	
+GCA_900157265.1	A7A1-28	Porphyromonas gingivalis		A7A1_28			A7A1_28		Annotation submitted by Melbourne Dental School, University of Melbourne	Scaffold	2017-02-02	FUFF01	22
+GCF_900157265.1	A7A1-28	Porphyromonas gingivalis		A7A1_28			A7A1_28		GCF_900157265.1-RS_2024_08_17	Scaffold	2017-02-02	FUFF01	22
+GCA_002529205.1	ASM252920v1	Porphyromonas gingivalis		WW5019					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLM01	
+GCF_002529205.1	ASM252920v1	Porphyromonas gingivalis		WW5019					GCF_002529205.1-RS_2024_08_22	Contig	2017-10-11	NSLM01	
+GCA_002529125.1	ASM252912v1	Porphyromonas gingivalis		WW5127					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLL01	
+GCF_002529125.1	ASM252912v1	Porphyromonas gingivalis		WW5127					GCF_002529125.1-RS_2024_08_22	Contig	2017-10-11	NSLL01	
+GCA_040365875.1	ASM4036587v1	Porphyromonas gingivalis		NBRC 115149					Annotation submitted by Biological Resource Center, National Institute of Technology and Evaluation (NBRC)	Contig	2024-03-26	BAABSI01	
+GCF_040365875.1	ASM4036587v1	Porphyromonas gingivalis		NBRC 115149					GCF_040365875.1-RS_2024_06_28	Contig	2024-03-26	BAABSI01	
+GCA_002529155.1	ASM252915v1	Porphyromonas gingivalis		WW2903					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLS01	
+GCF_002529155.1	ASM252915v1	Porphyromonas gingivalis		WW2903					GCF_002529155.1-RS_2024_08_22	Contig	2017-10-11	NSLS01	
+GCA_002529365.1	ASM252936v1	Porphyromonas gingivalis		WW3102					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLO01	
+GCF_002529365.1	ASM252936v1	Porphyromonas gingivalis		WW3102					GCF_002529365.1-RS_2024_08_23	Contig	2017-10-11	NSLO01	
+GCA_040366645.1	ASM4036664v1	Porphyromonas gingivalis		NBRC 115148					Annotation submitted by Biological Resource Center, National Institute of Technology and Evaluation (NBRC)	Contig	2024-03-26	BAABSH01	
+GCF_040366645.1	ASM4036664v1	Porphyromonas gingivalis		NBRC 115148					GCF_040366645.1-RS_2024_06_28	Contig	2024-03-26	BAABSH01	
+GCA_001553795.1	ASM155379v1	Porphyromonas gingivalis		MP4-504					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2016-02-09	LOEL01	
+GCF_001553795.1	ASM155379v1	Porphyromonas gingivalis		MP4-504					GCF_001553795.1-RS_2024_10_25	Contig	2016-02-09	LOEL01	
+GCA_002529145.1	ASM252914v1	Porphyromonas gingivalis		WW3039					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLN01	
+GCF_002529145.1	ASM252914v1	Porphyromonas gingivalis		WW3039					GCF_002529145.1-RS_2024_08_22	Contig	2017-10-11	NSLN01	
+GCA_040372475.1	ASM4037247v1	Porphyromonas gingivalis		NBRC 115151					Annotation submitted by Biological Resource Center, National Institute of Technology and Evaluation (NBRC)	Contig	2024-03-26	BAABSK01	
+GCF_040372475.1	ASM4037247v1	Porphyromonas gingivalis		NBRC 115151					GCF_040372475.1-RS_2024_06_28	Contig	2024-03-26	BAABSK01	
+GCA_002529235.1	ASM252923v1	Porphyromonas gingivalis		WW3040					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLP01	
+GCF_002529235.1	ASM252923v1	Porphyromonas gingivalis		WW3040					GCF_002529235.1-RS_2024_08_22	Contig	2017-10-11	NSLP01	
+GCA_021406705.1	ASM2140670v1	Porphyromonas gingivalis		TV14					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBM01	
+GCF_021406705.1	ASM2140670v1	Porphyromonas gingivalis		TV14					GCF_021406705.1-RS_2024_04_03	Contig	2022-01-10	JAEMBM01	
+GCA_002529285.1	ASM252928v1	Porphyromonas gingivalis		WW2931					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLR01	
+GCF_002529285.1	ASM252928v1	Porphyromonas gingivalis		WW2931					GCF_002529285.1-RS_2024_08_22	Contig	2017-10-11	NSLR01	
+GCA_900157285.1	13-1	Porphyromonas gingivalis		13_1			13_1		Annotation submitted by Melbourne Dental School, University of Melbourne	Scaffold	2017-02-08	FUGG01	68
+GCF_900157285.1	13-1	Porphyromonas gingivalis		13_1			13_1		GCF_900157285.1-RS_2024_08_17	Scaffold	2017-02-08	FUGG01	68
+GCA_021406645.1	ASM2140664v1	Porphyromonas gingivalis		B158					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBJ01	
+GCF_021406645.1	ASM2140664v1	Porphyromonas gingivalis		B158					GCF_021406645.1-RS_2024_04_03	Contig	2022-01-10	JAEMBJ01	
+GCA_900157275.1	84-3	Porphyromonas gingivalis		84_3			84_3		Annotation submitted by Melbourne Dental School, University of Melbourne	Scaffold	2017-02-02	FUFG01	50
+GCF_900157275.1	84-3	Porphyromonas gingivalis		84_3			84_3		GCF_900157275.1-RS_2024_08_17	Scaffold	2017-02-02	FUFG01	50
+GCA_021406845.1	ASM2140684v1	Porphyromonas gingivalis		222					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBR01	
+GCF_021406845.1	ASM2140684v1	Porphyromonas gingivalis		222					GCF_021406845.1-RS_2024_04_03	Contig	2022-01-10	JAEMBR01	
+GCA_002529425.1	ASM252942v1	Porphyromonas gingivalis		WW2096					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLX01	
+GCF_002529425.1	ASM252942v1	Porphyromonas gingivalis		WW2096					GCF_002529425.1-RS_2024_08_23	Contig	2017-10-11	NSLX01	
+GCA_002529345.1	ASM252934v1	Porphyromonas gingivalis		WW2952					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLQ01	
+GCF_002529345.1	ASM252934v1	Porphyromonas gingivalis		WW2952					GCF_002529345.1-RS_2024_08_23	Contig	2017-10-11	NSLQ01	
+GCA_021406735.1	ASM2140673v1	Porphyromonas gingivalis		Kyudai-4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBN01	
+GCF_021406735.1	ASM2140673v1	Porphyromonas gingivalis		Kyudai-4					GCF_021406735.1-RS_2024_04_03	Contig	2022-01-10	JAEMBN01	
+GCA_003862255.1	ASM386225v1	Porphyromonas gingivalis		381OKJP					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2018-12-04	QPGS01	
+GCF_003862255.1	ASM386225v1	Porphyromonas gingivalis		381OKJP					GCF_003862255.1-RS_2024_11_19	Contig	2018-12-04	QPGS01	
+GCA_002529185.1	ASM252918v1	Porphyromonas gingivalis		WW2866					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLV01	
+GCF_002529185.1	ASM252918v1	Porphyromonas gingivalis		WW2866					GCF_002529185.1-RS_2024_08_22	Contig	2017-10-11	NSLV01	
+GCA_021406685.1	ASM2140668v1	Porphyromonas gingivalis		1439					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBL01	
+GCF_021406685.1	ASM2140668v1	Porphyromonas gingivalis		1439					GCF_021406685.1-RS_2024_04_03	Contig	2022-01-10	JAEMBL01	
+GCA_900157235.1	YH522	Porphyromonas gingivalis		SU60			YH522		Annotation submitted by Melbourne Dental School, University of Melbourne	Scaffold	2017-02-02	FUFI01	53
+GCF_900157235.1	YH522	Porphyromonas gingivalis		SU60			YH522		GCF_900157235.1-RS_2024_08_17	Scaffold	2017-02-02	FUFI01	53
+GCA_021406745.1	ASM2140674v1	Porphyromonas gingivalis		B42					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2022-01-10	JAEMBK01	89
+GCF_021406745.1	ASM2140674v1	Porphyromonas gingivalis		B42					GCF_021406745.1-RS_2024_04_03	Scaffold	2022-01-10	JAEMBK01	89
+GCA_900157225.1	7BTORR	Porphyromonas gingivalis		7BTORR			7BTORR		Annotation submitted by Melbourne Dental School, University of Melbourne	Scaffold	2017-02-02	FUFD01	72
+GCF_900157225.1	7BTORR	Porphyromonas gingivalis		7BTORR			7BTORR		GCF_900157225.1-RS_2024_08_17	Scaffold	2017-02-02	FUFD01	72
+GCA_004214925.1	ASM421492v1	Porphyromonas gingivalis		H3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2019-02-20	SGAZ01	
+GCF_004214925.1	ASM421492v1	Porphyromonas gingivalis		H3					GCF_004214925.1-RS_2024_08_04	Contig	2019-02-20	SGAZ01	
+GCA_030675975.1	ASM3067597v1	Porphyromonas gingivalis		yellow_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2023-08-07	JAMZRC01	104
+GCF_030675975.1	ASM3067597v1	Porphyromonas gingivalis		yellow_1					GCF_030675975.1-RS_2024_08_09	Scaffold	2023-08-07	JAMZRC01	104
+GCA_004214945.1	ASM421494v1	Porphyromonas gingivalis		CP3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2019-02-20	SGBA01	
+GCF_004214945.1	ASM421494v1	Porphyromonas gingivalis		CP3					GCF_004214945.1-RS_2024_12_11	Contig	2019-02-20	SGBA01	
+GCA_021406605.1	ASM2140660v1	Porphyromonas gingivalis		JKG10					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBG01	
+GCF_021406605.1	ASM2140660v1	Porphyromonas gingivalis		JKG10					GCF_021406605.1-RS_2024_04_03	Contig	2022-01-10	JAEMBG01	
+GCA_002529355.1	ASM252935v1	Porphyromonas gingivalis		WW2885					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLT01	
+GCF_002529355.1	ASM252935v1	Porphyromonas gingivalis		WW2885					GCF_002529355.1-RS_2024_08_23	Contig	2017-10-11	NSLT01	
+GCA_021406655.1	ASM2140665v1	Porphyromonas gingivalis		JKG9					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBH01	
+GCF_021406655.1	ASM2140665v1	Porphyromonas gingivalis		JKG9					GCF_021406655.1-RS_2024_04_03	Contig	2022-01-10	JAEMBH01	
+GCA_021406725.1	ASM2140672v1	Porphyromonas gingivalis		Kyudai-3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBO01	
+GCF_021406725.1	ASM2140672v1	Porphyromonas gingivalis		Kyudai-3					GCF_021406725.1-RS_2024_04_03	Contig	2022-01-10	JAEMBO01	
+GCA_900157255.1	ATCC49417	Porphyromonas gingivalis		ATCC 49417			49417		Annotation submitted by Melbourne Dental School, University of Melbourne	Scaffold	2017-02-02	FUFH01	77
+GCF_900157255.1	ATCC49417	Porphyromonas gingivalis		ATCC 49417			49417		GCF_900157255.1-RS_2024_08_17	Scaffold	2017-02-02	FUFH01	77
+GCA_001297745.1	ASM129774v1	Porphyromonas gingivalis		Ando					Annotation submitted by Lab. of Plant Genomics and Genetics, Department of Plant Genome Research, Kazusa DNA Research Institute	Scaffold	2015-09-17	BCBV01	112
+GCF_001297745.1	ASM129774v1	Porphyromonas gingivalis		Ando					GCF_001297745.1-RS_2025_01_19	Scaffold	2015-09-17	BCBV01	112
+GCA_021406785.1	ASM2140678v1	Porphyromonas gingivalis		1436					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBQ01	
+GCF_021406785.1	ASM2140678v1	Porphyromonas gingivalis		1436					GCF_021406785.1-RS_2024_04_03	Contig	2022-01-10	JAEMBQ01	
+GCA_900157215.1	Strain 3-3	Porphyromonas gingivalis		3_3			3_3		Annotation submitted by Melbourne Dental School, University of Melbourne	Scaffold	2017-02-02	FUFB01	72
+GCF_900157215.1	Strain 3-3	Porphyromonas gingivalis		3_3			3_3		GCF_900157215.1-RS_2024_08_17	Scaffold	2017-02-02	FUFB01	72
+GCA_900157295.1	11A	Porphyromonas gingivalis		11A			11A		Annotation submitted by Melbourne Dental School, University of Melbourne	Scaffold	2017-02-02	FUFE01	89
+GCF_900157295.1	11A	Porphyromonas gingivalis		11A			11A		GCF_900157295.1-RS_2024_08_17	Scaffold	2017-02-02	FUFE01	89
+GCA_021406625.1	ASM2140662v1	Porphyromonas gingivalis		EM3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBI01	
+GCF_021406625.1	ASM2140662v1	Porphyromonas gingivalis		EM3					GCF_021406625.1-RS_2024_04_03	Contig	2022-01-10	JAEMBI01	
+GCA_021406795.1	ASM2140679v1	Porphyromonas gingivalis		D83T3					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2022-01-10	JAEMBP01	
+GCF_021406795.1	ASM2140679v1	Porphyromonas gingivalis		D83T3					GCF_021406795.1-RS_2024_04_03	Contig	2022-01-10	JAEMBP01	
+GCA_030676125.1	ASM3067612v1	Porphyromonas gingivalis		grey_1					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2023-08-07	JAMZRD01	119
+GCF_030676125.1	ASM3067612v1	Porphyromonas gingivalis		grey_1					GCF_030676125.1-RS_2024_08_09	Scaffold	2023-08-07	JAMZRD01	119
+GCA_900157345.1	AFR-5B1	Porphyromonas gingivalis		AFR5B1			AFR5B1		Annotation submitted by Melbourne Dental School, University of Melbourne	Scaffold	2017-02-02	FUFJ01	88
+GCF_900157345.1	AFR-5B1	Porphyromonas gingivalis		AFR5B1			AFR5B1		GCF_900157345.1-RS_2024_08_17	Scaffold	2017-02-02	FUFJ01	88
+GCA_900157245.1	15-9	Porphyromonas gingivalis		15_9			15_9		Annotation submitted by Melbourne Dental School, University of Melbourne	Scaffold	2017-02-08	FUGF01	68
+GCF_900157245.1	15-9	Porphyromonas gingivalis		15_9			15_9		GCF_900157245.1-RS_2024_08_21	Scaffold	2017-02-08	FUGF01	68
+GCA_002529215.1	ASM252921v1	Porphyromonas gingivalis		WW2881					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-10-11	NSLU01	
+GCF_002529215.1	ASM252921v1	Porphyromonas gingivalis		WW2881					GCF_002529215.1-RS_2024_08_22	Contig	2017-10-11	NSLU01	
+GCA_000271945.1	PgingivalisW50v1.0	Porphyromonas gingivalis W50		W50					Annotation submitted by J. Craig Venter Institute	Contig	2012-06-25	AJZS01	
+GCF_000271945.1	PgingivalisW50v1.0	Porphyromonas gingivalis W50		W50					GCF_000271945.1-RS_2024_10_25	Contig	2012-06-25	AJZS01	
+GCA_002206105.1	SJD11	Porphyromonas gingivalis SJD11		SJD11					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-06-23	ASYO01	156
+GCF_002206105.1	SJD11	Porphyromonas gingivalis SJD11		SJD11					GCF_002206105.1-RS_2024_12_11	Scaffold	2017-06-23	ASYO01	156
+GCA_000503975.1	SJD2	Porphyromonas gingivalis SJD2		SJD2					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2013-12-04	ASYL01	117
+GCF_000503975.1	SJD2	Porphyromonas gingivalis SJD2		SJD2					GCF_000503975.1-RS_2024_10_25	Scaffold	2013-12-04	ASYL01	117
+GCA_002206085.1	SJD4	Porphyromonas gingivalis SJD4		SJD4					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-06-23	ASYM01	147
+GCF_002206085.1	SJD4	Porphyromonas gingivalis SJD4		SJD4					GCF_002206085.1-RS_2024_12_16	Scaffold	2017-06-23	ASYM01	147
+GCA_000467815.1	ASM46781v1	Porphyromonas gingivalis F0569		F0569					Annotation submitted by Washington University	Scaffold	2013-09-16	AWUV01	111
+GCF_000467815.1	ASM46781v1	Porphyromonas gingivalis F0569		F0569					GCF_000467815.1-RS_2024_10_25	Scaffold	2013-09-16	AWUV01	111
+GCA_000467995.1	ASM46799v1	Porphyromonas gingivalis W4087		W4087					Annotation submitted by Washington University	Scaffold	2013-09-16	AWVE01	114
+GCF_000467995.1	ASM46799v1	Porphyromonas gingivalis W4087		W4087					GCF_000467995.1-RS_2024_12_16	Scaffold	2013-09-16	AWVE01	114
+GCA_000467795.1	ASM46779v1	Porphyromonas gingivalis F0568		F0568					Annotation submitted by Washington University	Scaffold	2013-09-16	AWUU01	154
+GCF_000467795.1	ASM46779v1	Porphyromonas gingivalis F0568		F0568					GCF_000467795.1-RS_2024_12_11	Scaffold	2013-09-16	AWUU01	154
+GCA_000467835.1	ASM46783v1	Porphyromonas gingivalis F0570		F0570					Annotation submitted by Washington University	Scaffold	2013-09-16	AWUW01	117
+GCF_000467835.1	ASM46783v1	Porphyromonas gingivalis F0570		F0570					GCF_000467835.1-RS_2024_12_11	Scaffold	2013-09-16	AWUW01	117
+GCA_002208045.1	SJD12	Porphyromonas gingivalis SJD12		SJD12					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2017-06-23	ASYP01	146
+GCF_002208045.1	SJD12	Porphyromonas gingivalis SJD12		SJD12					GCF_002208045.1-RS_2024_12_11	Scaffold	2017-06-23	ASYP01	146
+GCA_000467955.1	ASM46795v1	Porphyromonas gingivalis F0185		F0185					Annotation submitted by Washington University	Scaffold	2013-09-16	AWVC01	113
+GCF_000467955.1	ASM46795v1	Porphyromonas gingivalis F0185		F0185					GCF_000467955.1-RS_2024_12_11	Scaffold	2013-09-16	AWVC01	113
+GCA_000467975.1	ASM46797v1	Porphyromonas gingivalis F0566		F0566					Annotation submitted by Washington University	Scaffold	2013-09-16	AWVD01	192
+GCF_000467975.1	ASM46797v1	Porphyromonas gingivalis F0566		F0566					GCF_000467975.1-RS_2024_12_11	Scaffold	2013-09-16	AWVD01	192
+GCA_002206065.1	SJD5	Porphyromonas gingivalis SJD5		SJD5					NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Contig	2017-06-23	ASYN01	
+GCF_002206065.1	SJD5	Porphyromonas gingivalis SJD5		SJD5					GCF_002206065.1-RS_2024_08_21	Contig	2017-06-23	ASYN01	
+GCA_000380305.1	PgingivalisJCVISC001v1.0	Porphyromonas gingivalis JCVI SC001		JCVI SC001					Annotation submitted by The J. Craig Venter Institute	Chromosome	2013-04-24	APMB01	1
+GCF_000380305.1	PgingivalisJCVISC001v1.0	Porphyromonas gingivalis JCVI SC001		JCVI SC001						Chromosome	2013-04-24	APMB01	1
+GCA_963548435.1	SRR23388462_bin.23_MetaWRAP_v1.3_MAG	Porphyromonas gingivalis					SRR23388462_bin.23_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUUUP01	
+GCA_963539825.1	ERR10228831_bin.19_MetaWRAP_v1.3_MAG	Porphyromonas gingivalis					ERR10228831_bin.19_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUTOD01	
+GCA_905372065.1	SRR9217400-mag-bin.3	Porphyromonas gingivalis					SRR9217400-mag-bin.3			Contig	2021-03-26	CAJPNQ01	
+GCA_937950445.1	SRR9217400_bin.5_CONCOCT_v1.1_MAG	Porphyromonas gingivalis					SRR9217400_bin.5_CONCOCT_v1.1_MAG			Contig	2023-01-10	CALFDF01	
+GCA_963532935.1	SRR15839757_bin.2_MetaWRAP_v1.3_MAG	Porphyromonas gingivalis					SRR15839757_bin.2_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUSLW01	
+GCA_963539325.1	SRR15001306_bin.1_MetaWRAP_v1.3_MAG	Porphyromonas gingivalis					SRR15001306_bin.1_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUTLU01	
+GCA_003514485.1	ASM351448v1	Porphyromonas gingivalis					UBA8864		NCBI Prokaryotic Genome Annotation Pipeline (PGAP)	Scaffold	2018-09-07	DOQB01	70
+GCA_963543465.1	SRR17738114_bin.11_MetaWRAP_v1.3_MAG	Porphyromonas gingivalis					SRR17738114_bin.11_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUUBN01	
+GCA_963537135.1	DRR247343_bin.54_MetaWRAP_v1.3_MAG	Porphyromonas gingivalis					DRR247343_bin.54_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUTDT01	
+GCA_963514275.1	SRR9685004_bin.1_MetaWRAP_v1.3_MAG	Porphyromonas gingivalis					SRR9685004_bin.1_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUPTN01	
+GCA_963553755.1	SRR13061537_bin.9_MetaWRAP_v1.3_MAG	Porphyromonas gingivalis					SRR13061537_bin.9_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUVPJ01	
+GCA_947097945.1	SRR8786260_bin.11_metaWRAP_v1.3_MAG	Porphyromonas gingivalis					SRR8786260_bin.11_metaWRAP_v1.3_MAG			Contig	2022-10-28	CAMUSD01	
+GCA_946891835.1	ERR9530650_bin.7_metaWRAP_v1.3_MAG	Porphyromonas gingivalis					ERR9530650_bin.7_metaWRAP_v1.3_MAG			Contig	2022-09-22	CAMPNM01	
+GCA_915069505.1	SRR1044017_bin.1_metaWRAP_v1.1_MAG	Porphyromonas gingivalis					SRR1044017_bin.1_metaWRAP_v1.1_MAG			Contig	2021-09-28	CAJZES01	
+GCA_915241915.1	SRR1795020_bin.1_metaWRAP_v1.1_MAG	Porphyromonas gingivalis					SRR1795020_bin.1_metaWRAP_v1.1_MAG			Contig	2021-09-28	CAJZFV01	
+GCA_916050465.1	ERR2764965_bin.2_metaWRAP_v1.1_MAG	Porphyromonas gingivalis					ERR2764965_bin.2_metaWRAP_v1.1_MAG			Contig	2021-09-22	CAJZKZ01	
+GCA_963547585.1	ERR10083873_bin.1_MetaWRAP_v1.3_MAG	Porphyromonas gingivalis					ERR10083873_bin.1_MetaWRAP_v1.3_MAG			Contig	2023-10-01	CAUURQ01	

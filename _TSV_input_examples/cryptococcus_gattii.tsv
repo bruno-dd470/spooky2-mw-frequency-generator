@@ -1,0 +1,10 @@
+Assembly Accession	Assembly Name	Organism Name	Organism Infraspecific Names Breed	Organism Infraspecific Names Strain	Organism Infraspecific Names Cultivar	Organism Infraspecific Names Ecotype	Organism Infraspecific Names Isolate	Organism Infraspecific Names Sex	Annotation Name	Assembly Level	Assembly Release Date	WGS project accession	Assembly Stats Number of Scaffolds
+GCA_000185945.1	ASM18594v1	Cryptococcus gattii WM276		WM276					Annotation submitted by Canada's Michael Smith Genome Sciences Centre	Chromosome	2011-01-12		14
+GCF_000185945.1	ASM18594v1	Cryptococcus gattii WM276		WM276					Annotation submitted by Canada's Michael Smith Genome Sciences Centre	Chromosome	2011-01-12		14
+GCA_036428525.1	ASM3642852v1	Cryptococcus gattii		WM276					Annotation submitted by Broad Institute	Complete Genome	2024-02-07		14
+GCA_031841975.1	ASM3184197v1	Cryptococcus gattii		SR061						Contig	2023-09-22	JAOBLL01	
+GCA_014964225.1	Cryp_deca_WM1802	Cryptococcus gattii		WM1802						Scaffold	2020-10-26	JACUVQ01	217
+GCA_000875815.1	Cryp_gatt_E566_V1	Cryptococcus gattii E566		E566					Annotation submitted by Broad Institute	Scaffold	2015-02-26	ASCT01	52
+GCA_000935105.1	Cryp_gatt_NT-10_V1	Cryptococcus gattii NT-10		NT-10					Annotation submitted by Broad Institute	Scaffold	2015-03-05	AZGX01	226
+GCA_000836355.1	Cryp_gatt_Ru294_V1	Cryptococcus gattii Ru294		Ru294					Annotation submitted by Broad Institute	Scaffold	2015-02-17	ASCO01	53
+GCA_000835745.1	Cryp_gatt_EJB2_V1	Cryptococcus gattii EJB2		EJB2					Annotation submitted by Broad Institute	Scaffold	2015-02-17	ATAL01	282

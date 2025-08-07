@@ -1,0 +1,21 @@
+# Build & distribution folders
+build/
+dist/
+
+# Python
+*.pyc
+__pycache__/
+
+# Executables & archives
+*.exe
+*.ex_
+*.zip
+*.toc
+*.pkg
+*.pyz
+
+# Logs
+*.log
+
+# Config sensitive
+core/ncbi_config.json

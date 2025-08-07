@@ -1,4 +1,4 @@
-# Spooky² MW and Resonance Frequency Generator from NCBI and UNIPROT Genomic Database
+# Spooky² MW and Resonance Frequency Generator from NCBI and UNIPROT Genomic Databases
 
 ## Foreword
 
